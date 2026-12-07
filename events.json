@@ -1,0 +1,1465 @@
+{
+ "updated": "2026-12-07",
+ "events": [
+  {
+   "id": "e38",
+   "name": "IIT Madras Institute Open House 2027",
+   "city": "Chennai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-02",
+   "end": "2027-01-04",
+   "type": "community",
+   "tags": [
+    "research"
+   ],
+   "note": "100+ research labs and about 80 tech and innovation stalls open to visitors.",
+   "url": "",
+   "status": "confirmed"
+  },
+  {
+   "id": "e49",
+   "name": "WACV 2027",
+   "city": "Orlando",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "note": "IEEE/CVF Winter Conference on Applications of Computer Vision.",
+   "url": "https://www.thecvf.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e39",
+   "name": "ICCIDS 2027",
+   "city": "Chennai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-06",
+   "end": "2027-01-08",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "note": "10th International Conference on Computational Intelligence and Data Science. Technically sponsored by IEEE Madras Section.",
+   "url": "https://easychair.org/cfp/iccids2027",
+   "status": "confirmed"
+  },
+  {
+   "id": "e50",
+   "name": "CES 2027",
+   "city": "Las Vegas",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-01-06",
+   "end": "2027-01-09",
+   "type": "expo",
+   "tags": [
+    "hardware",
+    "ai"
+   ],
+   "note": "The biggest consumer tech show. Media days on 4 and 5 January.",
+   "url": "https://www.ces.tech/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e1",
+   "name": "KIIT Hackathon: Empowering Rural India",
+   "city": "Bhubaneswar",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "type": "hackathon",
+   "tags": [
+    "social"
+   ],
+   "note": "KIIT Deemed to be University, with ICDCIT 2027. Shortlisted teams only.",
+   "url": "https://icdcit.kiit.ac.in/4th-hackathon-compilation-2027/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e24",
+   "name": "AI Builder Summit",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "type": "conference",
+   "tags": [
+    "ai"
+   ],
+   "note": "Organised by The Gen Academy, with OpenAI as title sponsor.",
+   "url": "https://x.com/bengalurupost1/status/2129836231760736443",
+   "status": "confirmed"
+  },
+  {
+   "id": "e2",
+   "name": "AICNI Goa AI Hackathon",
+   "city": "Goa",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "type": "hackathon",
+   "tags": [
+    "ai"
+   ],
+   "note": "24 hours, in person, beachside venue to be announced. Teams of 2 to 4.",
+   "url": "https://internshala.com/competitions/?p=13705",
+   "status": "confirmed"
+  },
+  {
+   "id": "e18",
+   "name": "Winter of Code 6.0",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "type": "hackathon",
+   "tags": [],
+   "note": "Online. No theme restrictions.",
+   "url": "https://woc6.devfolio.co/",
+   "status": "start"
+  },
+  {
+   "id": "e32",
+   "name": "ICETCI 2027",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "type": "conference",
+   "tags": [
+    "research"
+   ],
+   "note": "3rd International Conference on Emerging Technologies and Computing Innovations. Hybrid.",
+   "url": "https://www.icetci.in/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e40",
+   "name": "ICEAIR 2027",
+   "city": "Chennai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-10",
+   "end": "2027-01-11",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "note": "Electronics, Artificial Intelligence and Robotics. Abstract deadline 21 Dec 2026.",
+   "url": "https://www.allconferencealert.com/conference/electronics-artificial-intelligence-and-robotics-chennai-india-jan-2027-3176599",
+   "status": "confirmed"
+  },
+  {
+   "id": "e25",
+   "name": "AI India Expo 2027",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-11",
+   "end": "2027-01-13",
+   "type": "expo",
+   "tags": [
+    "ai",
+    "hardware"
+   ],
+   "note": "KTPO. AI/ML, IT solutions, robotics, drones and emerging tech.",
+   "url": "https://www.facebook.com/indianexhibitionservice/posts/-introducing-ai-india-expo-2027a-powerful-new-business-platform-bringing-togethe/1489176919894394/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e26",
+   "name": "ICDMAI 2027",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "type": "conference",
+   "tags": [
+    "data",
+    "ai",
+    "research"
+   ],
+   "note": "CHRIST University. Data management, analytics and innovation: big data, ML, cloud, NLP, computer vision, cybersecurity.",
+   "url": "https://icdmai.org/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e33",
+   "name": "Grand E-Com AI Summit 2027",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "type": "conference",
+   "tags": [
+    "ai"
+   ],
+   "note": "Radisson Mumbai Andheri MIDC, 9:00 AM to 5:00 PM.",
+   "url": "https://in.bookmyshow.com/events/grand-ai-e-com-summit-2027-mumbai/ET00523405",
+   "status": "confirmed"
+  },
+  {
+   "id": "e34",
+   "name": "IBA 22nd Annual Technology Conference, Expo and Citation",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "type": "conference",
+   "tags": [
+    "fintech"
+   ],
+   "note": "Trident, Nariman Point, from 9:00 AM.",
+   "url": "https://www.iba.org.in/citations2026/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e19",
+   "name": "Goa Buildathon 27",
+   "city": "Goa",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "type": "hackathon",
+   "tags": [],
+   "note": "36-hour offline hackathon. Teams of 2 to 4. Free to enter.",
+   "url": "https://goa-buildathon.devfolio.co/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e21",
+   "name": "GHCI 27 AI Hackathon: Grand Finale",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "hackathon",
+   "tags": [
+    "ai"
+   ],
+   "note": "KTPO, for women and allies in tech. Free to enter. Finalists announced 11 Jan.",
+   "url": "",
+   "status": "unconfirmed"
+  },
+  {
+   "id": "e35",
+   "name": "WCACAS 2027",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "conference",
+   "tags": [
+    "research"
+   ],
+   "note": "Control and automation conference. In person.",
+   "url": "",
+   "status": "confirmed"
+  },
+  {
+   "id": "e27",
+   "name": "GHCI 27",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-20",
+   "end": "2027-01-22",
+   "type": "conference",
+   "tags": [],
+   "note": "KTPO. AnitaB.org India conference on women in computing and technology.",
+   "url": "https://ghci.anitabindia.org/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e28",
+   "name": "ICIITCEE 2027",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-21",
+   "end": "2027-01-22",
+   "type": "conference",
+   "tags": [
+    "research"
+   ],
+   "note": "BNM Institute of Technology. Intelligent and innovative technologies in computing, electrical and electronics engineering.",
+   "url": "https://iitcee2027.bnmit.in/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e36",
+   "name": "E-Summit",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-21",
+   "end": "2027-01-22",
+   "type": "conference",
+   "tags": [
+    "startup"
+   ],
+   "note": "10:00 AM IST on 21 Jan to 6:00 PM IST on 22 Jan.",
+   "url": "https://techsnap.in/events/e-summit-b39ce534",
+   "status": "confirmed"
+  },
+  {
+   "id": "e41",
+   "name": "CII Summit on Viksit Bharat: Nuclear India",
+   "city": "Chennai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-21",
+   "end": "2027-01-22",
+   "type": "conference",
+   "tags": [
+    "energy"
+   ],
+   "note": "With StartupTN. Radisson Blu Hotels and Suites GRT near Chennai Airport. Day 2 is a technical visit to IGCAR.",
+   "url": "",
+   "status": "confirmed"
+  },
+  {
+   "id": "e51",
+   "name": "Taipei Game Show 2027",
+   "city": "Taipei",
+   "country": "Taiwan",
+   "region": "intl",
+   "start": "2027-01-21",
+   "end": "2027-01-24",
+   "type": "expo",
+   "tags": [
+    "gaming"
+   ],
+   "note": "Games expo in Taipei.",
+   "url": "https://reverbinc.com/2026-gaming-calendar/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e29",
+   "name": "IMTEX 2027",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-21",
+   "end": "2027-01-27",
+   "type": "expo",
+   "tags": [
+    "hardware"
+   ],
+   "note": "Bangalore International Exhibition Centre (BIEC). Machine tool and manufacturing technology exhibition.",
+   "url": "https://www.facebook.com/industrial.chaupal.2025/videos/imtex-2027-international-machine-tool-manufacturing-technology-exhibition-bengal/1073146052431085/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e3",
+   "name": "AFTERHOURS.exe",
+   "city": "Hyderabad",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-22",
+   "end": "2027-01-23",
+   "type": "hackathon",
+   "tags": [],
+   "note": "CBIT. Overnight, 24 hours. Registration closes 5 Jan.",
+   "url": "https://internshala.com/competitions/?p=13888",
+   "status": "confirmed"
+  },
+  {
+   "id": "e30",
+   "name": "AI and You: Bengaluru",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "type": "community",
+   "tags": [
+    "ai"
+   ],
+   "note": "Prestige Ferns Galaxy, Bellandur. TechNexus community event on applied AI, agents and responsible AI.",
+   "url": "https://techsnap.in/events/ai-and-you-bengaluru-6fda4aa7",
+   "status": "confirmed"
+  },
+  {
+   "id": "e37",
+   "name": "International Conference on Blockchain Technologies and Big Data",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "type": "conference",
+   "tags": [
+    "research",
+    "data"
+   ],
+   "note": "Academic conference.",
+   "url": "",
+   "status": "confirmed"
+  },
+  {
+   "id": "e42",
+   "name": "National Conference on Recent Innovations in Science, Engineering and Technology",
+   "city": "Chennai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "type": "conference",
+   "tags": [
+    "research"
+   ],
+   "note": "Registration closes 8 Jan 2027.",
+   "url": "https://www.nationalconference.org.in/conferences/national-conference-on-recent-innovations-in-science-engineering-and-technology-chennai-india-23rd-january-2027/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e43",
+   "name": "ICAIH 2027",
+   "city": "Chennai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-27",
+   "end": "2027-01-28",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "health"
+   ],
+   "note": "International Conference on Artificial Intelligence in Healthcare. Chennai Trade Centre, Nandambakkam.",
+   "url": "https://events.docthub.com/icaih-2027-E2034",
+   "status": "confirmed"
+  },
+  {
+   "id": "e31",
+   "name": "ITechLaw 2027 APAC Conference",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "type": "conference",
+   "tags": [
+    "policy"
+   ],
+   "note": "The Ritz-Carlton. AI, data, privacy, digital regulation and governance.",
+   "url": "https://www.itechlaw.org/event/2027-apac-conference/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e4",
+   "name": "DrupalAsia Connect India",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-28",
+   "end": "2027-01-30",
+   "type": "conference",
+   "tags": [
+    "web"
+   ],
+   "note": "Drupal and web community.",
+   "url": "https://dev.events/AS/IN/tech",
+   "status": "confirmed"
+  },
+  {
+   "id": "e5",
+   "name": "QA Summit Hyderabad",
+   "city": "Hyderabad",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "type": "conference",
+   "tags": [
+    "testing"
+   ],
+   "note": "Software testing and QA.",
+   "url": "https://dev.events/AS/IN/tech",
+   "status": "confirmed"
+  },
+  {
+   "id": "e6",
+   "name": "F.E.X Edition 1",
+   "city": "Vijayawada",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "type": "conference",
+   "tags": [],
+   "note": "First edition.",
+   "url": "https://dev.events/AS/IN/tech",
+   "status": "confirmed"
+  },
+  {
+   "id": "e7",
+   "name": "INCURSION 2027",
+   "city": "Pune",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "type": "hackathon",
+   "tags": [],
+   "note": "Dr. D. Y. Patil Institute of Technology. 24 hours, offline grand finale.",
+   "url": "https://happeningnext.com/event/incursion-2027-eid1ar5c0c6f8",
+   "status": "confirmed"
+  },
+  {
+   "id": "e52",
+   "name": "Web Summit Qatar",
+   "city": "Doha",
+   "country": "Qatar",
+   "region": "intl",
+   "start": "2027-01-31",
+   "end": "2027-02-03",
+   "type": "conference",
+   "tags": [
+    "startup"
+   ],
+   "note": "Web Summit's Middle East edition.",
+   "url": "https://websummit.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e20",
+   "name": "Hacksprint 3.0",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "type": "hackathon",
+   "tags": [],
+   "note": "Online. No theme restrictions. 500+ participating.",
+   "url": "https://hacksprint-3.devfolio.co/",
+   "status": "start"
+  },
+  {
+   "id": "e8",
+   "name": "IdentityShield 2027",
+   "city": "Pune",
+   "country": "India",
+   "region": "in",
+   "start": "2027-02-05",
+   "end": "2027-02-06",
+   "type": "conference",
+   "tags": [
+    "security"
+   ],
+   "note": "Identity and security conference.",
+   "url": "https://dev.events/AS/IN/tech",
+   "status": "confirmed"
+  },
+  {
+   "id": "e44",
+   "name": "TiECon Pune",
+   "city": "Pune",
+   "country": "India",
+   "region": "in",
+   "start": "2027-02-05",
+   "end": "2027-02-06",
+   "type": "conference",
+   "tags": [
+    "startup"
+   ],
+   "note": "The Westin, Koregaon Park. Startup conference by TiE Pune.",
+   "url": "https://entrepreneurloop.com/startup-events-in-india-2027/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e9",
+   "name": "WordCamp Pune",
+   "city": "Pune",
+   "country": "India",
+   "region": "in",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "type": "community",
+   "tags": [
+    "web"
+   ],
+   "note": "WordPress community.",
+   "url": "https://dev.events/AS/IN/tech",
+   "status": "confirmed"
+  },
+  {
+   "id": "e22",
+   "name": "HACKNOVA 2027",
+   "city": "Navi Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "type": "hackathon",
+   "tags": [],
+   "note": "BVDU Department of Management Studies. 36 hours, 6 challenges, prize pool Rs 1.45 lakh.",
+   "url": "",
+   "status": "unconfirmed"
+  },
+  {
+   "id": "e10",
+   "name": "HackIndia Chennai Overdrive",
+   "city": "Chennai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-02-11",
+   "end": "2027-02-12",
+   "type": "hackathon",
+   "tags": [],
+   "note": "Muthayammal Engineering College, Tamil Nadu. Free, teams of 2 to 4.",
+   "url": "https://internshala.com/competitions/?p=13848",
+   "status": "confirmed"
+  },
+  {
+   "id": "e11",
+   "name": "WordCamp Mumbai",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "type": "community",
+   "tags": [
+    "web"
+   ],
+   "note": "WordPress community.",
+   "url": "https://dev.events/AS/IN/tech",
+   "status": "confirmed"
+  },
+  {
+   "id": "e12",
+   "name": "Digital Transformation Summit India",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "type": "conference",
+   "tags": [
+    "enterprise"
+   ],
+   "note": "Enterprise technology summit.",
+   "url": "https://dev.events/AS/IN/tech",
+   "status": "confirmed"
+  },
+  {
+   "id": "e45",
+   "name": "nasscom Technology & Leadership Forum (NTLF)",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-02-24",
+   "end": "2027-02-25",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "enterprise"
+   ],
+   "note": "35th edition, Fairmont Mumbai. India's flagship IT industry leadership forum.",
+   "url": "https://nasscom.in/ntlf",
+   "status": "confirmed"
+  },
+  {
+   "id": "e13",
+   "name": "Nullcon Goa",
+   "city": "Goa",
+   "country": "India",
+   "region": "in",
+   "start": "2027-02-24",
+   "end": "2027-02-28",
+   "type": "conference",
+   "tags": [
+    "security"
+   ],
+   "note": "Security conference with trainings, talks and CTF.",
+   "url": "https://dev.events/AS/IN/tech",
+   "status": "confirmed"
+  },
+  {
+   "id": "e53",
+   "name": "MWC Barcelona 2027",
+   "city": "Barcelona",
+   "country": "Spain",
+   "region": "intl",
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "type": "expo",
+   "tags": [
+    "telecom",
+    "ai"
+   ],
+   "note": "GSMA's mobile and connectivity show at Fira Gran Via.",
+   "url": "https://www.mwcbarcelona.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e54",
+   "name": "GDC Festival of Gaming 2027",
+   "city": "San Francisco",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "type": "conference",
+   "tags": [
+    "gaming"
+   ],
+   "note": "Moscone Center. Shortened to four days for 2027, with a new Business Hall. Some official pages still say 1 to 5 March.",
+   "url": "https://gdconf.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e46",
+   "name": "Startup Mahakumbh 6.0",
+   "city": "New Delhi",
+   "country": "India",
+   "region": "in",
+   "start": "2027-03-12",
+   "end": "2027-03-13",
+   "type": "expo",
+   "tags": [
+    "startup"
+   ],
+   "note": "Bharat Mandapam. Startup expo and conference. Some listings give 12 to 14 March, so check the official site.",
+   "url": "https://startupmahakumbh.co.in/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e56",
+   "name": "NVIDIA GTC 2027",
+   "city": "San Jose",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-03-15",
+   "end": "2027-03-18",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "hardware"
+   ],
+   "note": "NVIDIA's AI and accelerated computing conference. Hybrid.",
+   "url": "https://www.nvidia.com/gtc/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e57",
+   "name": "KubeCon + CloudNativeCon Europe",
+   "city": "Barcelona",
+   "country": "Spain",
+   "region": "intl",
+   "start": "2027-03-15",
+   "end": "2027-03-18",
+   "type": "conference",
+   "tags": [
+    "cloud",
+    "opensource"
+   ],
+   "note": "CNCF flagship. 15 March is pre-event programming.",
+   "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e55",
+   "name": "SXSW 2027",
+   "city": "Austin",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-03-15",
+   "end": "2027-03-21",
+   "type": "conference",
+   "tags": [
+    "startup"
+   ],
+   "note": "Innovation Conference runs 15 to 20 March. SXSW EDU runs 13 to 16 March.",
+   "url": "https://sxsw.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e58",
+   "name": "embedded world 2027",
+   "city": "Nuremberg",
+   "country": "Germany",
+   "region": "intl",
+   "start": "2027-03-16",
+   "end": "2027-03-18",
+   "type": "expo",
+   "tags": [
+    "hardware"
+   ],
+   "note": "25th anniversary edition, NürnbergMesse.",
+   "url": "https://www.embedded-world.de/en",
+   "status": "confirmed"
+  },
+  {
+   "id": "e47",
+   "name": "Laracon India 2027",
+   "city": "Goa",
+   "country": "India",
+   "region": "in",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "type": "conference",
+   "tags": [
+    "web"
+   ],
+   "note": "Laravel and PHP community conference.",
+   "url": "https://dev.events/AS/IN/Goa/tech",
+   "status": "confirmed"
+  },
+  {
+   "id": "e48",
+   "name": "Convergence India 2027",
+   "city": "New Delhi",
+   "country": "India",
+   "region": "in",
+   "start": "2027-03-23",
+   "end": "2027-03-25",
+   "type": "expo",
+   "tags": [
+    "ai",
+    "telecom",
+    "hardware"
+   ],
+   "note": "34th edition, Bharat Mandapam. Co-located with AI Bharat Expo, Data Center India Expo, Smart Future Cities and INDELXPO (India Electronics Expo).",
+   "url": "https://www.convergenceindia.org/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e59",
+   "name": "RSAC 2027 Conference",
+   "city": "San Francisco",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-04-05",
+   "end": "2027-04-08",
+   "type": "conference",
+   "tags": [
+    "security"
+   ],
+   "note": "Moscone Center. The largest cybersecurity conference.",
+   "url": "https://www.rsaconference.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e60",
+   "name": "Hannover Messe 2027",
+   "city": "Hannover",
+   "country": "Germany",
+   "region": "intl",
+   "start": "2027-04-05",
+   "end": "2027-04-08",
+   "type": "expo",
+   "tags": [
+    "hardware",
+    "ai"
+   ],
+   "note": "World's leading industrial trade fair. Spain is the partner country.",
+   "url": "https://www.hannovermesse.de/en/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e61",
+   "name": "ICLR 2027",
+   "city": "San Francisco",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "note": "Main conference 26 to 28 April, workshops to 30 April. The official site says California; the city is from event listings.",
+   "url": "https://iclr.cc/Conferences/2027",
+   "status": "confirmed"
+  },
+  {
+   "id": "e14",
+   "name": "Great International Developer Summit (GIDS)",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-04-27",
+   "end": "2027-04-30",
+   "type": "conference",
+   "tags": [
+    "web",
+    "ai"
+   ],
+   "note": "20th edition. NIMHANS Convention Centre. Software architecture and developer talks.",
+   "url": "https://www.townscript.com/e/gids2027",
+   "status": "confirmed"
+  },
+  {
+   "id": "e62",
+   "name": "Web Summit Vancouver",
+   "city": "Vancouver",
+   "country": "Canada",
+   "region": "intl",
+   "start": "2027-05-25",
+   "end": "2027-05-28",
+   "type": "conference",
+   "tags": [
+    "startup"
+   ],
+   "note": "Web Summit's North American edition.",
+   "url": "https://websummit.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e63",
+   "name": "COMPUTEX 2027",
+   "city": "Taipei",
+   "country": "Taiwan",
+   "region": "intl",
+   "start": "2027-06-01",
+   "end": "2027-06-04",
+   "type": "expo",
+   "tags": [
+    "hardware",
+    "ai"
+   ],
+   "note": "Taipei Nangang Exhibition Center and TWTC Hall 1. Focus on physical AI and robotics.",
+   "url": "https://www.computextaipei.com.tw/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e15",
+   "name": "GITEX AI India",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-06-02",
+   "end": "2027-06-04",
+   "type": "expo",
+   "tags": [
+    "ai"
+   ],
+   "note": "Artificial intelligence conference and expo.",
+   "url": "https://dev.events/AS/IN/Bengaluru/tech",
+   "status": "confirmed"
+  },
+  {
+   "id": "e64",
+   "name": "London Tech Week 2027",
+   "city": "London",
+   "country": "UK",
+   "region": "intl",
+   "start": "2027-06-07",
+   "end": "2027-06-11",
+   "type": "conference",
+   "tags": [
+    "startup",
+    "ai"
+   ],
+   "note": "Expo and stages 7 to 9 June at Olympia; fringe events across London to 11 June.",
+   "url": "https://londontechweek.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e65",
+   "name": "Web Summit Rio 2027",
+   "city": "Rio de Janeiro",
+   "country": "Brazil",
+   "region": "intl",
+   "start": "2027-06-14",
+   "end": "2027-06-17",
+   "type": "conference",
+   "tags": [
+    "startup"
+   ],
+   "note": "Riocentro, Barra da Tijuca.",
+   "url": "https://rio.websummit.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e66",
+   "name": "VivaTech 2027",
+   "city": "Paris",
+   "country": "France",
+   "region": "intl",
+   "start": "2027-06-16",
+   "end": "2027-06-19",
+   "type": "expo",
+   "tags": [
+    "startup",
+    "ai"
+   ],
+   "note": "Europe's biggest startup and tech event, Paris Expo Porte de Versailles.",
+   "url": "https://vivatech.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e16",
+   "name": "AIM GCC Summit Goa",
+   "city": "Goa",
+   "country": "India",
+   "region": "in",
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "type": "conference",
+   "tags": [
+    "enterprise"
+   ],
+   "note": "Global capability centres summit.",
+   "url": "https://dev.events/AS/IN/tech",
+   "status": "confirmed"
+  },
+  {
+   "id": "e23",
+   "name": "HackArena 2027: Grand Finale",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-06-19",
+   "end": "2027-06-20",
+   "type": "hackathon",
+   "tags": [],
+   "note": "36 hours. Campus rounds run 10 Feb to 25 Apr at colleges before the finale.",
+   "url": "",
+   "status": "unconfirmed"
+  },
+  {
+   "id": "e67",
+   "name": "CVPR 2027",
+   "city": "Seattle",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-06-20",
+   "end": "2027-06-25",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "note": "Workshops and tutorials 20 to 21 June, main conference 22 to 25 June.",
+   "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+   "status": "confirmed"
+  },
+  {
+   "id": "e69",
+   "name": "Black Hat USA 2027",
+   "city": "Las Vegas",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-07-31",
+   "end": "2027-08-05",
+   "type": "conference",
+   "tags": [
+    "security"
+   ],
+   "note": "Mandalay Bay. Trainings first, then Briefings.",
+   "url": "https://blackhat.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e68",
+   "name": "ICML 2027",
+   "city": "Rio de Janeiro",
+   "country": "Brazil",
+   "region": "intl",
+   "start": "2027-07-31",
+   "end": "2027-08-06",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "note": "Expo day 31 July, main conference 2 to 4 August, workshops 5 to 6 August.",
+   "url": "https://icml.cc/Conferences/2027/Dates",
+   "status": "confirmed"
+  },
+  {
+   "id": "e70",
+   "name": "KDD 2027",
+   "city": "San Jose",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-08-01",
+   "end": "2027-08-05",
+   "type": "conference",
+   "tags": [
+    "data",
+    "ai",
+    "research"
+   ],
+   "note": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining.",
+   "url": "https://wetheflywheel.com/en/ai/education/conferences/ai-research/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e71",
+   "name": "DEF CON 35",
+   "city": "Las Vegas",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-08-05",
+   "end": "2027-08-08",
+   "type": "conference",
+   "tags": [
+    "security"
+   ],
+   "note": "Hacker conference at the Las Vegas Convention Center.",
+   "url": "https://defcon.org/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e72",
+   "name": "IJCAI 2027",
+   "city": "Kyoto",
+   "country": "Japan",
+   "region": "intl",
+   "start": "2027-08-07",
+   "end": "2027-08-13",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "note": "International Joint Conference on AI. Satellite event in Hengqin 15 to 17 August.",
+   "url": "https://wetheflywheel.com/en/ai/education/conferences/ai-research/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e73",
+   "name": "gamescom 2027",
+   "city": "Cologne",
+   "country": "Germany",
+   "region": "intl",
+   "start": "2027-08-23",
+   "end": "2027-08-29",
+   "type": "expo",
+   "tags": [
+    "gaming"
+   ],
+   "note": "devcom 23 to 24 Aug, Opening Night Live 24 Aug, expo 25 to 29 Aug.",
+   "url": "https://www.trade.gov/german-events-gamescom",
+   "status": "confirmed"
+  },
+  {
+   "id": "e75",
+   "name": "PAX West 2027",
+   "city": "Seattle",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-09-03",
+   "end": "2027-09-06",
+   "type": "community",
+   "tags": [
+    "gaming"
+   ],
+   "note": "Gaming convention.",
+   "url": "https://reverbinc.com/2026-gaming-calendar/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e74",
+   "name": "IFA Berlin 2027",
+   "city": "Berlin",
+   "country": "Germany",
+   "region": "intl",
+   "start": "2027-09-03",
+   "end": "2027-09-07",
+   "type": "expo",
+   "tags": [
+    "hardware"
+   ],
+   "note": "Consumer electronics and home appliances, Messe Berlin.",
+   "url": "https://www.ifa-berlin.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e17",
+   "name": "Open Nexus India",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "start": "2027-09-09",
+   "end": "2027-09-10",
+   "type": "conference",
+   "tags": [
+    "opensource"
+   ],
+   "note": "Open source conference.",
+   "url": "https://dev.events/AS/IN/Bengaluru/tech",
+   "status": "confirmed"
+  },
+  {
+   "id": "e76",
+   "name": "Tokyo Game Show 2027",
+   "city": "Chiba",
+   "country": "Japan",
+   "region": "intl",
+   "start": "2027-09-16",
+   "end": "2027-09-20",
+   "type": "expo",
+   "tags": [
+    "gaming"
+   ],
+   "note": "Makuhari Messe. Business days 16 to 17 September.",
+   "url": "https://tgs.cesa.or.jp/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e77",
+   "name": "ICCV 2027",
+   "city": "Hong Kong",
+   "country": "China",
+   "region": "intl",
+   "start": "2027-10-02",
+   "end": "2027-10-08",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "note": "IEEE/CVF International Conference on Computer Vision.",
+   "url": "https://www.thecvf.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e78",
+   "name": "Web Summit 2027",
+   "city": "Lisbon",
+   "country": "Portugal",
+   "region": "intl",
+   "start": "2027-11-08",
+   "end": "2027-11-11",
+   "type": "conference",
+   "tags": [
+    "startup"
+   ],
+   "note": "MEO Arena. Web Summit's flagship event.",
+   "url": "https://websummit.com/",
+   "status": "confirmed"
+  },
+  {
+   "id": "e79",
+   "name": "KubeCon + CloudNativeCon North America",
+   "city": "New Orleans",
+   "country": "USA",
+   "region": "intl",
+   "start": "2027-11-08",
+   "end": "2027-11-11",
+   "type": "conference",
+   "tags": [
+    "cloud",
+    "opensource"
+   ],
+   "note": "CNCF flagship in North America.",
+   "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/",
+   "status": "confirmed"
+  }
+ ],
+ "tba": [
+  {
+   "id": "t1",
+   "name": "Hack for Social Cause 2027: National Showcase",
+   "city": "New Delhi",
+   "country": "India",
+   "region": "in",
+   "month": 1,
+   "type": "hackathon",
+   "tags": [
+    "social"
+   ],
+   "note": "Ministry of Youth Affairs and Sports, under VBYLD 2027. Finalists present in New Delhi in January; exact date not published.",
+   "url": "https://mybharat.gov.in/pages/hack_social"
+  },
+  {
+   "id": "t2",
+   "name": "Google I/O 2027",
+   "city": "Mountain View",
+   "country": "USA",
+   "region": "intl",
+   "month": 5,
+   "type": "conference",
+   "tags": [
+    "ai",
+    "web"
+   ],
+   "note": "Google has not announced dates. Usually mid to late May at Shoreline Amphitheatre.",
+   "url": "https://io.google/"
+  },
+  {
+   "id": "t3",
+   "name": "PyCon US 2027",
+   "city": "Long Beach",
+   "country": "USA",
+   "region": "intl",
+   "month": 5,
+   "type": "conference",
+   "tags": [
+    "opensource"
+   ],
+   "note": "Long Beach is confirmed; dates not announced. Usually May.",
+   "url": "https://us.pycon.org/"
+  },
+  {
+   "id": "t4",
+   "name": "KubeCon + CloudNativeCon India 2027",
+   "city": "India",
+   "country": "India",
+   "region": "in",
+   "month": 6,
+   "type": "conference",
+   "tags": [
+    "cloud",
+    "opensource"
+   ],
+   "note": "2026 ran 18 to 19 June in Mumbai. 2027 city and dates not announced.",
+   "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-india/"
+  },
+  {
+   "id": "t5",
+   "name": "Global Fintech Fest 2027",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "in",
+   "month": 9,
+   "type": "conference",
+   "tags": [
+    "fintech"
+   ],
+   "note": "2026 ran 8 to 11 September at Jio World Centre. 2027 dates not announced.",
+   "url": "https://www.globalfintechfest.com/"
+  },
+  {
+   "id": "t6",
+   "name": "SEMICON India 2027",
+   "city": "New Delhi",
+   "country": "India",
+   "region": "in",
+   "month": 9,
+   "type": "expo",
+   "tags": [
+    "hardware"
+   ],
+   "note": "One exhibitor listing says 14 to 16 September 2027, but SEMI has not confirmed it.",
+   "url": "https://www.semiconindia.org/"
+  },
+  {
+   "id": "t7",
+   "name": "India Mobile Congress 2027",
+   "city": "New Delhi",
+   "country": "India",
+   "region": "in",
+   "month": 10,
+   "type": "expo",
+   "tags": [
+    "telecom"
+   ],
+   "note": "Usually October at Yashobhoomi. 2027 dates not announced.",
+   "url": ""
+  },
+  {
+   "id": "t8",
+   "name": "Bengaluru Tech Summit 2027",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "in",
+   "month": 11,
+   "type": "expo",
+   "tags": [
+    "ai",
+    "startup"
+   ],
+   "note": "Usually mid November at BIEC. 2027 dates not announced.",
+   "url": "https://www.bengalurutechsummit.com/"
+  },
+  {
+   "id": "t9",
+   "name": "Slush 2027",
+   "city": "Helsinki",
+   "country": "Finland",
+   "region": "intl",
+   "month": 11,
+   "type": "conference",
+   "tags": [
+    "startup"
+   ],
+   "note": "Usually mid November. 2027 dates not announced.",
+   "url": "https://slush.org/"
+  },
+  {
+   "id": "t10",
+   "name": "AWS re:Invent 2027",
+   "city": "Las Vegas",
+   "country": "USA",
+   "region": "intl",
+   "month": 12,
+   "type": "conference",
+   "tags": [
+    "cloud",
+    "ai"
+   ],
+   "note": "Usually the week after US Thanksgiving, late Nov to early Dec.",
+   "url": "https://aws.amazon.com/events/reinvent/"
+  },
+  {
+   "id": "t11",
+   "name": "GITEX Global 2027",
+   "city": "Dubai",
+   "country": "UAE",
+   "region": "intl",
+   "month": 12,
+   "type": "expo",
+   "tags": [
+    "ai",
+    "startup"
+   ],
+   "note": "Moved to December at Expo City Dubai in 2026. 2027 dates not announced.",
+   "url": "https://www.gitex.com/"
+  },
+  {
+   "id": "t12",
+   "name": "NeurIPS 2027",
+   "city": "Europe",
+   "country": "Europe",
+   "region": "intl",
+   "month": 12,
+   "type": "conference",
+   "tags": [
+    "ai",
+    "research"
+   ],
+   "note": "Will be held in Europe; city and dates not announced. Usually December.",
+   "url": "https://neurips.cc/"
+  },
+  {
+   "id": "t13",
+   "name": "Smart India Hackathon 2027",
+   "city": "Nationwide",
+   "country": "India",
+   "region": "in",
+   "month": 12,
+   "type": "hackathon",
+   "tags": [],
+   "note": "Grand finales usually run in December at nodal centres. 2027 dates not announced.",
+   "url": "https://www.sih.gov.in/"
+  }
+ ]
+}

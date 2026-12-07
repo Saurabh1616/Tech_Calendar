@@ -1,0 +1,48 @@
+name: Sync events
+
+on:
+  schedule:
+    - cron: '37 0 * * *'   # every day at 06:07 IST
+  workflow_dispatch:         # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-events
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch new events
+        run: node scripts/sync-events.mjs
+
+      - name: Commit changes
+        id: commit
+        run: |
+          if git diff --quiet -- data/auto-events.json && [ -z "$(git ls-files --others --exclude-standard data/auto-events.json)" ]; then
+            echo "No new events."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # Commit as the repo owner so Vercel (Hobby plan, private repo) accepts the deployment.
+          git config user.name  "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          git add data/auto-events.json
+          git commit -m "Auto-sync events $(date -u +%Y-%m-%d)"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger Vercel deploy (optional)
+        if: steps.commit.outputs.changed == 'true' && env.VERCEL_DEPLOY_HOOK != ''
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: curl -fsS -X POST "$VERCEL_DEPLOY_HOOK" > /dev/null && echo "Deploy triggered."
