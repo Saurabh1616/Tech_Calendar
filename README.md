@@ -28,7 +28,9 @@ data/auto-events.json  events pulled in daily by the sync script
 scripts/sync-events.mjs  the sync script
 scripts/*.test.mjs  tests for the sync and the date rules (node --test scripts/)
 .github/workflows/  the daily GitHub Action
-favicon.svg
+favicon.svg         the logo, also used in the sidebar
+apple-touch-icon.png  the logo for phone home screens
+og.png              preview image for shared links
 404.html
 vercel.json         clean URLs, cache and security headers
 ```
