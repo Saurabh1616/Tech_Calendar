@@ -41,7 +41,7 @@ h1{font-size:26px;font-weight:700;letter-spacing:-.02em}
 .head p{color:var(--mut);padding-left:18px;border-left:1px solid var(--line2)}
 .step{display:flex;gap:6px;margin-left:auto}.step .icon{border:1px solid var(--line)}
 .frow{display:flex;gap:10px;margin-top:22px;align-items:center;position:relative;z-index:5}
-#dds{display:flex;gap:10px;flex:none}#sortw{margin-left:auto}
+#dds{display:flex;gap:10px;flex:none}#sortw{margin-left:auto;flex:none}
 .dd{position:relative}
 summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
 .dd>summary{display:flex;align-items:center;gap:8px;height:42px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-weight:500;white-space:nowrap;transition:border-color .15s,background .15s}
@@ -187,13 +187,15 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:v
 
 @media(max-width:1240px){.shell,.slim .shell{grid-template-columns:66px minmax(0,1fr);gap:20px}.rail{grid-column:2;padding-top:0}.rail>:not(.dayp){display:none}.rail .dayp{position:static;margin:16px 0 24px}.scroll{max-height:none}
  .nv span,.nv small,.brand a,#slim{display:none}.brand{padding:0;border:0;margin:0}}
+/* Not enough room for one row: search and sort go above the filters. */
+@media(max-width:860px),(min-width:1241px) and (max-width:1350px){.frow{flex-wrap:wrap}.search{order:-1;flex:1 1 0}#sortw:empty{display:none}#sortw{order:-1;margin:0}#dds{width:100%}}
 @media(max-width:760px){
  .shell,.slim .shell{display:block;padding:0 16px calc(84px + env(safe-area-inset-bottom))}main{padding-top:18px}
  .side{position:fixed;inset:auto 0 0;top:auto;height:auto;flex-direction:row;border-radius:0;border-width:1px 0 0;padding:6px 6px calc(6px + env(safe-area-inset-bottom))}.brand{display:none}
  #nav,.low{flex-direction:row;gap:0;flex:1 1 0}#nav{flex:5}.low{margin:0}#export{display:none}
  .nv,.slim .nv{flex:1;flex-direction:column;justify-content:center;gap:3px;height:52px;padding:0;font-size:11px}.nv span,.slim .nv span{display:block}
  .head p{padding:0;border:0;width:100%;order:3}.step{margin-left:auto}
- .frow{flex-wrap:wrap;margin-top:16px;gap:8px}.search{order:-1;flex:1 1 0}#sortw:empty{display:none}#sortw{order:-1;margin:0}#dds{width:100%;gap:6px}.dd{position:static}#dds .dd{flex:1 1 auto}.dd>summary{padding:0 10px;gap:5px;justify-content:center;font-size:14px}.pop,#sortw .pop{left:0;right:0;width:auto}
+ .frow{flex-wrap:wrap;margin-top:16px;gap:8px}#dds{width:100%;gap:6px}.dd{position:static}#dds .dd{flex:1 1 auto}.dd>summary{padding:0 10px;gap:5px;justify-content:center;font-size:14px}.pop,#sortw .pop{left:0;right:0;width:auto}
  .cell{min-height:62px}.dow{padding:7px 0;text-align:center}.n{margin:0 auto 4px}.ev span,.more{display:none}.ev{height:6px;margin-bottom:2px;pointer-events:none;background:var(--c)!important}.sp{height:6px;margin-bottom:2px}
  .day{grid-template-columns:58px minmax(0,1fr);gap:8px}.dt b{font-size:26px}.dt span{font-size:12px}.row1{grid-template-columns:104px minmax(0,1fr)}.ty{display:none}
 }
