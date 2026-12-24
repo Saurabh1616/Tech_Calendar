@@ -9,6 +9,7 @@
  */
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
+import { pathToFileURL } from 'node:url';
 
 const YEAR = 2027;
 const Y0 = `${YEAR}-01-01`, Y1 = `${YEAR}-12-31`;
@@ -35,6 +36,18 @@ const TAGS = [
   [/fintech|blockchain|web3|crypto|defi/i, 'fintech'], [/health|medical/i, 'health'], [/social good|sustainab|climate|education/i, 'social'],
 ];
 const tagsFor = text => [...new Set(TAGS.filter(([re]) => re.test(text)).map(([, t]) => t))].slice(0, 4);
+
+// Optional card details. Empty values are left out so the JSON stays small.
+const img = u => { const s = String(u || '').replace(/^\/\//, 'https://'); return s.startsWith('https://') ? s : ''; };
+const extras = o => Object.fromEntries(Object.entries(o).filter(([, v]) => v));
+export function unstopPrize(prizes) {
+  let cash = (prizes || []).filter(p => p.cash > 0 && p.currencyCode);
+  const pool = cash.find(p => /total|pool/i.test(p.rank));
+  if (pool) cash = [pool]; // a "total" row already includes the ranks
+  if (!cash.length || new Set(cash.map(p => p.currencyCode)).size > 1) return '';
+  const sum = cash.reduce((n, p) => n + Number(p.cash), 0), cur = cash[0].currencyCode;
+  return new Intl.NumberFormat(cur === 'INR' ? 'en-IN' : 'en-US', { style: 'currency', currency: cur, maximumFractionDigits: 0 }).format(sum);
+}
 
 async function get(url, as = 'json') {
   const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 25000);
@@ -66,6 +79,7 @@ export function parseUnstop(items) {
       start: day, end: day, type: 'hackathon', tags: tagsFor(it.title + ' ' + (it.filters || []).map(f => f.name).join(' ')),
       note: bits.join(' '), url: it.seo_url || (it.public_url ? 'https://unstop.com/' + String(it.public_url).replace(/^\//, '') : 'https://unstop.com/hackathons'),
       status: 'auto', source: 'Unstop',
+      ...extras({ img: img(it.logoUrl2), org, regs: it.registerCount, prize: unstopPrize(it.prizes), closes: String(reg.end_regn_dt || '').slice(0, 10), fee: it.isPaid }),
     });
   }
   return out;
@@ -79,6 +93,21 @@ async function fromUnstop() {
     if (!j?.data?.next_page_url || !items.length) break;
   }
   return all;
+}
+
+// The 700x400 poster is only on each hackathon's own record, so fetch it once per event and reuse it after that.
+export const unstopArt = j => img((j?.data?.competition?.banner_mobile || j?.data?.competition?.mobile_banner)?.image_url);
+async function addArt(events, prev) {
+  const known = new Map(prev.filter(e => e.art).map(e => [e.id, e.art]));
+  const todo = [];
+  for (const e of events) if (e.source === 'Unstop') known.has(e.id) ? e.art = known.get(e.id) : todo.push(e);
+  let failed = 0;
+  await Promise.all(Array.from({ length: 5 }, async () => {
+    for (let e; (e = todo.pop());) {
+      try { const art = unstopArt(await get('https://unstop.com/api/public/competition/' + e.id.slice(1))); if (art) e.art = art; } catch { failed++; }
+    }
+  }));
+  console.log(`Posters: ${events.filter(e => e.art).length} found, ${failed} failed`);
 }
 
 /* ---------------- Devpost ---------------- */
@@ -112,6 +141,7 @@ export function parseDevpost(list) {
       start: d.start, end: d.end, type: 'hackathon', tags: tagsFor(h.title + ' ' + themes),
       note: [online ? 'Online.' : `${loc}${hybrid ? ' and online' : ''}.`, 'Dates are the submission period.', prize && prize !== '$0' ? `Prizes ${prize}.` : '', themes && `Themes: ${themes}.`].filter(Boolean).join(' '),
       url: h.url, status: 'auto', source: 'Devpost',
+      ...extras({ img: img(h.thumbnail_url), org: strip(h.organization_name), regs: h.registrations_count, prize: /[1-9]/.test(prize) ? prize : '', closes: d.end }),
     });
   }
   return out;
@@ -169,6 +199,12 @@ export function dedupe(list, curated) {
   return out.sort((a, b) => a.start.localeCompare(b.start) || a.name.localeCompare(b.name));
 }
 
+// Unstop only lists hackathons that still take sign-ups. Keep the ones that closed until they are over.
+export const keepClosed = (prev, got, today) => {
+  const ids = new Set(got.map(e => e.id));
+  return prev.filter(e => e.source === 'Unstop' && !ids.has(e.id) && e.closes <= today && e.end >= today);
+};
+
 async function main() {
   const curated = JSON.parse(await readFile(CURATED, 'utf8')).events;
   let prev = { events: [], sources: {} };
@@ -179,6 +215,7 @@ async function main() {
     try {
       const got = await fn();
       collected.push(...got);
+      if (name === 'Unstop') collected.push(...keepClosed(prev.events || [], got, new Date().toISOString().slice(0, 10)));
       report[name] = { ok: true, fetched: got.length, at: new Date().toISOString() };
       console.log(`✓ ${name}: ${got.length} events`);
     } catch (err) {
@@ -190,6 +227,7 @@ async function main() {
     if (report[name].ok) report[name].lastOk = report[name].at;
   }
   const events = dedupe(collected, curated);
+  await addArt(events, prev.events || []);
   const body = { updated: new Date().toISOString().slice(0, 10), sources: report, events };
   // Only rewrite when the events changed, so the daily run doesn't make empty commits.
   if (JSON.stringify(prev.events) === JSON.stringify(events)) { console.log('No changes to events.'); return; }
@@ -197,4 +235,4 @@ async function main() {
   console.log(`Wrote ${events.length} auto-imported events for ${YEAR}.`);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) main().catch(e => { console.error(e); process.exit(1); });
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main().catch(e => { console.error(e); process.exit(1); });
