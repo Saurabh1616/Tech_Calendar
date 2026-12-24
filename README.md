@@ -4,8 +4,12 @@ A static calendar of 2027 tech events in India and around the world: hackathons,
 
 ## Features
 
-- Month grid, agenda and full-year views, with a year strip showing how busy each month is (India vs international)
-- Filters for region (India, International, Online), city, event type and topic, plus search
+- Browse view: poster cards with Live/Open badges, prize pools, sign-up counts and time left, sorted by popularity, deadline or date
+- Featured carousel, mini calendar and closing-soon list beside the cards
+- Calendar with a day panel, plus agenda and full-year views. Submission windows longer than 7 days appear on their last day so they don't fill every week
+- Year view opens with a contribution graph: brighter days have more events, and clicking a day opens it in the calendar
+- Dark theme by default, with a light one; animations switch off when the system asks for reduced motion
+- Dropdown filters for type, status, location, city and topic, plus search
 - Star events (saved in the browser) and filter to starred only
 - Event details with Google Calendar links, a `.ics` download per event, and a `.ics` export of everything you have filtered
 - A "dates not announced" list for big events that usually happen that month (Google I/O, re:Invent, IMC, Bengaluru Tech Summit and others)
@@ -16,11 +20,13 @@ A static calendar of 2027 tech events in India and around the world: hackathons,
 
 ```
 index.html          page markup
-assets/styles.css   styles (light and dark follow the system setting)
-assets/app.js       all behaviour
+assets/styles.css   styles (dark by default, light on request)
+assets/dates.js     date rules: badges, time left, which day an event sits on
+assets/app.js       everything else on the page
 data/events.json    hand-checked events
 data/auto-events.json  events pulled in daily by the sync script
 scripts/sync-events.mjs  the sync script
+scripts/*.test.mjs  tests for the sync and the date rules (node --test scripts/)
 .github/workflows/  the daily GitHub Action
 favicon.svg
 404.html
@@ -58,11 +64,12 @@ Every push to the main branch redeploys the site.
 A GitHub Action (`.github/workflows/sync-events.yml`) runs every day at 06:07 IST. It runs `scripts/sync-events.mjs`, which:
 
 - pulls open hackathons from **Unstop** and **Devpost**, and conferences from the **dev.events** RSS feed
+- keeps Unstop hackathons whose registration has closed until they are over
 - keeps only events that fall in 2027 and skips anything already in `data/events.json`
 - writes them to `data/auto-events.json` (it never touches `events.json`)
 - keeps the last good data from a source if that source is down
 
-If anything changed, it commits the file and Vercel redeploys. Auto events show an **Auto** label, and visitors can hide them with the "Auto-imported" chip.
+If anything changed, it commits the file and Vercel redeploys. Posters and logos load from Unstop's and Devpost's own servers; if one is missing the card shows the event title instead. Posters are fetched once per Unstop event, so only the first sync is slow. Auto events name their source in the details panel, and visitors can hide them with "Hand-checked only" under Type.
 
 **One-time setup:**
 1. In the GitHub repo, go to **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions**. Save.
