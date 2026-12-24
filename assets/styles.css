@@ -128,7 +128,7 @@ select{height:40px;width:100%;margin-top:6px;border:1px solid var(--line);backgr
 .dow{font-size:13px;color:var(--mut);padding:9px 10px;background:var(--card);font-weight:500}
 .cell{background:var(--card);min-height:122px;padding:5px 0 6px;cursor:pointer;transition:background .15s;position:relative}
 .cell.out{background:var(--bg);cursor:default}.cell:not(.out):hover{background:var(--up)}
-.cell.sel{box-shadow:inset 0 0 0 2px var(--acc);z-index:1}
+.cell.sel{box-shadow:inset 0 0 0 2px var(--acc)}
 .n{display:grid;place-items:center;min-width:26px;height:26px;margin:0 5px 4px;border-radius:7px;font-weight:600;font-size:13px}
 .past .n{color:var(--mut)}.sel .n{background:var(--btn);color:var(--btnink)}.today .n{box-shadow:0 0 0 2px var(--acc)}
 .ev{display:block;position:relative;z-index:1;width:calc(100% + 1px);height:22px;margin:0 0 3px;font-size:12px;font-weight:600;line-height:22px;color:light-dark(color-mix(in srgb,var(--c) 70%,#000),color-mix(in srgb,var(--c) 45%,#fff));background:light-dark(color-mix(in srgb,var(--c) 20%,#fff),color-mix(in srgb,var(--c) 32%,#1d1d20));transition:background .15s,color .15s}
