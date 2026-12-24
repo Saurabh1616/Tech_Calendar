@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "sources": {
   "Unstop": {
    "ok": true,
-   "fetched": 253,
-   "at": "2026-12-23T06:27:47.256Z",
-   "lastOk": "2026-12-23T06:27:47.256Z"
+   "fetched": 270,
+   "at": "2026-12-24T06:38:11.892Z",
+   "lastOk": "2026-12-24T06:38:11.892Z"
   },
   "Devpost": {
    "ok": true,
    "fetched": 135,
-   "at": "2026-12-23T06:27:49.699Z",
-   "lastOk": "2026-12-23T06:27:49.699Z"
+   "at": "2026-12-24T06:38:14.194Z",
+   "lastOk": "2026-12-24T06:38:14.194Z"
   },
   "dev.events": {
    "ok": true,
-   "fetched": 99,
-   "at": "2026-12-23T06:27:49.881Z",
-   "lastOk": "2026-12-23T06:27:49.881Z"
+   "fetched": 98,
+   "at": "2026-12-24T06:38:14.470Z",
+   "lastOk": "2026-12-24T06:38:14.470Z"
   }
  },
  "events": [
@@ -396,6 +396,23 @@
    "source": "Devpost"
   },
   {
+   "id": "d32340",
+   "name": "NUS FinTech Summit 2027",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2026-12-23",
+   "end": "2027-01-12",
+   "type": "hackathon",
+   "tags": [
+    "fintech"
+   ],
+   "note": "Online. Dates are the submission period. Themes: Fintech.",
+   "url": "https://nus-fintech-summit-2027.devpost.com/",
+   "status": "auto",
+   "source": "Devpost"
+  },
+  {
    "id": "d32296",
    "name": "12 days of AI",
    "city": "Online",
@@ -589,7 +606,7 @@
     "ai",
     "health"
    ],
-   "note": "Online. Dates are the submission period. Prizes $97,922. Themes: Health, Machine Learning/AI, Beginner Friendly.",
+   "note": "Online. Dates are the submission period. Prizes $98,082. Themes: Health, Machine Learning/AI, Beginner Friendly.",
    "url": "https://frost-byte.devpost.com/",
    "status": "auto",
    "source": "Devpost"
@@ -626,6 +643,23 @@
    "url": "https://ipc-26-winter-hackathon.devpost.com/",
    "status": "auto",
    "source": "Devpost"
+  },
+  {
+   "id": "u1880095",
+   "name": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
+   "city": "Navi Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "type": "hackathon",
+   "tags": [
+    "ai"
+   ],
+   "note": "By D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai. Hybrid. Registration closes 2027-01-01. Teams of 1 to 2. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
+   "status": "auto",
+   "source": "Unstop"
   },
   {
    "id": "u1841367",
@@ -775,6 +809,23 @@
    "source": "dev.events"
   },
   {
+   "id": "u1882095",
+   "name": "UNBound 1.0: 24-Hour Hackathon",
+   "city": "Bhopal",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "type": "hackathon",
+   "tags": [
+    "health"
+   ],
+   "note": "By VIT Bhopal University (VIT), Bhopal. Registration closes 2026-12-31. Teams of 1 to 6. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/unbound-10-24-hour-hackathon-vit-bhopal-university-vit-bhopal-1882095",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
    "id": "u1881048",
    "name": "Winter Data analytics Hackathon",
    "city": "Online",
@@ -809,19 +860,40 @@
    "source": "Unstop"
   },
   {
-   "id": "v094e304378",
-   "name": "C++ & C# Coding Mentoring & Study Q&A Zoom Interactive CppMSG",
+   "id": "u1877348",
+   "name": "DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualization)",
    "city": "Online",
    "country": "Online",
    "region": "online",
    "start": "2027-01-04",
    "end": "2027-01-04",
-   "type": "community",
-   "tags": [],
-   "note": "C/C++, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/c-and-c-coding-mentoring-and-study-q-and-a-zoom-interactive-cpp-msg-317837593",
+   "type": "hackathon",
+   "tags": [
+    "opensource",
+    "health"
+   ],
+   "note": "By ABES Engineering College. Online. Registration closes 2027-01-04. Teams of 1. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visualization-abes-engineering-college-1877348",
    "status": "auto",
-   "source": "dev.events"
+   "source": "Unstop"
+  },
+  {
+   "id": "u1877356",
+   "name": "DV Python Debugging Test - Unit 4 Set 2 (Interactive Visualization)",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "type": "hackathon",
+   "tags": [
+    "opensource",
+    "health"
+   ],
+   "note": "By ABES Engineering College. Online. Registration closes 2027-01-04. Teams of 1. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356",
+   "status": "auto",
+   "source": "Unstop"
   },
   {
    "id": "u1870094",
@@ -841,21 +913,6 @@
    "source": "Unstop"
   },
   {
-   "id": "u1839918",
-   "name": "HackTheFuture Hackathon",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-04",
-   "end": "2027-01-04",
-   "type": "hackathon",
-   "tags": [],
-   "note": "By BuildX. Online. Registration closes 2026-12-23. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
-   "url": "https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918",
-   "status": "auto",
-   "source": "Unstop"
-  },
-  {
    "id": "u1874207",
    "name": "YSEC ARENA 2027 | International CTF | ₹1,05,000 Cash Prize Pool",
    "city": "Online",
@@ -869,6 +926,23 @@
    ],
    "note": "By YSecCyber Institute. Online. Registration closes 2027-01-02. Teams of 1. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
+   "id": "u1882169",
+   "name": "Agentic AI Hackathon | Ignisia27: MIT-WPU International Tech Fest",
+   "city": "Pune",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "type": "hackathon",
+   "tags": [
+    "ai"
+   ],
+   "note": "By MIT World Peace University, Pune, Maharashtra. Hybrid. Registration closes 2027-01-05. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169",
    "status": "auto",
    "source": "Unstop"
   },
@@ -937,6 +1011,21 @@
    "source": "dev.events"
   },
   {
+   "id": "v28227f1b3e",
+   "name": "Film Club - Grosse Pointe Blank",
+   "city": "Lexington",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/film-club-grosse-pointe-blank-317930971",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "v77cd02289e",
    "name": "GitLab Community Office Hours",
    "city": "Online",
@@ -948,6 +1037,38 @@
    "tags": [],
    "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
    "url": "https://dev.events/conferences/git-lab-community-office-hours-317847226",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "v07de112a2c",
+   "name": "Going Meta S04E03 – Graphs With Meaning: Relate Meets the Ontology Spec",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/going-meta-s04-e03-graphs-with-meaning-relate-meets-the-ontology-spec-317932332",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "v924604beb0",
+   "name": "Is 2027 Your Year to Start? Ask Founder Institute Anything",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "type": "community",
+   "tags": [
+    "startup"
+   ],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/is-2027-your-year-to-start-ask-founder-institute-anything-317931895",
    "status": "auto",
    "source": "dev.events"
   },
@@ -1015,6 +1136,23 @@
    "source": "Unstop"
   },
   {
+   "id": "v54f33396a5",
+   "name": "PyData London - 113th Meetup",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "intl",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "type": "community",
+   "tags": [
+    "data"
+   ],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/py-data-london-113th-meetup-317930636",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "v779aa33270",
    "name": "regular NixOS Meetup @c-base",
    "city": "Berlin",
@@ -1041,6 +1179,38 @@
    "tags": [],
    "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
    "url": "https://dev.events/conferences/weekly-dev-chat-317852134",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "v3bf5e52556",
+   "name": "Art Tech & Game Coffee Meetup",
+   "city": "Eugene",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "type": "community",
+   "tags": [
+    "gaming"
+   ],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/art-tech-and-game-coffee-meetup-317862807",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "v38288d2703",
+   "name": "Beer.js: post-coworking social time",
+   "city": "Mesa",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/beer-js-post-coworking-social-time-qflbhtykccbjb",
    "status": "auto",
    "source": "dev.events"
   },
@@ -1090,6 +1260,21 @@
    "source": "Unstop"
   },
   {
+   "id": "v44b29673fe",
+   "name": "Coffee, co-working, & collab",
+   "city": "Mesa",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/coffee-co-working-and-collab-wbmfltykccbjb",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "vaf14f39be7",
    "name": "How to Build Your Personal Brand with AI in 2027",
    "city": "Online",
@@ -1105,6 +1290,21 @@
    "url": "https://dev.events/conferences/how-to-build-your-personal-brand-with-ai-in-2027-317858322",
    "status": "auto",
    "source": "dev.events"
+  },
+  {
+   "id": "u1883068",
+   "name": "INVERTIX'27",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Jeppiaar Engineering College (JEC), Chennai. Online. Registration closes 2027-01-06. Teams of 1 to 2. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
+   "status": "auto",
+   "source": "Unstop"
   },
   {
    "id": "u1864011",
@@ -1124,19 +1324,17 @@
    "source": "Unstop"
   },
   {
-   "id": "ve1bed2ba62",
-   "name": "Tech Startups in the Pub, Oxford Street - Relaxed Networking",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "intl",
+   "id": "v606828e5cb",
+   "name": "regular NixOS Meetup @internet",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
    "start": "2027-01-06",
    "end": "2027-01-06",
    "type": "community",
-   "tags": [
-    "startup"
-   ],
+   "tags": [],
    "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/tech-startups-in-the-pub-oxford-street-relaxed-networking-tgnlcvykccbjb",
+   "url": "https://dev.events/conferences/regular-nix-os-meetup-internet-317863289",
    "status": "auto",
    "source": "dev.events"
   },
@@ -1205,6 +1403,21 @@
    "source": "Unstop"
   },
   {
+   "id": "u1857225",
+   "name": "UEC BuildFest Hackathon 2027",
+   "city": "Ujjain",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Ujjain Engineering College (UEC), Ujjain. Hybrid. Registration closes 2026-12-30. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/uec-buildfest-hackathon-2027-uec-buildfest-ujjain-engineering-college-uec-ujjain-1857225",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
    "id": "u1882204",
    "name": "VERTEX INNOVATE 2027",
    "city": "Coimbatore",
@@ -1218,6 +1431,23 @@
    ],
    "note": "By JM VERTEX TECHNOLOGIES PVT LTD. Registration closes 2027-01-07. Teams of 2 to 5. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
+   "id": "u1874525",
+   "name": "Beyond Tomorrow Summit Chapter 2",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "type": "hackathon",
+   "tags": [
+    "health"
+   ],
+   "note": "By DataNovathon. Online. Registration closes 2027-01-02. Teams of 1 to 5. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
    "status": "auto",
    "source": "Unstop"
   },
@@ -1321,6 +1551,23 @@
    "source": "Unstop"
   },
   {
+   "id": "v6e1d499100",
+   "name": "EVSec CitySec Meet-up: Security & Beer",
+   "city": "Tempe",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "type": "community",
+   "tags": [
+    "security"
+   ],
+   "note": "Cybersecurity / InfoSec, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/ev-sec-city-sec-meet-up-security-and-beer-317936264",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "v52d174b559",
    "name": "Friday Morning Code + Commiserate",
    "city": "Online",
@@ -1366,23 +1613,6 @@
    "source": "Unstop"
   },
   {
-   "id": "d32340",
-   "name": "NUS FinTech Summit 2027",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-08",
-   "end": "2027-01-12",
-   "type": "hackathon",
-   "tags": [
-    "fintech"
-   ],
-   "note": "Online. Dates are the submission period. Themes: Fintech.",
-   "url": "https://nus-fintech-summit-2027.devpost.com/",
-   "status": "auto",
-   "source": "Devpost"
-  },
-  {
    "id": "u1814983",
    "name": "Protothon 2k26",
    "city": "Chennai",
@@ -1413,21 +1643,6 @@
    "url": "https://unstop.com/hackathons/swarm-hackathon-sri-shakthi-institute-of-engineeing-and-technology-1847824",
    "status": "auto",
    "source": "Unstop"
-  },
-  {
-   "id": "vdc9113d18d",
-   "name": "Tell us your idea and get feedback",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-08",
-   "end": "2027-01-08",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/tell-us-your-idea-and-get-feedback-317862099",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "u1845922",
@@ -1523,6 +1738,23 @@
    "tags": [],
    "note": "By GLA University (GLAU), Uttar Pradesh. Online. Registration closes 2027-01-10. Teams of 1. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/dsa-war-gla-university-glau-uttar-pradesh-1831784",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
+   "id": "u1861730",
+   "name": "Innov-AI-thon",
+   "city": "Sangareddi",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "type": "hackathon",
+   "tags": [
+    "ai"
+   ],
+   "note": "By Indian Institute of Technology (IIT), Hyderabad. Hybrid. Registration closes 2026-12-25. Teams of 1 to 3. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730",
    "status": "auto",
    "source": "Unstop"
   },
@@ -1623,21 +1855,6 @@
    "source": "Unstop"
   },
   {
-   "id": "v21757e55a0",
-   "name": "BoGo - Boston Godot Developers Group!",
-   "city": "Cambridge",
-   "country": "United States",
-   "region": "intl",
-   "start": "2027-01-11",
-   "end": "2027-01-11",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/bo-go-boston-godot-developers-group-317911568",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
    "id": "u1865172",
    "name": "Data Blitz 2026",
    "city": "Online",
@@ -1686,23 +1903,6 @@
    "source": "Unstop"
   },
   {
-   "id": "u1861730",
-   "name": "Innov-AI-thon",
-   "city": "Sangareddi",
-   "country": "India",
-   "region": "in",
-   "start": "2027-01-11",
-   "end": "2027-01-11",
-   "type": "hackathon",
-   "tags": [
-    "ai"
-   ],
-   "note": "By Indian Institute of Technology (IIT), Hyderabad. Hybrid. Registration closes 2026-12-25. Teams of 1 to 3. Date shown is the end date listed on Unstop.",
-   "url": "https://unstop.com/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730",
-   "status": "auto",
-   "source": "Unstop"
-  },
-  {
    "id": "u1860594",
    "name": "Open Source Code Camp 2.0 – Open-Source Coding Competition",
    "city": "Online",
@@ -1721,6 +1921,36 @@
    "source": "Unstop"
   },
   {
+   "id": "v2b3fe8ccd5",
+   "name": "#92 Code Review",
+   "city": "Frankfurt",
+   "country": "Germany",
+   "region": "intl",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/92-code-review-317933937",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "vb6a9d4908a",
+   "name": "Code For Münster Hacknight",
+   "city": "Munster",
+   "country": "Germany",
+   "region": "intl",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/code-for-muenster-hacknight-317934893",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "v9a2133f15a",
    "name": "Game Club: January",
    "city": "Creve Coeur",
@@ -1734,21 +1964,6 @@
    ],
    "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
    "url": "https://dev.events/conferences/game-club-january-317917405",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "vc773a4b7c4",
-   "name": "Unlocking the Native Ecosystem for Clojure (by Dmitri Sotnikov, Burin Choomnuan)",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-12",
-   "end": "2027-01-12",
-   "type": "community",
-   "tags": [],
-   "note": "Clojure, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/unlocking-the-native-ecosystem-for-clojure-by-dmitri-sotnikov-burin-choomnuan-317922628",
    "status": "auto",
    "source": "dev.events"
   },
@@ -1820,23 +2035,6 @@
    "source": "dev.events"
   },
   {
-   "id": "v651283fd79",
-   "name": "SIBB Incubator 2027: Info Session & AMA on the Berlin Startup Stipendium Event",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-13",
-   "end": "2027-01-13",
-   "type": "community",
-   "tags": [
-    "startup"
-   ],
-   "note": "Startup, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/sibb-incubator-2027-info-session-and-ama-on-the-berlin-startup-stipendium-event-317845951",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
    "id": "u1786997",
    "name": "Singularity",
    "city": "Pitampura",
@@ -1872,19 +2070,17 @@
    "source": "dev.events"
   },
   {
-   "id": "v56410b31c8",
-   "name": "What's new in Kubernetes v1.38 - The lotus of the heart!",
+   "id": "vf9ed4f0bf1",
+   "name": "UX Life & Careers, weekly co-working: Birds of a Feather (BOF)",
    "city": "Online",
    "country": "Online",
    "region": "online",
    "start": "2027-01-13",
    "end": "2027-01-13",
    "type": "community",
-   "tags": [
-    "cloud"
-   ],
-   "note": "Docker / Kubernetes, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/what-s-new-in-kubernetes-v1-38-the-lotus-of-the-heart-317915150",
+   "tags": [],
+   "note": "UI / UX, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/ux-life-and-careers-weekly-co-working-birds-of-a-feather-bof-pfsjbvykccbrb",
    "status": "auto",
    "source": "dev.events"
   },
@@ -1906,19 +2102,17 @@
    "source": "dev.events"
   },
   {
-   "id": "vd45e316fe2",
-   "name": "GitHub Copilot App Hands-On: Canvases and Automations",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
+   "id": "v2532d83121",
+   "name": "Coders League Low-Pressure Social Get-Together",
+   "city": "Woodfin",
+   "country": "United States",
+   "region": "intl",
    "start": "2027-01-14",
    "end": "2027-01-14",
    "type": "community",
-   "tags": [
-    "opensource"
-   ],
-   "note": "Open Source, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/git-hub-copilot-app-hands-on-canvases-and-automations-317825545",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/coders-league-low-pressure-social-get-together-lwwqttykccbsb",
    "status": "auto",
    "source": "dev.events"
   },
@@ -1953,23 +2147,6 @@
    ],
    "note": "Artificial Intelligence (AI), conference. Start date from dev.events; check the event page for the full schedule.",
    "url": "https://dev.events/conferences/open-agent-conference-2027-hhsaymoa",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "v1f3acb8846",
-   "name": "Tech Startups on the Rooftop, Lisbon - Relaxed Networking",
-   "city": "Lisboa",
-   "country": "Portugal",
-   "region": "intl",
-   "start": "2027-01-14",
-   "end": "2027-01-14",
-   "type": "community",
-   "tags": [
-    "startup"
-   ],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/tech-startups-on-the-rooftop-lisbon-relaxed-networking-317908243",
    "status": "auto",
    "source": "dev.events"
   },
@@ -2017,7 +2194,7 @@
    "end": "2027-01-15",
    "type": "hackathon",
    "tags": [],
-   "note": "By Birla Institute of Technology (BIT), Mesra, Patna Campus. Hybrid. Registration closes 2026-12-31. Teams of 1 to 2. Date shown is the end date listed on Unstop.",
+   "note": "By Birla Institute of Technology (BIT), Mesra, Patna Campus. Hybrid. Registration closes 2026-12-31. Teams of 1. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/competitive-programming-technika-birla-institute-of-technology-bit-mesra-patna-campus-1868499",
    "status": "auto",
    "source": "Unstop"
@@ -2108,6 +2285,23 @@
    "source": "Unstop"
   },
   {
+   "id": "u1652247",
+   "name": "National Research & Cloud Innovation Challenge Season 4 by 3SVK — Powered by Adaption Labs | 5K+ Registrations",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "type": "hackathon",
+   "tags": [
+    "cloud"
+   ],
+   "note": "By Jawaharlal Nehru Technological University (JNTUH), Hyderabad. Online. Registration closes 2027-01-15. Teams of 1 to 3. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/cloud-innovation-challenge-jawaharlal-nehru-technological-university-jntuh-hyderabad-1652247",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
    "id": "u1801235",
    "name": "OrbitX - Premier Hackathon by Cosmos: The Science Club",
    "city": "Jaipur",
@@ -2138,19 +2332,17 @@
    "source": "Unstop"
   },
   {
-   "id": "v211d3f05c5",
-   "name": "Tech Startups in the Pub, Shoreditch - Relaxed Networking",
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "intl",
+   "id": "v7bc395983e",
+   "name": "Your Operating Model Is Already Wrong",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
    "start": "2027-01-15",
    "end": "2027-01-15",
    "type": "community",
-   "tags": [
-    "startup"
-   ],
+   "tags": [],
    "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/tech-startups-in-the-pub-shoreditch-relaxed-networking-wfnlcvykccbtb",
+   "url": "https://dev.events/conferences/your-operating-model-is-already-wrong-317929119",
    "status": "auto",
    "source": "dev.events"
   },
@@ -2219,6 +2411,23 @@
    "url": "https://dragonhacks-2027.devpost.com/",
    "status": "auto",
    "source": "Devpost"
+  },
+  {
+   "id": "v44720b85c6",
+   "name": "Hype o'clock Game Dev & Tea Time",
+   "city": "Oakland",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "type": "community",
+   "tags": [
+    "gaming"
+   ],
+   "note": "Game dev, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/hype-o-clock-game-dev-and-tea-time-317841443",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "v476310e0e5",
@@ -2348,6 +2557,21 @@
    "source": "Unstop"
   },
   {
+   "id": "v1e56ca386e",
+   "name": "Microsoft Ignite //localhost: Abu Dhabi",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "region": "intl",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "type": "community",
+   "tags": [],
+   "note": "Microsoft, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/microsoft-ignite-localhost-abu-dhabi-317932423",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "u1855669",
    "name": "AI-Agentathon",
    "city": "Coimbatore",
@@ -2365,52 +2589,20 @@
    "source": "Unstop"
   },
   {
-   "id": "vb67b7d3590",
-   "name": "Architecture Coaching",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-18",
-   "end": "2027-01-18",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/architecture-coaching-317414372",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "v11d171641d",
-   "name": "From Demo to Production: Build an AI Helpdesk Agent with Copilot Studio, MCP, Sk",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-18",
-   "end": "2027-01-18",
-   "type": "community",
-   "tags": [
-    "ai",
-    "startup"
-   ],
-   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/from-demo-to-production-build-an-ai-helpdesk-agent-with-copilot-studio-mcp-sk-317834098",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "v41da760283",
-   "name": "GameDev Coworking",
-   "city": "Cary",
-   "country": "United States",
+   "id": "v1cc7050d59",
+   "name": "AWS User Group Pavia - AI-Driven Development LifeCycle",
+   "city": "Pavia",
+   "country": "Italy",
    "region": "intl",
    "start": "2027-01-18",
    "end": "2027-01-18",
    "type": "community",
    "tags": [
-    "gaming"
+    "ai",
+    "cloud"
    ],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/game-dev-coworking-jbhzbvykccbxb",
+   "note": "AWS, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/aws-user-group-pavia-ai-driven-development-life-cycle-317930180",
    "status": "auto",
    "source": "dev.events"
   },
@@ -2430,20 +2622,19 @@
    "source": "dev.events"
   },
   {
-   "id": "v629e8ad7f3",
-   "name": "174. spotkanie Wroc.NET - Czy AI naprawi Ci produkcję? (Gołębiowski, Warda)",
-   "city": "Wroclaw",
-   "country": "Poland",
+   "id": "ved19c699d1",
+   "name": "AWS Swiss User Meetup Bern",
+   "city": "Bern",
+   "country": "Switzerland",
    "region": "intl",
    "start": "2027-01-19",
    "end": "2027-01-19",
    "type": "community",
    "tags": [
-    "ai",
-    "opensource"
+    "cloud"
    ],
-   "note": ".NET, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/174-spotkanie-wroc-net-czy-ai-naprawi-ci-produkcje-golebiowski-warda-317912707",
+   "note": "AWS, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/aws-swiss-user-meetup-bern-317908066",
    "status": "auto",
    "source": "dev.events"
   },
@@ -2476,6 +2667,23 @@
    "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
    "status": "auto",
    "source": "Unstop"
+  },
+  {
+   "id": "v874cd7f961",
+   "name": "Game Club: Bastion",
+   "city": "Creve Coeur",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "type": "community",
+   "tags": [
+    "gaming"
+   ],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/game-club-bastion-317928969",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "v5422457eaf",
@@ -2525,21 +2733,6 @@
    "url": "https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898",
    "status": "auto",
    "source": "Unstop"
-  },
-  {
-   "id": "v15636c91e2",
-   "name": "Open Hax",
-   "city": "Jacksonville",
-   "country": "United States",
-   "region": "intl",
-   "start": "2027-01-19",
-   "end": "2027-01-19",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/open-hax-llklbtykccbzb",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "v0d8a92404e",
@@ -2612,28 +2805,11 @@
    "start": "2027-01-20",
    "end": "2027-01-20",
    "type": "hackathon",
-   "tags": [
-    "health"
-   ],
-   "note": "By Tech Fusion Club. Registration closes 2027-01-11. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "tags": [],
+   "note": "By Tech Fusion Club. Hybrid. Registration closes 2027-01-11. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933",
    "status": "auto",
    "source": "Unstop"
-  },
-  {
-   "id": "v9f21e1ef19",
-   "name": "In-Person Hack Night and New Member Orientation",
-   "city": "Cambridge",
-   "country": "United States",
-   "region": "intl",
-   "start": "2027-01-20",
-   "end": "2027-01-20",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/in-person-hack-night-and-new-member-orientation-317839247",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "u1862838",
@@ -2651,6 +2827,21 @@
    "url": "https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838",
    "status": "auto",
    "source": "Unstop"
+  },
+  {
+   "id": "v98dcfb2ec3",
+   "name": "Weekly Tech Social - Code and Coffee (Wednesday)",
+   "city": "York",
+   "country": "United Kingdom",
+   "region": "intl",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/weekly-tech-social-code-and-coffee-wednesday-lhpzbvykccbbc",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "d29914",
@@ -2688,19 +2879,36 @@
    "source": "dev.events"
   },
   {
-   "id": "v47be312651",
-   "name": "Agile PM Roundtable: Managing Through Conflict",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
+   "id": "u1883946",
+   "name": "Alice, Bob, Go!",
+   "city": "Jaipur",
+   "country": "India",
+   "region": "in",
    "start": "2027-01-21",
    "end": "2027-01-21",
-   "type": "community",
-   "tags": [],
-   "note": "Agile, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/agile-pm-roundtable-managing-through-conflict-316596465",
+   "type": "hackathon",
+   "tags": [
+    "opensource"
+   ],
+   "note": "By LNM Institute of Information Technology (LNMIIT), Jaipur. Registration closes 2027-01-21. Teams of 1. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/alice-bob-go-lnm-institute-of-information-technology-lnmiit-jaipur-1883946",
    "status": "auto",
-   "source": "dev.events"
+   "source": "Unstop"
+  },
+  {
+   "id": "u1883942",
+   "name": "Coding Cascade",
+   "city": "Jaipur",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By LNM Institute of Information Technology (LNMIIT), Jaipur. Registration closes 2027-01-21. Teams of 3. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/coding-cascade-lnm-institute-of-information-technology-lnmiit-jaipur-1883942",
+   "status": "auto",
+   "source": "Unstop"
   },
   {
    "id": "u1845918",
@@ -2720,19 +2928,19 @@
    "source": "Unstop"
   },
   {
-   "id": "v5f36f06a98",
-   "name": "GitHub Copilot Dev Days",
-   "city": "Orebro",
-   "country": "Sweden",
-   "region": "intl",
+   "id": "v6dbf691a2b",
+   "name": "Global AI Connect Business Central",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
    "start": "2027-01-21",
    "end": "2027-01-21",
    "type": "community",
    "tags": [
-    "opensource"
+    "ai"
    ],
-   "note": "Open Source, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/git-hub-copilot-dev-days-317906416",
+   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/global-ai-connect-business-central-317933155",
    "status": "auto",
    "source": "dev.events"
   },
@@ -2752,6 +2960,40 @@
    "source": "Unstop"
   },
   {
+   "id": "u1883952",
+   "name": "LNMHacks 9.0: CTF 4.O",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "hackathon",
+   "tags": [
+    "security"
+   ],
+   "note": "By LNM Institute of Information Technology (LNMIIT), Jaipur. Online. Registration closes 2027-01-21. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
+   "id": "u1883949",
+   "name": "LNMHacks 9.0: Hackathon",
+   "city": "Jaipur",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "hackathon",
+   "tags": [
+    "health"
+   ],
+   "note": "By LNM Institute of Information Technology (LNMIIT), Jaipur. Registration closes 2027-01-21. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/lnmhacks-90-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1883949",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
    "id": "u1879273",
    "name": "OpenGrid 1.0",
    "city": "Online",
@@ -2763,6 +3005,38 @@
    "tags": [],
    "note": "By HackHire. Online. Registration closes 2027-01-06. Teams of 2 to 6. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
+   "id": "u1884677",
+   "name": "Product Management Hackathon",
+   "city": "Jaipur",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "hackathon",
+   "tags": [
+    "startup"
+   ],
+   "note": "By LNM Institute of Information Technology (LNMIIT), Jaipur. Hybrid. Registration closes 2027-01-21. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/product-management-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884677",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
+   "id": "u1884813",
+   "name": "QuantAI Hackathon",
+   "city": "Jaipur",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By LNM Institute of Information Technology (LNMIIT), Jaipur. Hybrid. Registration closes 2027-01-21. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/quantai-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884813",
    "status": "auto",
    "source": "Unstop"
   },
@@ -2814,6 +3088,23 @@
    "url": "https://intuition-v13-0-32403.devpost.com/",
    "status": "auto",
    "source": "Devpost"
+  },
+  {
+   "id": "v47c10b9ee6",
+   "name": "1st Spindle City Gaming Expo",
+   "city": "Cohoes",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "type": "community",
+   "tags": [
+    "gaming"
+   ],
+   "note": "Game dev, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/1st-spindle-city-gaming-expo-317239514",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "v1293e86522",
@@ -3011,6 +3302,38 @@
    "source": "Unstop"
   },
   {
+   "id": "u1858769",
+   "name": "VishwaNova 2.0: National Level Project Hackathon 2027",
+   "city": "Pune",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By MIT World Peace University, Pune, Maharashtra. Hybrid. Registration closes 2026-12-25. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
+   "id": "u1883713",
+   "name": "DataQuest 2027",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "type": "hackathon",
+   "tags": [
+    "data"
+   ],
+   "note": "By Indian Institute of Technology (IIT), Kharagpur. Online. Registration closes 2027-01-02. Teams of 1 to 3. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
    "id": "u1857389",
    "name": "Hack Devengers 3.0",
    "city": "Online",
@@ -3107,6 +3430,23 @@
    "source": "Devpost"
   },
   {
+   "id": "v62a6c166b9",
+   "name": "Cloud-Native & Platform Engineering Meetup Jan 2027 @schwarz digits",
+   "city": "Sofia",
+   "country": "Bulgaria",
+   "region": "intl",
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "type": "community",
+   "tags": [
+    "cloud"
+   ],
+   "note": "Cloud, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/cloud-native-and-platform-engineering-meetup-jan-2027-schwarz-digits-317930891",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "u1858148",
    "name": "Evolvers Hyderabad Season 2",
    "city": "Hyderabad",
@@ -3122,21 +3462,6 @@
    "url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
    "status": "auto",
    "source": "Unstop"
-  },
-  {
-   "id": "v2f2d80d895",
-   "name": "Free Webinar: Marketing Intelligence Decoded",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-26",
-   "end": "2027-01-26",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/free-webinar-marketing-intelligence-decoded-317907225",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "d31800",
@@ -3220,6 +3545,23 @@
    "source": "Devpost"
   },
   {
+   "id": "vc7fad89592",
+   "name": "NEWLINUX ~ New Linux Users Group for beginners",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "type": "community",
+   "tags": [
+    "opensource"
+   ],
+   "note": "Linux / OS, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/newlinux-new-linux-users-group-for-beginners-317923045",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "u1840412",
    "name": "OfEd Agent Engineering Hackathon 2027: Data, Evals & Optimisation – Build and Measure AI Agents",
    "city": "Online",
@@ -3237,6 +3579,21 @@
    "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
    "status": "auto",
    "source": "Unstop"
+  },
+  {
+   "id": "v0bf1ca498d",
+   "name": "Portland Geek Dinner - Hillsboro!",
+   "city": "Hillsboro",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/portland-geek-dinner-hillsboro-316963329",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "v683ddffb5f",
@@ -3348,38 +3705,6 @@
    "source": "Unstop"
   },
   {
-   "id": "ve7aa63072d",
-   "name": "Romandie Part II - AWS re:Invent re:Cap 2026",
-   "city": "Petit-Lancy",
-   "country": "Switzerland",
-   "region": "intl",
-   "start": "2027-01-28",
-   "end": "2027-01-28",
-   "type": "community",
-   "tags": [
-    "cloud"
-   ],
-   "note": "AWS, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/romandie-part-ii-aws-re-invent-re-cap-2026-317921163",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "u1844833",
-   "name": "WCE Hackathon 2027",
-   "city": "Sangli",
-   "country": "India",
-   "region": "in",
-   "start": "2027-01-28",
-   "end": "2027-01-28",
-   "type": "hackathon",
-   "tags": [],
-   "note": "By Walchand College of Engineering. Registration closes 2026-12-23. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
-   "url": "https://unstop.com/hackathons/wce-hackathon-2027-walchand-college-of-engineering-1844833",
-   "status": "auto",
-   "source": "Unstop"
-  },
-  {
    "id": "u1792152",
    "name": "Agri-Tech Hackathon 2027: 24 Hours to Hack the Harvest",
    "city": "Mumbai",
@@ -3412,23 +3737,6 @@
    "source": "Devpost"
   },
   {
-   "id": "v1e00c31653",
-   "name": "Global Game Jam 2027 - Hannover",
-   "city": "Hannover",
-   "country": "Germany",
-   "region": "intl",
-   "start": "2027-01-29",
-   "end": "2027-01-29",
-   "type": "community",
-   "tags": [
-    "gaming"
-   ],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/global-game-jam-2027-hannover-317837705",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
    "id": "d32297",
    "name": "hack55",
    "city": "Online",
@@ -3444,23 +3752,6 @@
    "url": "https://hack55.devpost.com/",
    "status": "auto",
    "source": "Devpost"
-  },
-  {
-   "id": "vd7b9ee9961",
-   "name": "[Online] Global Game Jam 2027",
-   "city": "Memphis",
-   "country": "United States",
-   "region": "intl",
-   "start": "2027-01-30",
-   "end": "2027-01-30",
-   "type": "community",
-   "tags": [
-    "gaming"
-   ],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/online-global-game-jam-2027-317915460",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "v5b2acdc289",
@@ -3510,6 +3801,24 @@
    "source": "Unstop"
   },
   {
+   "id": "v59358118fd",
+   "name": "Flutter : Motion in Live Games & AI That Cracks Puzzles",
+   "city": "Charlotte",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "type": "community",
+   "tags": [
+    "ai",
+    "gaming"
+   ],
+   "note": "Flutter, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/flutter-motion-in-live-games-and-ai-that-cracks-puzzles-317928820",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "u1876816",
    "name": "Hackcelerate '27 - National Level 24-Hour Innovation Hackathon",
    "city": "Chennai",
@@ -3525,19 +3834,19 @@
    "source": "Unstop"
   },
   {
-   "id": "veba307711e",
-   "name": "Microsoft Ignite //localhost:Ahmedabad",
-   "city": "Ahmedabad",
+   "id": "u1879265",
+   "name": "INNERVE 11",
+   "city": "Pune",
    "country": "India",
    "region": "in",
    "start": "2027-01-30",
    "end": "2027-01-30",
-   "type": "community",
+   "type": "hackathon",
    "tags": [],
-   "note": "Microsoft, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/microsoft-ignite-localhost-ahmedabad-317575498",
+   "note": "By Army Institute of Technology (AIT), Pune. Hybrid. Registration closes 2026-12-31. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/innerve-11-army-institute-of-technology-ait-pune-1879265",
    "status": "auto",
-   "source": "dev.events"
+   "source": "Unstop"
   },
   {
    "id": "u1844726",
@@ -3588,21 +3897,6 @@
    ],
    "note": "By St. Peter's Engineering College (SPEC), Hyderabad, Telangana. Registration closes 2027-01-25. Teams of 1. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/promptwars-hyderabad-2026-ai-prompt-engineering-competition-st-peters-engineering-college-spec-hyderabad-tela-1765597",
-   "status": "auto",
-   "source": "Unstop"
-  },
-  {
-   "id": "u1858769",
-   "name": "VishwaNova 2.0: National Level Project Hackathon 2027",
-   "city": "Pune",
-   "country": "India",
-   "region": "in",
-   "start": "2027-01-30",
-   "end": "2027-01-30",
-   "type": "hackathon",
-   "tags": [],
-   "note": "By MIT World Peace University, Pune, Maharashtra. Hybrid. Registration closes 2026-12-25. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
-   "url": "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769",
    "status": "auto",
    "source": "Unstop"
   },
@@ -3806,7 +4100,7 @@
   },
   {
    "id": "u1842145",
-   "name": "GRAB THE TECH Hackathon 2026–27",
+   "name": "GRAB THE TECH x THE CODE VIBES Hackathon 2026–27",
    "city": "Dehradun",
    "country": "India",
    "region": "in",
@@ -3852,6 +4146,23 @@
    "source": "Unstop"
   },
   {
+   "id": "v35bbda0aea",
+   "name": "Humans and AI in the Feedback Loop of Software Development by Eberhard Wolff",
+   "city": "Munchen",
+   "country": "Germany",
+   "region": "intl",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "type": "community",
+   "tags": [
+    "ai"
+   ],
+   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/humans-and-ai-in-the-feedback-loop-of-software-development-by-eberhard-wolff-317927155",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "d32255",
    "name": "BurHacks - AI For The Little Things",
    "city": "Online",
@@ -3880,6 +4191,23 @@
    "tags": [],
    "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
    "url": "https://dev.events/conferences/bytes-and-brews-with-the-bluegrass-developers-guild-mhwzztykcdbgb",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "vfcffe27d02",
+   "name": "EVSec CitySec Meet-up: Security & Beer",
+   "city": "Tempe",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "type": "community",
+   "tags": [
+    "security"
+   ],
+   "note": "Cybersecurity / InfoSec, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/ev-sec-city-sec-meet-up-security-and-beer-317936281",
    "status": "auto",
    "source": "dev.events"
   },
@@ -4217,7 +4545,7 @@
     "ai",
     "web"
    ],
-   "note": "Pennovation Works. Dates are the submission period. Prizes $100. Themes: Machine Learning/AI, Web, Enterprise.",
+   "note": "Pennovation Works. Dates are the submission period. Prizes $2,500. Themes: Machine Learning/AI, Web, Enterprise.",
    "url": "https://tbd-hackathon.devpost.com/",
    "status": "auto",
    "source": "Devpost"
@@ -4365,24 +4693,6 @@
    "source": "Unstop"
   },
   {
-   "id": "ve961833e73",
-   "name": "Rust Deep Learning: First Sunday",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-02-08",
-   "end": "2027-02-08",
-   "type": "community",
-   "tags": [
-    "ai",
-    "opensource"
-   ],
-   "note": "Rust, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/rust-deep-learning-first-sunday-316331280",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
    "id": "d31612",
    "name": "NTU Beyond Binary Techathon 2027",
    "city": "Singapore",
@@ -4432,19 +4742,21 @@
    "source": "Unstop"
   },
   {
-   "id": "v2f88c2ac20",
-   "name": "Getting Started with ChatGPT Work for Everyday Tasks",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
+   "id": "u1849632",
+   "name": "We4Tech 6.5",
+   "city": "Mumbai",
+   "country": "India",
+   "region": "in",
    "start": "2027-02-11",
    "end": "2027-02-11",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/getting-started-with-chat-gpt-work-for-everyday-tasks-317908327",
+   "type": "hackathon",
+   "tags": [
+    "health"
+   ],
+   "note": "By S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool). Hybrid. Registration closes 2027-01-10. Teams of 3 to 6. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632",
    "status": "auto",
-   "source": "dev.events"
+   "source": "Unstop"
   },
   {
    "id": "vfe1b303fdf",
@@ -4475,23 +4787,6 @@
    ],
    "note": "By Rabinja Squad. Online. Registration closes 2026-12-31. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/rabinjathon-prime-1-rabinja-squad-1761846",
-   "status": "auto",
-   "source": "Unstop"
-  },
-  {
-   "id": "u1849632",
-   "name": "We4Tech 6.5",
-   "city": "Mumbai",
-   "country": "India",
-   "region": "in",
-   "start": "2027-02-12",
-   "end": "2027-02-12",
-   "type": "hackathon",
-   "tags": [
-    "health"
-   ],
-   "note": "By S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool). Hybrid. Registration closes 2026-12-26. Teams of 3 to 6. Date shown is the end date listed on Unstop.",
-   "url": "https://unstop.com/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632",
    "status": "auto",
    "source": "Unstop"
   },
@@ -4625,21 +4920,6 @@
    "source": "dev.events"
   },
   {
-   "id": "vfd497e344b",
-   "name": "17 February 2027 - Save the Date",
-   "city": "Marchtrenk",
-   "country": "Austria",
-   "region": "intl",
-   "start": "2027-02-17",
-   "end": "2027-02-17",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/17-february-2027-save-the-date-317924356",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
    "id": "v9560279575",
    "name": "Hang out and talk code [Alfred's]",
    "city": "St",
@@ -4653,6 +4933,21 @@
    "url": "https://dev.events/conferences/hang-out-and-talk-code-alfred-s-lllzbvykcdbvb",
    "status": "auto",
    "source": "dev.events"
+  },
+  {
+   "id": "u1877958",
+   "name": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Zetheta Algorithms Pvt. Ltd. Online. Registration closes 2027-02-14. Teams of 1 to 3. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
+   "status": "auto",
+   "source": "Unstop"
   },
   {
    "id": "d30853",
@@ -4992,6 +5287,40 @@
    "source": "Unstop"
   },
   {
+   "id": "u1886805",
+   "name": "MatruCare AI: 36-Hour National-Level Online Hackathon 2027",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "type": "hackathon",
+   "tags": [
+    "ai"
+   ],
+   "note": "By MatruCare AI. Online. Registration closes 2027-02-25. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
+   "id": "u1882198",
+   "name": "Algo15 – 24-Hour SDG Challenge (Software Edition)",
+   "city": "Coimbatore",
+   "country": "India",
+   "region": "in",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "type": "hackathon",
+   "tags": [
+    "health"
+   ],
+   "note": "By KPR Institute of Engineering and Technology (KPRIET), Coimbatore. Hybrid. Registration closes 2027-02-12. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198",
+   "status": "auto",
+   "source": "Unstop"
+  },
+  {
    "id": "u1852166",
    "name": "MLCodefest Hackathon",
    "city": "Jodhpur",
@@ -5269,6 +5598,23 @@
    "source": "Unstop"
   },
   {
+   "id": "v3fd892d3fa",
+   "name": "EVSec CitySec Meet-up: Security & Beer",
+   "city": "Tempe",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "type": "community",
+   "tags": [
+    "security"
+   ],
+   "note": "Cybersecurity / InfoSec, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/ev-sec-city-sec-meet-up-security-and-beer-317936286",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "u1799761",
    "name": "SQL Mania",
    "city": "Pune",
@@ -5316,6 +5662,24 @@
    "url": "https://unstop.com/hackathons/genesis-6-army-institute-of-technologypune-1836681",
    "status": "auto",
    "source": "Unstop"
+  },
+  {
+   "id": "d32142",
+   "name": "Hack the Galaxy 2027",
+   "city": "Applied Sciences Building - SFU Burnaby",
+   "country": "",
+   "region": "intl",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "type": "hackathon",
+   "tags": [
+    "web",
+    "data"
+   ],
+   "note": "Applied Sciences Building - SFU Burnaby. Dates are the submission period. Prizes $CAD 0. Themes: Beginner Friendly, Databases, Web.",
+   "url": "https://hack-the-galaxy-2027.devpost.com/",
+   "status": "auto",
+   "source": "Devpost"
   },
   {
    "id": "d31488",
@@ -5562,21 +5926,6 @@
    "source": "Devpost"
   },
   {
-   "id": "d31799",
-   "name": "BISV Hacks 2027",
-   "city": "BASIS Independent Silicon Valley",
-   "country": "",
-   "region": "intl",
-   "start": "2027-03-27",
-   "end": "2027-03-27",
-   "type": "hackathon",
-   "tags": [],
-   "note": "BASIS Independent Silicon Valley. Dates are the submission period. Prizes $250. Themes: Beginner Friendly, Open Ended.",
-   "url": "https://bisv-hacks-2027.devpost.com/",
-   "status": "auto",
-   "source": "Devpost"
-  },
-  {
    "id": "v3343f85cc2",
    "name": "Agentic AI Conference 2027",
    "city": "Online",
@@ -5594,19 +5943,21 @@
    "source": "dev.events"
   },
   {
-   "id": "v766c8ac077",
-   "name": "31 March 2027 - Save the Date",
-   "city": "Schwertberg",
-   "country": "Austria",
-   "region": "intl",
+   "id": "u1814354",
+   "name": "India AI Fest 2027 | AI Hackathon",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
    "start": "2027-03-31",
    "end": "2027-03-31",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/31-march-2027-save-the-date-317924381",
+   "type": "hackathon",
+   "tags": [
+    "ai"
+   ],
+   "note": "By Internet and Mobile Association of India. Online. Registration closes 2027-01-02. Teams of 1 to 2. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
    "status": "auto",
-   "source": "dev.events"
+   "source": "Unstop"
   },
   {
    "id": "u1867333",
@@ -5624,22 +5975,21 @@
    "source": "Unstop"
   },
   {
-   "id": "d31148",
-   "name": "KeanUHackThis 2027",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
+   "id": "v379f951cc2",
+   "name": "EVSec CitySec Meet-up: Security & Beer",
+   "city": "Tempe",
+   "country": "United States",
+   "region": "intl",
    "start": "2027-04-02",
-   "end": "2027-04-03",
-   "type": "hackathon",
+   "end": "2027-04-02",
+   "type": "community",
    "tags": [
-    "ai",
-    "web"
+    "security"
    ],
-   "note": "Online. Dates are the submission period. Themes: Machine Learning/AI, Web.",
-   "url": "https://keauhackthis-2027.devpost.com/",
+   "note": "Cybersecurity / InfoSec, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/ev-sec-city-sec-meet-up-security-and-beer-317936291",
    "status": "auto",
-   "source": "Devpost"
+   "source": "dev.events"
   },
   {
    "id": "vfe989598f1",
@@ -5778,17 +6128,17 @@
    "source": "Devpost"
   },
   {
-   "id": "v5f455e64a3",
-   "name": "LUNCH WITH PETER TOWERS - MEET THE BUSINESS ADVISORY EXPERT LIVE - MONTHLY EVENT",
+   "id": "v3f30c62189",
+   "name": "Online - Unity project work and meet",
    "city": "Online",
    "country": "Online",
    "region": "online",
-   "start": "2027-04-27",
-   "end": "2027-04-27",
+   "start": "2027-04-28",
+   "end": "2027-04-28",
    "type": "community",
    "tags": [],
    "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/lunch-with-peter-towers-meet-the-business-advisory-expert-live-monthly-event-xtgzjtykcgbkc",
+   "url": "https://dev.events/conferences/online-unity-project-work-and-meet-sgzdgtykcgbkc",
    "status": "auto",
    "source": "dev.events"
   },
@@ -5886,21 +6236,6 @@
    "tags": [],
    "note": "SRE, conference. Start date from dev.events; check the event page for the full schedule.",
    "url": "https://dev.events/conferences/observability-summit-north-america-eyxv1uuv",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "vd56c9c714c",
-   "name": "Sydney CocoaHeads Monthly Meetup",
-   "city": "Sydney",
-   "country": "Australia",
-   "region": "intl",
-   "start": "2027-05-20",
-   "end": "2027-05-20",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/sydney-cocoa-heads-monthly-meetup-vlqlcvykchbbc",
    "status": "auto",
    "source": "dev.events"
   },
