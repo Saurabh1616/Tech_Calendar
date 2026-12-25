@@ -5,13 +5,14 @@ A static calendar of 2027 tech events in India and around the world: hackathons,
 ## Features
 
 - Browse view: poster cards with Live/Open badges, prize pools, sign-up counts and time left, sorted by popularity, deadline or date
-- Featured carousel, mini calendar and closing-soon list beside the cards
+- Closing-soon list, featured carousel and mini calendar beside the cards
 - Calendar with a day panel, plus agenda and full-year views. Submission windows longer than 7 days appear on their last day so they don't fill every week
 - Year view opens with a contribution graph: brighter days have more events, and clicking a day opens it in the calendar
 - Dark theme by default, with a light one; animations switch off when the system asks for reduced motion
-- Dropdown filters for type, status, location, city and topic, plus search
+- Dropdown filters for type, status, location, city, topic, host (college or company), minimum cash prize and PPI/PPO, plus search
+- **Register now** opens the sign-up form itself. If the organiser's own site takes sign-ups, that site is the main button and Unstop's form is second
 - Star events (saved in the browser) and filter to starred only
-- Event details with Google Calendar links, a `.ics` download per event, and a `.ics` export of everything you have filtered
+- Event details with Google Calendar links, a `.ics` download per event, and a `.ics` download of every upcoming event that matches your filters
 - A "dates not announced" list for big events that usually happen that month (Google I/O, re:Invent, IMC, Bengaluru Tech Summit and others)
 - Shareable links: `/#mar` opens March, `/#e12` opens event `e12`
 - Keyboard shortcuts: ← → change month, `/` search, `Esc` closes details
@@ -65,20 +66,25 @@ Every push to the main branch redeploys the site.
 
 A GitHub Action (`.github/workflows/sync-events.yml`) runs every day at 06:07 IST. It runs `scripts/sync-events.mjs`, which:
 
-- pulls open hackathons from **Unstop** and **Devpost**, and conferences from the **dev.events** RSS feed
+- pulls hackathons from **Unstop**, **Devpost**, **HackerEarth**, **MLH** and **Hack Club**, security contests from **CTFtime**, and conferences from the **dev.events** RSS feed
+- finds the direct link: Unstop's sign-up form, or the organiser's page behind a dev.events or MLH listing
+- reads each Unstop organiser's website daily: it becomes the main link if it names the event, mentions registering and never links back to Unstop
+- works out the host from Unstop's own label and the organiser's name, and leaves it blank when that isn't clear
+- converts prizes to rupees at fixed, rough rates (`RATES` in the script) for the prize filter
+- lists an event once when two sites have it
 - keeps Unstop hackathons whose registration has closed until they are over
 - keeps only events that fall in 2027 and skips anything already in `data/events.json`
 - writes them to `data/auto-events.json` (it never touches `events.json`)
 - keeps the last good data from a source if that source is down
 
-If anything changed, it commits the file and Vercel redeploys. Posters and logos load from Unstop's and Devpost's own servers; if one is missing the card shows the event title instead. Posters are fetched once per Unstop event, so only the first sync is slow. Auto events name their source in the details panel, and visitors can hide them with "Hand-checked only" under Type.
+If anything changed, it commits the file and Vercel redeploys. Posters and logos load from Unstop's and Devpost's own servers; if one is missing the card shows the event title instead. Posters and direct links are looked up once per event, so only the first sync is slow. Hack Club asks for a credit link, which is in the footer. Auto events name their source in the details panel, and visitors can hide them with "Hand-checked only" under Type.
 
 **One-time setup:**
 1. In the GitHub repo, go to **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions**. Save.
 2. Go to the **Actions** tab, open **Sync events** and click **Run workflow** to fill the calendar now instead of waiting for tomorrow.
 3. Optional: if Vercel doesn't redeploy after the bot's commit, create a deploy hook (Vercel → Project → Settings → Git → Deploy Hooks), then add it in GitHub as a repository secret named `VERCEL_DEPLOY_HOOK`.
 
-Run the sync locally with `node scripts/sync-events.mjs` (Node 18+).
+Run the sync locally with `node scripts/sync-events.mjs` (Node 21+).
 
 ## Adding or editing events
 
@@ -104,6 +110,7 @@ Edit `data/events.json`. Dated events go in `events`:
 - `region`: `in` (India), `intl` (outside India) or `online`
 - `type`: `hackathon`, `conference`, `expo` or `community`
 - `tags`: any of `ai`, `security`, `cloud`, `web`, `data`, `hardware`, `gaming`, `startup`, `research`, `opensource`, `telecom`, `fintech`, `enterprise`, `social`, `health`, `policy`, `testing`, `energy`
+- `host` (optional): `college` or `company`
 - `status`: `confirmed`, `unconfirmed` (from social posts) or `start` (only the start date is known)
 - Keep `id` values unique and never reuse one, because people's stars are saved by id.
 

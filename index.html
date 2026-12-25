@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=6">
+<link rel="stylesheet" href="assets/styles.css?v=7">
 <script>try { const g = k => JSON.parse(localStorage.getItem('tc27.' + k)), h = document.documentElement; if (g('theme')) h.style.colorScheme = g('theme'); if (g('slim')) h.classList.add('slim'); } catch {}</script>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -31,10 +31,10 @@
  <aside class="side">
   <div class="brand"><a href="./"><img src="favicon.svg" alt="" width="32" height="32"><span>Tech Calendar</span></a><button type="button" class="icon" id="slim" aria-label="Collapse sidebar"></button></div>
   <nav id="nav" aria-label="Main"></nav>
-  <div class="low"><button type="button" class="nv" id="export"></button><button type="button" class="nv" id="theme"></button></div>
+  <div class="low"><button type="button" class="nv" id="theme"></button></div>
  </aside>
  <main>
-  <header class="head"><h1 id="mt">Browse</h1><p id="mc" role="status">Loading events</p><div class="step" id="step"><button type="button" class="icon" id="prev" aria-label="Previous month"></button><button type="button" class="icon" id="nextm" aria-label="Next month"></button></div></header>
+  <header class="head"><h1 id="mt">Browse</h1><p id="mc" role="status">Loading events</p><button type="button" class="btn" id="export" aria-label="Download .ics" title="Download the events you have filtered as a calendar file"></button><div class="step" id="step"><button type="button" class="icon" id="prev" aria-label="Previous month"></button><button type="button" class="icon" id="nextm" aria-label="Next month"></button></div></header>
   <div class="frow"><div id="dds"></div><label class="search" id="searchw"><input id="q" type="search" placeholder="Search events" aria-label="Search events" autocomplete="off"><kbd aria-hidden="true">/</kbd></label><div id="sortw"></div></div>
   <div class="active" id="active"></div>
   <div id="view" tabindex="-1"><div class="cards"><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div></div></div>
@@ -49,7 +49,7 @@
 <dialog class="dr" id="dr" aria-label="Event details"></dialog>
 <div class="tip" id="tip" aria-hidden="true"></div>
 <div class="toast" id="toast" role="status" popover="manual"></div>
-<script src="assets/dates.js?v=6"></script>
-<script src="assets/app.js?v=6"></script>
+<script src="assets/dates.js?v=7"></script>
+<script src="assets/app.js?v=7"></script>
 </body>
 </html>

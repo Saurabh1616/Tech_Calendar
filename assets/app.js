@@ -7,6 +7,9 @@ const TYPES = { hackathon:['Hackathon','hk'], conference:['Conference','cf'], ex
 const TOPICS = { ai:'AI', security:'Security', cloud:'Cloud', web:'Web', data:'Data', hardware:'Hardware', gaming:'Gaming', startup:'Startups', research:'Research', opensource:'Open source', telecom:'Telecom', fintech:'Fintech', enterprise:'Enterprise', social:'Social good', health:'Health', policy:'Policy', testing:'Testing', energy:'Energy' };
 const REGIONS = { all:'Everywhere', in:'India', intl:'International', online:'Online' };
 const VIEWS = ['browse', 'month', 'agenda', 'year'];
+const HOSTS = { college:'College', company:'Company' };
+const PRIZES = [0, 5e3, 1e4, 25e3, 5e4, 1e5, 25e4, 5e5, 1e6, 25e5];
+const prizeText = n => n ? `₹${n.toLocaleString('en-IN')} or more` : 'Any prize';
 const MAX_LANES = 3, PAGE = 24;
 
 const $ = id => document.getElementById(id);
@@ -20,6 +23,8 @@ const longDay = k => D(k).toLocaleDateString('en-GB', { weekday: 'long', day: 'n
 const plural = (n, w, many = w + 's') => `${n.toLocaleString('en-IN')} ${n === 1 ? w : many}`;
 const place = e => e.region === 'online' ? 'Online' : e.region === 'in' || !e.country || e.country === e.city ? e.city : `${e.city}, ${e.country}`;
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+// While sign-ups are open: the organiser's own site if it takes them, else the sign-up form. After that, the event's page.
+const link = e => http(statusOf(e) === 'open' && (e.own ? e.site : e.apply)) || http(e.url);
 const http = u => /^https?:\/\//i.test(u || '') ? u : '';
 const STATUS = { live: 'Live', open: 'Registration open', soon: 'Upcoming' };
 const short = n => new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 1 }).format(n);
@@ -41,11 +46,14 @@ const st = {
   city: store.get('city', ''),
   types: new Set(store.get('types', Object.keys(TYPES))),
   topics: new Set(store.get('topics', [])),
+  host: store.get('host', ''),
+  cash: store.get('cash', 0),
+  hiring: store.get('hiring', false),
   starOnly: false,
   auto: store.get('auto', true),
   stars: new Set(store.get('stars', [])),
 };
-const save = () => { ['v', 'sort', 'region', 'city', 'auto'].forEach(k => store.set(k, st[k])); ['types', 'topics', 'stars'].forEach(k => store.set(k, [...st[k]])); };
+const save = () => { ['v', 'sort', 'region', 'city', 'auto', 'host', 'cash', 'hiring'].forEach(k => store.set(k, st[k])); ['types', 'topics', 'stars'].forEach(k => store.set(k, [...st[k]])); };
 
 const text = e => (e.name + ' ' + e.city + ' ' + e.country + ' ' + e.note + ' ' + (e.org || '') + ' ' + (TYPES[e.type]?.[0] || '') + ' ' + e.tags.map(t => TOPICS[t] || t).join(' ')).toLowerCase();
 const match = e =>
@@ -55,11 +63,14 @@ const match = e =>
   (!st.status.size || st.status.has(statusOf(e))) &&
   (!st.city || e.city === st.city) &&
   (!st.topics.size || e.tags.some(t => st.topics.has(t))) &&
+  (!st.host || e.host === st.host) &&
+  (!st.cash || e.cash >= st.cash) &&
+  (!st.hiring || !!e.hiring) &&
   (!st.starOnly || st.stars.has(e.id)) &&
   (!st.q || text(e).includes(st.q));
-const tbaMatch = t => !st.status.size && st.types.has(t.type) && (st.region === 'all' || t.region === st.region) && (!st.city || t.city === st.city) && (!st.topics.size || t.tags.some(x => st.topics.has(x))) && !st.starOnly && (!st.q || (t.name + ' ' + t.city + ' ' + t.note).toLowerCase().includes(st.q));
+const tbaMatch = t => !st.status.size && !st.host && !st.cash && !st.hiring && st.types.has(t.type) && (st.region === 'all' || t.region === st.region) && (!st.city || t.city === st.city) && (!st.topics.size || t.tags.some(x => st.topics.has(x))) && !st.starOnly && (!st.q || (t.name + ' ' + t.city + ' ' + t.note).toLowerCase().includes(st.q));
 const allTypes = () => st.types.size === Object.keys(TYPES).length;
-const filterCount = () => !st.auto + (st.region !== 'all') + !!st.city + !allTypes() + st.topics.size + st.status.size + !!st.q + st.starOnly;
+const filterCount = () => !st.auto + (st.region !== 'all') + !!st.city + !allTypes() + st.topics.size + st.status.size + !!st.host + !!st.cash + st.hiring + !!st.q + st.starOnly;
 
 /* ---------- motion ---------- */
 const still = matchMedia('(prefers-reduced-motion: reduce)');
@@ -126,7 +137,7 @@ function renderGraph() {
 
 /* ---------- shell and filters ---------- */
 const NAV = { browse: 'Browse', month: 'Calendar', agenda: 'Agenda', year: 'Year' };
-$('export').innerHTML = ic('export') + '<span>Export calendar</span>'; $('theme').innerHTML = ic('theme') + '<span>Theme</span>';
+$('export').innerHTML = ic('export', 18) + '<span>Download .ics</span>'; $('theme').innerHTML = ic('theme') + '<span>Theme</span>';
 $('slim').innerHTML = ic('panel'); $('prev').innerHTML = ic('left'); $('nextm').innerHTML = ic('right'); $('searchw').insertAdjacentHTML('afterbegin', ic('search', 18));
 const SORT_NAMES = { popular: 'Most registered', soon: 'Closing soon', date: 'Event date' };
 const opt = (attr, on, label, n = '', extra = '') => `<button type="button" class="op" ${attr} aria-pressed="${!!on}"><i class="tick">${ic('check', 14)}</i>${extra}${label}${n !== '' ? `<small>${n}</small>` : ''}</button>`;
@@ -139,17 +150,19 @@ function renderControls() {
   const cities = [...new Set(EV.filter(e => st.region === 'all' || e.region === st.region).map(e => e.city))].filter(c => c !== 'Online').sort((a, b) => a.localeCompare(b));
   if (st.city && !cities.includes(st.city)) st.city = '';
   const by = f => { const o = {}; live.forEach(e => [].concat(f(e)).forEach(k => o[k] = (o[k] || 0) + 1)); return o; };
-  const tc = by(e => e.type), pc = by(e => e.tags), sc = by(statusOf), rc = by(e => e.region);
+  const tc = by(e => e.type), pc = by(e => e.tags), sc = by(statusOf), rc = by(e => e.region), hc = by(e => e.host || '');
   const types = allTypes() ? [] : [...st.types];
   $('dds').innerHTML =
     menu('type', 'Type', types.length, Object.entries(TYPES).map(([k, [l, c]]) => opt(`data-t="${k}"`, types.includes(k), l, tc[k] || 0, `<i class="dot ${c}"></i>`)).join('') + (AUTO_N ? '<hr>' + opt('data-auto', !st.auto, 'Hand-checked only', EV.length - AUTO_N) : ''))
     + menu('status', 'Status', st.status.size, Object.entries(STATUS).map(([k, l]) => opt(`data-s="${k}"`, st.status.has(k), l, sc[k] || 0)).join(''))
     + menu('where', 'Location', (st.region !== 'all') + !!st.city, Object.entries(REGIONS).map(([k, l]) => opt(`data-r="${k}"`, k === st.region, l, k === 'all' ? live.length : rc[k] || 0)).join('') + `<select id="city" aria-label="City"><option value="">All cities</option>${cities.map(c => `<option${c === st.city ? ' selected' : ''}>${esc(c)}</option>`).join('')}</select>`)
-    + menu('topic', 'Topic', st.topics.size, Object.keys(pc).filter(t => TOPICS[t]).sort((a, b) => pc[b] - pc[a]).map(t => opt(`data-tp="${t}"`, st.topics.has(t), TOPICS[t], pc[t])).join(''));
+    + menu('topic', 'Topic', st.topics.size, Object.keys(pc).filter(t => TOPICS[t]).sort((a, b) => pc[b] - pc[a]).map(t => opt(`data-tp="${t}"`, st.topics.has(t), TOPICS[t], pc[t])).join(''))
+    + menu('host', 'Host', +!!st.host, Object.entries(HOSTS).map(([k, l]) => opt(`data-h="${k}"`, k === st.host, l, hc[k] || 0)).join(''))
+    + menu('prize', 'Prize', !!st.cash + st.hiring, `<label class="rng"><span>Cash prize</span><output id="cashv">${prizeText(st.cash)}</output><input type="range" data-cash="" min="0" max="${PRIZES.length - 1}" value="${Math.max(0, PRIZES.indexOf(st.cash))}" aria-valuetext="${prizeText(st.cash)}"></label><p class="note">Other currencies are roughly converted to rupees.</p><hr>` + opt('data-hiring', st.hiring, 'PPI or PPO offered', live.filter(e => e.hiring).length));
   $('sortw').innerHTML = st.v !== 'browse' ? '' : menu('sort', 'Sort', 0, Object.entries(SORT_NAMES).map(([k, l]) => opt(`data-sort="${k}"`, k === st.sort, l)).join(''), ic('sort', 18));
   if (open && $(open)) $(open).open = true;
   const chip = (attr, l) => `<button type="button" class="chip" ${attr} aria-label="Remove ${l}">${l}${ic('x', 14)}</button>`;
-  const chips = types.map(k => chip(`data-t="${k}"`, `Type: ${TYPES[k][0]}`)).concat([...st.status].map(k => chip(`data-s="${k}"`, `Status: ${STATUS[k]}`)), st.region !== 'all' ? chip('data-r="all"', `Location: ${REGIONS[st.region]}`) : [], st.city ? chip('data-nocity', `City: ${esc(st.city)}`) : [], [...st.topics].map(t => chip(`data-tp="${t}"`, `Topic: ${TOPICS[t] || esc(t)}`)), st.auto ? [] : chip('data-auto', 'Hand-checked only'), st.starOnly ? chip('data-staronly', 'Starred') : []);
+  const chips = types.map(k => chip(`data-t="${k}"`, `Type: ${TYPES[k][0]}`)).concat([...st.status].map(k => chip(`data-s="${k}"`, `Status: ${STATUS[k]}`)), st.region !== 'all' ? chip('data-r="all"', `Location: ${REGIONS[st.region]}`) : [], st.city ? chip('data-nocity', `City: ${esc(st.city)}`) : [], [...st.topics].map(t => chip(`data-tp="${t}"`, `Topic: ${TOPICS[t] || esc(t)}`)), st.host ? chip(`data-h="${st.host}"`, `Host: ${HOSTS[st.host]}`) : [], st.cash ? chip('data-nocash', `Prize: ${prizeText(st.cash)}`) : [], st.hiring ? chip('data-hiring', 'PPI or PPO offered') : [], st.auto ? [] : chip('data-auto', 'Hand-checked only'), st.starOnly ? chip('data-staronly', 'Starred') : []);
   $('active').hidden = !chips.length;
   $('active').innerHTML = chips.join('') + `<button type="button" class="reset" data-clear>${ic('reset', 18)}Reset</button>`;
 }
@@ -247,8 +260,9 @@ function renderRail(list) {
   if (st.v === 'month') return void ($('rail').innerHTML = list.length ? renderDay(list) : '');
   const soon = EV.filter(e => match(e) && e.closes >= TODAY).sort(SORTS.soon).slice(0, 4);
   const slides = FEAT.map((e, i) => `<button type="button" class="sl" data-id="${e.id}" aria-label="${esc(e.name)}"${i === st.slide ? '' : ' tabindex="-1"'}>${art(e)}<span class="cap">${esc(e.name)}<small>${[e.prize, e.regs && `${short(e.regs)} registered`].filter(Boolean).map(esc).join(', ')}</small></span></button>`).join('');
-  $('rail').innerHTML = (slides ? `<h2 class="rh">Featured</h2><section class="feat" id="feat" aria-label="Featured events"><div class="track" style="--n:${st.slide}">${slides}</div></section><div class="dots">${FEAT.map((e, i) => `<button type="button" data-slide="${i}" aria-label="Show ${esc(e.name)}" aria-pressed="${i === st.slide}"></button>`).join('')}</div>` : '')
-    + miniCal() + (soon.length ? `<section class="box"><h2>Closing soon</h2>${soon.map(rowItem).join('')}</section>` : '');
+  $('rail').innerHTML = (soon.length ? `<section class="box"><h2>Closing soon</h2>${soon.map(rowItem).join('')}</section>` : '')
+    + (slides ? `<h2 class="rh">Featured</h2><section class="feat" id="feat" aria-label="Featured events"><div class="track" style="--n:${st.slide}">${slides}</div></section><div class="dots">${FEAT.map((e, i) => `<button type="button" data-slide="${i}" aria-label="Show ${esc(e.name)}" aria-pressed="${i === st.slide}"></button>`).join('')}</div>` : '')
+    + miniCal();
 }
 function slide(i) {
   if (!$('feat')) return;
@@ -292,23 +306,24 @@ const refilter = () => { st.shown = PAGE; swap(render); };
 
 /* ---------- calendar export ---------- */
 const icsEsc = s => String(s).replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/[,;]/g, '\\$&');
-const fold = l => { let o = ''; while (l.length > 74) { o += l.slice(0, 74) + '\r\n '; l = l.slice(74); } return o + l; };
+const fold = l => l.match(/.{1,70}/gu).join('\r\n '); // by character, so an emoji is never cut in half
 function ics(list) {
   const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
-  const ev = list.flatMap(e => ['BEGIN:VEVENT', `UID:${e.id}-2027@techcal`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${e.start.replace(/-/g, '')}`, `DTEND;VALUE=DATE:${addDays(e.end, 1).replace(/-/g, '')}`, `SUMMARY:${icsEsc(e.name)}`, `LOCATION:${icsEsc(place(e))}`, `DESCRIPTION:${icsEsc(e.note + (e.url ? '\n' + e.url : ''))}`, ...(e.url ? [`URL:${e.url}`] : []), 'END:VEVENT']);
+  const ev = list.flatMap(e => ['BEGIN:VEVENT', `UID:${e.id}-2027@techcal`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${from(e).replace(/-/g, '')}`, `DTEND;VALUE=DATE:${addDays(e.end, 1).replace(/-/g, '')}`, `SUMMARY:${icsEsc(e.name)}`, `LOCATION:${icsEsc(place(e))}`, `DESCRIPTION:${icsEsc(e.note + (link(e) ? '\n' + link(e) : ''))}`, ...(link(e) ? [`URL:${link(e)}`] : []), 'END:VEVENT']);
   return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Tech Calendar 2027//EN', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:Tech Calendar 2027', ...ev, 'END:VCALENDAR'].map(fold).join('\r\n');
 }
-function download(name, body) {
+function download(name, list) {
+  const body = ics(list);
   try {
     const url = URL.createObjectURL(new Blob([body], { type: 'text/calendar;charset=utf-8' }));
     const a = document.createElement('a'); a.href = url; a.download = name; document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 2000);
-    toast(`Downloaded ${name}`);
+    toast(`Downloaded ${plural(list.length, 'event')}. Open the file to add ${list.length === 1 ? 'it' : 'them'} to your calendar.`);
   } catch {
     navigator.clipboard?.writeText(body).then(() => toast('Copied. Save it as a .ics file and open it.'), () => toast('Download was blocked here.'));
   }
 }
-const gcal = e => 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(e.name) + '&dates=' + e.start.replace(/-/g, '') + '/' + addDays(e.end, 1).replace(/-/g, '') + '&location=' + encodeURIComponent(place(e)) + '&details=' + encodeURIComponent(e.note + (e.url ? '\n' + e.url : ''));
+const gcal = e => 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(e.name) + '&dates=' + from(e).replace(/-/g, '') + '/' + addDays(e.end, 1).replace(/-/g, '') + '&location=' + encodeURIComponent(place(e)) + '&details=' + encodeURIComponent(e.note + (link(e) ? '\n' + link(e) : ''));
 let tt; function toast(msg) { const t = $('toast'); t.textContent = msg; if (t.matches(':popover-open')) t.hidePopover(); t.showPopover(); clearTimeout(tt); tt = setTimeout(() => t.hidePopover(), 2600); }
 
 /* ---------- hover preview ---------- */
@@ -350,17 +365,19 @@ function openEvent(id) {
   const near = EV.filter(x => x.id !== e.id && x.city === e.city && x.city !== 'Online' && x.start <= addDays(e.end, 3) && x.end >= addDays(e.start, -3));
   openDrawer(`<div class="dh">${X}<div class="art">${art(e)}${badge(e)}</div><div class="dt2">${logo(e)}<div><h2>${esc(e.name)}</h2><p>${esc(e.org || TYPES[e.type][0])}</p></div></div><p class="cd">${ic('clock', 18)}${esc(countdown(e).text)}</p></div>
   <div class="db">
-  <div class="acts">${e.url ? `<a class="btn p" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Open event page</a>` : ''}<button class="btn sv" type="button" data-starid="${e.id}" aria-pressed="${st.stars.has(e.id)}">${ic('star', 18)}${st.stars.has(e.id) ? 'Starred' : 'Star'}</button></div>
+  <div class="acts">${link(e) ? `<a class="btn p" href="${esc(link(e))}" target="_blank" rel="noopener noreferrer">${link(e) === e.apply ? 'Register now' : link(e) === e.site ? "Go to organiser's website" : 'Open event page'}</a>` : ''}${link(e) === e.site && http(e.apply) && e.apply !== e.site ? `<a class="btn" href="${esc(e.apply)}" target="_blank" rel="noopener noreferrer">Register on Unstop</a>` : ''}${http(e.site) && e.site !== link(e) ? `<a class="btn" href="${esc(e.site)}" target="_blank" rel="noopener noreferrer">Organiser's website</a>` : ''}<button class="btn sv" type="button" data-starid="${e.id}" aria-pressed="${st.stars.has(e.id)}">${ic('star', 18)}${st.stars.has(e.id) ? 'Starred' : 'Star'}</button></div>
   <dl>
    ${line('When', esc(fmt(e)) + ` ${YEAR}` + (days(e) > 1 ? `, ${days(e)} days` : '') + (e.status === 'start' ? ' (start date only)' : ''))}
    ${line('Where', esc(e.region !== 'online' && e.country && e.country !== e.city ? `${e.city}, ${e.country}` : place(e)))}
    ${line('Type', TYPES[e.type][0])}
    ${line('Prizes', esc(e.prize))}
+   ${line('Hiring', esc(e.hiring) && `${esc(e.hiring)} for winners or top teams`)}
+   ${line('Hosted by', HOSTS[e.host])}
    ${line('Registered', e.regs && (+e.regs).toLocaleString('en-IN'))}
    ${line('Entry', e.fee && 'Has an entry fee')}
    ${line('Details', esc(e.note))}
    ${line('Topics', e.tags.map(t => esc(TOPICS[t] || t)).join(', '))}
-   ${line('Source', e.url ? esc(host(e.url)) : 'No official link yet')}
+   ${line('Source', e.source ? esc(e.source) : e.url ? esc(host(e.url)) : 'No official link yet')}
   </dl>
   ${e.status === 'unconfirmed' ? '<p class="note">From organiser posts on social media. Confirm the dates with the organiser.</p>' : ''}
   ${e.status === 'auto' ? `<p class="note">Added automatically from ${esc(e.source)}${AUTO_AT ? ` on ${esc(AUTO_AT)}` : ''}. Check the event page for the exact schedule.</p>` : ''}
@@ -415,12 +432,15 @@ document.addEventListener('click', ev => {
   else if (t.id === 'nextm') go(st.m + 1);
   else if (t.id === 'slim') store.set('slim', document.documentElement.classList.toggle('slim'));
   else if (t.id === 'theme') { const next = getComputedStyle(document.documentElement).colorScheme === 'light' ? 'dark' : 'light'; store.set('theme', next); swap(() => { document.documentElement.style.colorScheme = next; }); }
-  else if (t.id === 'export') { const dated = st.v === 'month' || st.v === 'agenda', list = EV.filter(e => match(e) && (st.v === 'browse' ? e.end >= TODAY : !dated || inMonth(e, st.m))); if (!list.length) return toast('Nothing to export.'); download(dated ? `tech-calendar-${MN[st.m].toLowerCase()}-2027.ics` : 'tech-calendar-2027.ics', ics(list)); }
+  else if (t.id === 'export') { const list = EV.filter(e => match(e) && e.end >= TODAY); if (!list.length) return toast('No upcoming events match these filters.'); download('tech-calendar-2027.ics', list); }
   else if (d.t) { if (allTypes()) st.types = new Set([d.t]); else { st.types.has(d.t) ? st.types.delete(d.t) : st.types.add(d.t); if (!st.types.size) st.types = new Set(Object.keys(TYPES)); } refilter(); }
   else if (d.tp) { st.topics.has(d.tp) ? st.topics.delete(d.tp) : st.topics.add(d.tp); refilter(); }
   else if (d.staronly != null) { st.starOnly = !st.starOnly; if (st.starOnly) st.v = 'browse'; setHash(viewHash()); refilter(); }
+  else if (d.h) { st.host = st.host === d.h ? '' : d.h; refilter(); }
+  else if (d.nocash != null) { st.cash = 0; refilter(); }
+  else if (d.hiring != null) { st.hiring = !st.hiring; refilter(); }
   else if (d.auto != null) { st.auto = !st.auto; refilter(); }
-  else if (d.clear != null) { st.region = 'all'; st.city = ''; st.types = new Set(Object.keys(TYPES)); st.topics.clear(); st.status.clear(); st.auto = true; st.q = ''; $('q').value = ''; st.starOnly = false; refilter(); }
+  else if (d.clear != null) { st.region = 'all'; st.city = ''; st.types = new Set(Object.keys(TYPES)); st.topics.clear(); st.status.clear(); st.host = ''; st.cash = 0; st.hiring = false; st.auto = true; st.q = ''; $('q').value = ''; st.starOnly = false; refilter(); }
   else if (d.more != null) { const n = st.shown; st.shown += PAGE; render(); document.querySelectorAll('.card h3 button')[n]?.focus({ preventScroll: true }); }
   else if (d.close != null) shut();
   else if (d.day) { st.day = d.day; render(); if (narrow.matches) scrollTo($('dayp')); }
@@ -430,14 +450,16 @@ document.addEventListener('click', ev => {
     if (on) document.querySelectorAll(`[data-starid="${CSS.escape(id)}"]`).forEach(b => b.classList.add('burst'));
     toast(on ? 'Starred' : 'Removed from starred');
   }
-  else if (d.ics) { const e = EV.find(x => x.id === d.ics); download((e.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || e.id) + '.ics', ics([e])); }
+  else if (d.ics) { const e = EV.find(x => x.id === d.ics); download((e.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || e.id) + '.ics', [e]); }
   else if (d.share) { const url = location.href.split('#')[0] + '#' + d.share; navigator.clipboard?.writeText(url).then(() => toast('Link copied'), () => toast(url)); }
   else if (d.tba) openTba(d.tba);
   else if (d.id) openEvent(d.id);
 });
 document.addEventListener('change', e => {
   if (e.target.id === 'city') { st.city = e.target.value; refilter(); }
+  else if (e.target.dataset.cash != null) { st.cash = PRIZES[e.target.value]; refilter(); }
 });
+document.addEventListener('input', e => { if (e.target.dataset.cash != null) $('cashv').textContent = e.target.ariaValueText = prizeText(PRIZES[e.target.value]); });
 let qt;
 $('q').addEventListener('input', e => {
   clearTimeout(qt);
@@ -477,7 +499,7 @@ Promise.all([
     TBA = data.tba || [];
     const fmtD = s => D(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
     if (data.updated) $('upd').textContent = fmtD(data.updated);
-    if (auto?.updated) { AUTO_AT = fmtD(auto.updated); $('auto-upd').textContent = ` New hackathons and conferences are pulled in daily from Unstop, Devpost and dev.events (last sync ${AUTO_AT}).`; }
+    if (auto?.updated) { AUTO_AT = fmtD(auto.updated); $('auto-upd').innerHTML = ` New hackathons and conferences are pulled in daily from Unstop, Devpost, HackerEarth, MLH, <a href="https://hackathons.hackclub.com">Hack Club Hackathons</a>, CTFtime and dev.events (last sync ${esc(AUTO_AT)}).`; }
     if (new Date().getFullYear() === YEAR) st.m = new Date().getMonth();
     FEAT = EV.filter(e => e.closes >= TODAY && http(e.art)).sort((a, b) => (b.regs || 0) - (a.regs || 0)).slice(0, 5);
     render();

@@ -31,7 +31,7 @@ function statusOf(e, today = TODAY) {
 // The one line that matters for an event right now, and the date it hangs on.
 function countdown(e, today = TODAY) {
   if (e.end < today) return { text: 'Ended', at: '' };
-  if (e.closes >= today) return e.source === 'Devpost'
+  if (e.closes >= today) return e.source === 'Devpost' || e.source === 'HackerEarth'
     ? e.start > today ? { text: `Opens ${until(e.start, today)}`, at: e.closes } : { text: `Submissions close ${until(e.closes, today)}`, at: e.closes }
     : { text: `Registration closes ${until(e.closes, today)}`, at: e.closes };
   if (e.closes && e.start > today) return { text: 'Registration closed', at: '' };
