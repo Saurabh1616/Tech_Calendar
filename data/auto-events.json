@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "sources": {
   "Unstop": {
    "ok": true,
-   "fetched": 270,
-   "at": "2026-12-24T10:13:18.311Z",
-   "lastOk": "2026-12-24T10:13:18.311Z"
+   "fetched": 279,
+   "at": "2026-12-25T06:52:13.186Z",
+   "lastOk": "2026-12-25T06:52:13.186Z"
   },
   "Devpost": {
    "ok": true,
    "fetched": 135,
-   "at": "2026-12-24T10:13:24.034Z",
-   "lastOk": "2026-12-24T10:13:24.034Z"
+   "at": "2026-12-25T06:52:14.822Z",
+   "lastOk": "2026-12-25T06:52:14.822Z"
   },
   "dev.events": {
    "ok": true,
    "fetched": 98,
-   "at": "2026-12-24T10:13:24.638Z",
-   "lastOk": "2026-12-24T10:13:24.638Z"
+   "at": "2026-12-25T06:52:15.037Z",
+   "lastOk": "2026-12-25T06:52:15.037Z"
   }
  },
  "events": [
@@ -41,7 +41,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/909/585/datas/medium_square.png",
    "org": "nill",
-   "regs": 1314,
+   "regs": 1324,
    "closes": "2027-01-15"
   },
   {
@@ -64,7 +64,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/929/208/datas/medium_square.png",
    "org": "Student Organization",
-   "regs": 575,
+   "regs": 578,
    "closes": "2027-01-14"
   },
   {
@@ -83,7 +83,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/163/349/datas/medium_square.jpg",
    "org": "Binnovative",
-   "regs": 551,
+   "regs": 556,
    "closes": "2027-01-02"
   },
   {
@@ -104,7 +104,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/705/871/datas/medium_square.jpg",
    "org": "BranchOut!",
-   "regs": 455,
+   "regs": 478,
    "prize": "$3,000",
    "closes": "2027-02-01"
   },
@@ -126,7 +126,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/788/274/datas/medium_square.png",
    "org": "Binnovative",
-   "regs": 72,
+   "regs": 74,
    "closes": "2027-06-26"
   },
   {
@@ -149,7 +149,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/839/029/datas/medium_square.png",
    "org": "Cognizant",
-   "regs": 8694,
+   "regs": 9014,
    "prize": "$10,000",
    "closes": "2027-01-11"
   },
@@ -173,7 +173,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/903/863/datas/medium_square.jpg",
    "org": "Teens in AI",
-   "regs": 605,
+   "regs": 622,
    "closes": "2027-02-15"
   },
   {
@@ -194,7 +194,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/928/718/datas/medium_square.png",
    "org": "VidOpt LLC",
-   "regs": 112,
+   "regs": 120,
    "closes": "2027-01-25"
   },
   {
@@ -218,7 +218,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/medium_square.png",
    "org": "Cloud9",
-   "regs": 5559,
+   "regs": 5754,
    "prize": "$25,000",
    "closes": "2027-01-12"
   },
@@ -242,7 +242,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/933/759/datas/medium_square.png",
    "org": "Amazon",
-   "regs": 232,
+   "regs": 236,
    "prize": "$40,000",
    "closes": "2027-01-20"
   },
@@ -265,7 +265,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/207/671/datas/medium_square.png",
    "org": "XR Bootcamp",
-   "regs": 1964,
+   "regs": 2034,
    "prize": "$66,000",
    "closes": "2027-02-01"
   },
@@ -289,7 +289,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/734/193/datas/medium_square.jpg",
    "org": "Mulearn MBCCET",
-   "regs": 160,
+   "regs": 164,
    "prize": "₹ 1,000",
    "closes": "2027-01-31"
   },
@@ -311,7 +311,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/786/948/datas/medium_square.png",
    "org": "Twilio",
-   "regs": 7681,
+   "regs": 8012,
    "prize": "$30,000",
    "closes": "2027-01-25"
   },
@@ -334,8 +334,30 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/079/626/datas/medium_square.png",
    "org": "Innovation Hacks",
-   "regs": 101,
+   "regs": 107,
    "closes": "2027-02-12"
+  },
+  {
+   "id": "d32230",
+   "name": "HackTheFashion Global'26",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2026-12-08",
+   "end": "2027-01-21",
+   "type": "hackathon",
+   "tags": [
+    "ai"
+   ],
+   "note": "Online. Dates are the submission period. Prizes $5,000. Themes: AR/VR, Beginner Friendly, Machine Learning/AI.",
+   "url": "https://hackthefashion-global-26.devpost.com/",
+   "status": "auto",
+   "source": "Devpost",
+   "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/994/680/datas/medium_square.png",
+   "org": "AI SKILLS LAB KIET",
+   "regs": 818,
+   "prize": "$5,000",
+   "closes": "2027-01-21"
   },
   {
    "id": "d32343",
@@ -356,7 +378,7 @@
    "source": "Devpost",
    "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
    "org": "Open Health AI Collective",
-   "regs": 132,
+   "regs": 142,
    "closes": "2027-01-10"
   },
   {
@@ -375,7 +397,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/854/379/datas/medium_square.png",
    "org": "Syntax Hacks Team",
-   "regs": 950,
+   "regs": 987,
    "closes": "2027-01-17"
   },
   {
@@ -397,7 +419,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/215/045/datas/medium_square.png",
    "org": "nebius",
-   "regs": 1464,
+   "regs": 2052,
    "prize": "$50,000",
    "closes": "2027-03-11"
   },
@@ -420,7 +442,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/968/264/datas/medium_square.png",
    "org": "CodeTheCure",
-   "regs": 169,
+   "regs": 176,
    "closes": "2027-01-06"
   },
   {
@@ -441,7 +463,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/321/162/datas/medium_square.png",
    "org": "Cosmo Hacks",
-   "regs": 4209,
+   "regs": 4336,
    "prize": "$1,700",
    "closes": "2027-01-18"
   },
@@ -464,7 +486,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/234/042/datas/medium_square.png",
    "org": "Devpost",
-   "regs": 35,
+   "regs": 47,
    "closes": "2027-01-05"
   },
   {
@@ -485,7 +507,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/224/625/datas/medium_square.png",
    "org": "Devpost",
-   "regs": 242,
+   "regs": 379,
    "prize": "$2,500",
    "closes": "2027-01-25"
   },
@@ -507,7 +529,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/187/132/datas/medium_square.png",
    "org": "NUS Fintech Society",
-   "regs": 83,
+   "regs": 108,
    "closes": "2027-01-12"
   },
   {
@@ -522,14 +544,13 @@
    "tags": [
     "ai"
    ],
-   "note": "Online. Dates are the submission period. Prizes $86,680. Themes: Beginner Friendly, Machine Learning/AI, Open Ended.",
+   "note": "Online. Dates are the submission period. Themes: Beginner Friendly, Machine Learning/AI, Open Ended.",
    "url": "https://12-days-of-ai.devpost.com/",
    "status": "auto",
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/062/007/datas/medium_square.png",
    "org": "Westwood AI Club",
-   "regs": 99,
-   "prize": "$86,680",
+   "regs": 120,
    "closes": "2027-01-14"
   },
   {
@@ -551,9 +572,51 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/890/449/datas/medium_square.png",
    "org": "HackTheCure",
-   "regs": 92,
+   "regs": 105,
    "prize": "$CAD 1,540",
    "closes": "2027-01-02"
+  },
+  {
+   "id": "d32470",
+   "name": "VentureForge: Winter Break Startup Challenge",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "type": "hackathon",
+   "tags": [
+    "startup",
+    "social"
+   ],
+   "note": "Online. Dates are the submission period. Themes: Beginner Friendly, Low/No Code, Social Good.",
+   "url": "https://ventureforge.devpost.com/",
+   "status": "auto",
+   "source": "Devpost",
+   "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/293/380/datas/medium_square.png",
+   "org": "GlobalInnovationLeague",
+   "regs": 5,
+   "closes": "2027-01-03"
+  },
+  {
+   "id": "u1841591",
+   "name": "EchoVerse 2026",
+   "city": "Delhi",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Echo Engineers. Hybrid. Registration closes 2027-01-01. Teams of 1. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1121e7bab32_1000174377.png",
+   "org": "Echo Engineers",
+   "regs": 490,
+   "closes": "2027-01-01",
+   "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b12df09e49d4_echoverse-2026.png"
   },
   {
    "id": "u1871073",
@@ -571,7 +634,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b254bd2bdd22_JIIT_LOGO.png",
    "org": "Jaypee Institute of Information Technology (JIIT), Noida",
-   "regs": 203,
+   "regs": 217,
    "closes": "2027-01-01",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b26aac38e98e_inner-circle-hack-26.png"
   },
@@ -591,7 +654,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/018/192/datas/medium_square.png",
    "org": "JanHacks",
-   "regs": 37,
+   "regs": 40,
    "closes": "2027-03-01"
   },
   {
@@ -612,7 +675,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/988/522/datas/medium_square.png",
    "org": "Paramam",
-   "regs": 341,
+   "regs": 363,
    "prize": "$10,000",
    "closes": "2027-03-31"
   },
@@ -634,7 +697,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/056/467/datas/medium_square.png",
    "org": "Independent Student Organizer",
-   "regs": 19,
+   "regs": 22,
    "closes": "2027-01-08"
   },
   {
@@ -676,7 +739,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1286d3d5226_hrgolwghl-100kb.jpeg",
    "org": "St. Peter's Engineering College (SPEC), Hyderabad, Telangana",
-   "regs": 176,
+   "regs": 184,
    "closes": "2027-01-01",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797346096.png"
   },
@@ -720,7 +783,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a965d6d822_kbnlogo.jpg",
    "org": "Kakaraparti Bhavanarayana (KBN) College, Kothapet, Vijayawada",
-   "regs": 46,
+   "regs": 51,
    "closes": "2026-12-31",
    "fee": true,
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1b6a1209b0f_codespark-india-2027-national-level-hackathon-rs3-lakh-cash-awards-3-high-performance-laptops.jpg"
@@ -741,7 +804,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1405de617ff_untitled_design_9.png",
    "org": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
-   "regs": 479,
+   "regs": 519,
    "prize": "₹50,000",
    "closes": "2026-12-27",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b14068a7822f_codesummit-30-national-level-coding-competition.png"
@@ -759,14 +822,14 @@
     "ai",
     "health"
    ],
-   "note": "Online. Dates are the submission period. Prizes $98,082. Themes: Health, Machine Learning/AI, Beginner Friendly.",
+   "note": "Online. Dates are the submission period. Prizes $98,382. Themes: Health, Machine Learning/AI, Beginner Friendly.",
    "url": "https://frost-byte.devpost.com/",
    "status": "auto",
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/068/717/datas/medium_square.png",
    "org": "FrostByte",
-   "regs": 142,
-   "prize": "$98,082",
+   "regs": 153,
+   "prize": "$98,382",
    "closes": "2027-01-17"
   },
   {
@@ -785,7 +848,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b129dd6b3ef1_vbt_social_media_logo_377x376.png",
    "org": "Avantika University",
-   "regs": 412,
+   "regs": 424,
    "prize": "₹1,35,000",
    "closes": "2027-01-02",
    "fee": true,
@@ -831,7 +894,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2c17408b9ab_vault.png",
    "org": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
-   "regs": 10,
+   "regs": 19,
    "prize": "₹15,000",
    "closes": "2027-01-01",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798052504.png"
@@ -854,7 +917,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b10f448a1ff4_logo_bg.png",
    "org": "ExoQuest",
-   "regs": 534,
+   "regs": 546,
    "closes": "2027-01-02",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b10fd7791390_operation-blackout-doomsday-protocol-ctf.png"
   },
@@ -897,7 +960,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1da53ec1225_161022.png",
    "org": "DevHarbour",
-   "regs": 4059,
+   "regs": 4158,
    "prize": "₹13,000",
    "closes": "2027-01-03",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1da8c6c4611_asia-hackathon-2027.png"
@@ -920,31 +983,10 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2213a0027a5_organisation_image-suULneZCWq1398006719dlucI0SdlL.png",
    "org": "Cadd Centre Sriperumbudur",
-   "regs": 186,
+   "regs": 228,
    "prize": "₹2,40,000",
    "closes": "2027-01-03",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b21a8192f9f5_caddathon.jpg"
-  },
-  {
-   "id": "u1845850",
-   "name": "Code Clash",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-03",
-   "end": "2027-01-03",
-   "type": "hackathon",
-   "tags": [],
-   "note": "By Indian Institute of Technology (IIT), Hyderabad. Online. Registration closes 2027-01-03. Teams of 1. Date shown is the end date listed on Unstop.",
-   "url": "https://unstop.com/hackathons/code-clash-elan-nvision-2027-iit-hyderabad-1845850",
-   "status": "auto",
-   "source": "Unstop",
-   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-694007b920811_env_logo2.png",
-   "org": "Indian Institute of Technology (IIT), Hyderabad",
-   "regs": 686,
-   "prize": "₹15,000",
-   "closes": "2027-01-03",
-   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797340266.png"
   },
   {
    "id": "u1878413",
@@ -964,7 +1006,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b28ff449eff8_hackathon_dark_square_1080x1080_1x.png",
    "org": "Product Space",
-   "regs": 626,
+   "regs": 817,
    "prize": "₹1,50,000",
    "closes": "2026-12-27",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797852158.png"
@@ -985,7 +1027,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2a54a81111e_organisation_image-BqpxA7KmrT1171984697i8XedOGgQc.png",
    "org": "InfoTechiezz",
-   "regs": 114,
+   "regs": 132,
    "closes": "2026-12-27",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2a5fd9eea1d_dreamspark-2026-open-innovation-hackathon.png"
   },
@@ -1006,28 +1048,13 @@
    "url": "https://unstop.com/hackathons/enigma-ctf-elan-nvision-2027-iit-hyderabad-1845849",
    "status": "auto",
    "source": "Unstop",
-   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6924dec3ab114_env_logo2.jpg",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cfea15f267_elan_logo.jpeg",
    "org": "Indian Institute of Technology (IIT), Hyderabad",
-   "regs": 80,
+   "regs": 92,
    "prize": "₹20,000",
    "closes": "2027-01-03",
    "fee": true,
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797339851.png"
-  },
-  {
-   "id": "vbe6490e575",
-   "name": "MTP - New Years Hangout",
-   "city": "Hadley",
-   "country": "United States",
-   "region": "intl",
-   "start": "2027-01-03",
-   "end": "2027-01-03",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/mtp-new-years-hangout-317921211",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "u1882095",
@@ -1069,7 +1096,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a294b83861_screenshot_2026-12-22_130940.png",
    "org": "Product Space",
-   "regs": 396,
+   "regs": 1370,
    "prize": "₹1,35,000",
    "closes": "2026-12-27",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797938247.png"
@@ -1092,7 +1119,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0f7641a25ff_data_analytics_hackathon_1080x1080.png",
    "org": "Gradient Learnings",
-   "regs": 2888,
+   "regs": 2983,
    "prize": "₹1,50,000",
    "closes": "2027-01-03",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796188560.png"
@@ -1116,7 +1143,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bac49bc4b7_",
    "org": "ABES Engineering College",
-   "regs": 105,
+   "regs": 131,
    "closes": "2027-01-04",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798024284.png"
   },
@@ -1139,7 +1166,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2babbb2be14_",
    "org": "ABES Engineering College",
-   "regs": 65,
+   "regs": 88,
    "closes": "2027-01-04",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798024173.png"
   },
@@ -1161,9 +1188,26 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b23e54fd82e7_80fd7509-3012-4a32-901d-5475724c0cf9.png",
    "org": "EkamApps",
-   "regs": 93,
+   "regs": 103,
    "closes": "2026-12-28",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797517988.png"
+  },
+  {
+   "id": "v6a02f516d5",
+   "name": "FREE LIVE CLASS: AI-Empowered Scrum Master & Agile Project Manager | Live Jira",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "type": "community",
+   "tags": [
+    "ai"
+   ],
+   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/free-live-class-ai-empowered-scrum-master-and-agile-project-manager-live-jira-317943008",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1874207",
@@ -1183,79 +1227,10 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26491db0192_yseccyber-logo-avatar.png",
    "org": "YSecCyber Institute",
-   "regs": 165,
+   "regs": 198,
    "prize": "₹1,05,000",
    "closes": "2027-01-02",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2a78c0efc07_ysec-arena-2027-10-hour-capture-the-flag-championship.jpg"
-  },
-  {
-   "id": "v388400d2a4",
-   "name": "C++ & C# Agentic AI Coding Chatbot Q&A & Code-Review Zoom Interactive CppMSG",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-05",
-   "end": "2027-01-05",
-   "type": "community",
-   "tags": [
-    "ai"
-   ],
-   "note": "C/C++, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/c-and-c-agentic-ai-coding-chatbot-q-and-a-and-code-review-zoom-interactive-cpp-msg-317848908",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "u1882172",
-   "name": "Code Relay",
-   "city": "Navi Mumbai",
-   "country": "India",
-   "region": "in",
-   "start": "2027-01-05",
-   "end": "2027-01-05",
-   "type": "hackathon",
-   "tags": [],
-   "note": "By Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai. Registration closes 2027-01-05. Teams of 4. Date shown is the end date listed on Unstop.",
-   "url": "https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172",
-   "status": "auto",
-   "source": "Unstop",
-   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a92833864f_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg",
-   "org": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
-   "regs": 29,
-   "closes": "2027-01-05",
-   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797953177.png"
-  },
-  {
-   "id": "va3d008b3ca",
-   "name": "Dzień otwarty, bez tematu przewodniego",
-   "city": "Lodz",
-   "country": "Poland",
-   "region": "intl",
-   "start": "2027-01-05",
-   "end": "2027-01-05",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/dzien-otwarty-bez-tematu-przewodniego-317850836",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "v55d25e13d3",
-   "name": "Effect-UI:Testable Browser & Terminal UIs with Built-In LLM Tooling-Jesse Warden",
-   "city": "Richmond",
-   "country": "United States",
-   "region": "intl",
-   "start": "2027-01-05",
-   "end": "2027-01-05",
-   "type": "community",
-   "tags": [
-    "ai"
-   ],
-   "note": "UI / UX, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/effect-ui-testable-browser-and-terminal-u-is-with-built-in-llm-tooling-jesse-warden-317269839",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "v28227f1b3e",
@@ -1273,17 +1248,20 @@
    "source": "dev.events"
   },
   {
-   "id": "v77cd02289e",
-   "name": "GitLab Community Office Hours",
+   "id": "v354addc62c",
+   "name": "FREE LIVE CLASS: AI-Empowered Business Analyst, Product Owner & Product Manager",
    "city": "Online",
    "country": "Online",
    "region": "online",
    "start": "2027-01-05",
    "end": "2027-01-05",
    "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/git-lab-community-office-hours-317847226",
+   "tags": [
+    "ai",
+    "startup"
+   ],
+   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/free-live-class-ai-empowered-business-analyst-product-owner-and-product-manager-317943036",
    "status": "auto",
    "source": "dev.events"
   },
@@ -1338,7 +1316,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b25849b9855d_with_bg_for_dark_theme.png",
    "org": "Delhi Technological University (DTU), New Delhi",
-   "regs": 58,
+   "regs": 62,
    "prize": "₹5,000",
    "closes": "2026-12-31",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797621363.png"
@@ -1359,7 +1337,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0d400a8ff46_screenshot_2026-11-28_173048.png",
    "org": "Sathyabama Institute of Science and Technology, Chennai, Tamil Nadu",
-   "regs": 1971,
+   "regs": 2002,
    "closes": "2027-01-05",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b256d4cc4b0f_kairos-2027.jpeg"
   },
@@ -1379,7 +1357,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0d8151310bb_shaastra_2027_dice_logo.png",
    "org": "Indian Institute of Technology (IIT), Madras",
-   "regs": 258,
+   "regs": 261,
    "closes": "2027-01-03",
    "fee": true,
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1d59cde4d51_noc-zero-learn-build-fix.png"
@@ -1400,7 +1378,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a57455e33452_ut-logo-blue.png",
    "org": "UnsaidTalks Education",
-   "regs": 1354,
+   "regs": 1385,
    "closes": "2027-01-05",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6a578edeb8c10_placement-readiness-challenge-quantitative-aptitude-logical-reasoning.png"
   },
@@ -1418,36 +1396,6 @@
    ],
    "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
    "url": "https://dev.events/conferences/py-data-london-113th-meetup-317930636",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "v779aa33270",
-   "name": "regular NixOS Meetup @c-base",
-   "city": "Berlin",
-   "country": "Germany",
-   "region": "intl",
-   "start": "2027-01-05",
-   "end": "2027-01-05",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/regular-nix-os-meetup-c-base-317851154",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "vbadeededf5",
-   "name": "Weekly Dev Chat",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-05",
-   "end": "2027-01-05",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/weekly-dev-chat-317852134",
    "status": "auto",
    "source": "dev.events"
   },
@@ -1499,7 +1447,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0ededddeb58_d01578c5-ec80-4ec6-b31d-b76d8943c33f.jpg",
    "org": "haX baby",
-   "regs": 1866,
+   "regs": 1884,
    "prize": "₹1,80,000",
    "closes": "2026-12-30",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796208145.png"
@@ -1520,7 +1468,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2a3c32e230f_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
    "org": "WeCodeCoders",
-   "regs": 2271,
+   "regs": 2356,
    "closes": "2026-12-26",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b22833ae2f54_codeofduty-hackathon.png"
   },
@@ -1560,23 +1508,6 @@
    "source": "dev.events"
   },
   {
-   "id": "vaf14f39be7",
-   "name": "How to Build Your Personal Brand with AI in 2027",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-06",
-   "end": "2027-01-06",
-   "type": "community",
-   "tags": [
-    "ai"
-   ],
-   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/how-to-build-your-personal-brand-with-ai-in-2027-317858322",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
    "id": "u1883068",
    "name": "INVERTIX'27",
    "city": "Online",
@@ -1592,9 +1523,48 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2bbe719d3ff_whatsapp_image_2026-12-15_at_09_25_35.jpeg",
    "org": "Jeppiaar Engineering College (JEC), Chennai",
-   "regs": 13,
+   "regs": 24,
    "closes": "2027-01-06",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798032194.png"
+  },
+  {
+   "id": "v4ff8c0e15e",
+   "name": "Join us for Edmonton Tech Wednesdays (not organized by Edmonton Unlimited)",
+   "city": "Edmonton",
+   "country": "Canada",
+   "region": "intl",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/join-us-for-edmonton-tech-wednesdays-not-organized-by-edmonton-unlimited-317730249",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "u1845929",
+   "name": "Pulse Quest",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "type": "hackathon",
+   "tags": [
+    "health"
+   ],
+   "note": "By Indian Institute of Technology (IIT), Hyderabad. Online. Registration closes 2026-12-29. Teams of 1 to 3. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cfd2f6cf7b_elan_logo.jpeg",
+   "org": "Indian Institute of Technology (IIT), Hyderabad",
+   "regs": 11,
+   "prize": "₹30,000",
+   "closes": "2026-12-29",
+   "fee": true,
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798008124.png"
   },
   {
    "id": "u1864011",
@@ -1614,7 +1584,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b21be045a4ef_organisation_image-Vk9rmYQFKt48308142Ahd4IPGVLs.png",
    "org": "Produck",
-   "regs": 594,
+   "regs": 639,
    "prize": "₹68,000",
    "closes": "2026-12-29",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b206f8092748_quackathon-24-hour-coding-agent-hackathon-by-produck.png"
@@ -1652,7 +1622,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1849a4f3ba9_organisation_image-jAYD8NfLdU1436358579jnb2YZNStd.png",
    "org": "Ofpeople Foundation",
-   "regs": 51,
+   "regs": 56,
    "closes": "2027-01-07",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796753957.png"
   },
@@ -1672,24 +1642,42 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af6316c7c2c7_buildx-logo-concept-1.png",
    "org": "BuildX",
-   "regs": 1872,
+   "regs": 1935,
    "closes": "2026-12-28",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795896120.png"
   },
   {
-   "id": "v28e6287dca",
-   "name": "Game Dev Drinks",
-   "city": "Montreal",
-   "country": "Canada",
-   "region": "intl",
+   "id": "u1888478",
+   "name": "CHEM-HACK ’27",
+   "city": "Chennai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Rajalakshmi Engineering College (REC), Chennai. Registration closes 2027-01-01. Teams of 2 to 5. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2d592ecf68c_",
+   "org": "Rajalakshmi Engineering College (REC), Chennai",
+   "regs": 4,
+   "closes": "2027-01-01",
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798134119.png"
+  },
+  {
+   "id": "v00bcb4d346",
+   "name": "GitLab Community Office Hours",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
    "start": "2027-01-07",
    "end": "2027-01-07",
    "type": "community",
-   "tags": [
-    "gaming"
-   ],
-   "note": "Game dev, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/game-dev-drinks-317879264",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/git-lab-community-office-hours-317877789",
    "status": "auto",
    "source": "dev.events"
   },
@@ -1709,10 +1697,25 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b18e7d973cab_hackmor_neon_circuit_logo_1.png",
    "org": "Manav Rachna University (MRU), Faridabad",
-   "regs": 187,
+   "regs": 210,
    "prize": "₹45,000",
    "closes": "2027-01-07",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b24333a43206_hackmor-2027.png"
+  },
+  {
+   "id": "v7d4ca2969d",
+   "name": "Hakierspejs Jam Session",
+   "city": "Lodz",
+   "country": "Poland",
+   "region": "intl",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/hakierspejs-jam-session-317876807",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1857225",
@@ -1730,7 +1733,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2bfccbf20a2_whatsapp_image_2026-12-23_at_22_24_21.jpeg",
    "org": "Ujjain Engineering College (UEC), Ujjain",
-   "regs": 14,
+   "regs": 23,
    "closes": "2026-12-30",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2bfd6cd8f72_uec-buildfest-hackathon-2027.jpeg"
   },
@@ -1752,7 +1755,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a9e308e1df_chatgpt_image_dec_22_2026_09_28_24_pm.png",
    "org": "JM VERTEX TECHNOLOGIES PVT LTD",
-   "regs": 23,
+   "regs": 26,
    "closes": "2027-01-07",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797963192.png"
   },
@@ -1776,7 +1779,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/540/datas/medium_square.png",
    "org": "Checkpoint",
-   "regs": 402,
+   "regs": 415,
    "prize": "$18,221",
    "closes": "2027-01-10"
   },
@@ -1796,7 +1799,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b264799b83ad_IIIT_allahabad_logo.png",
    "org": "Indian Institute of Information Technology (IIIT), Allahabad",
-   "regs": 705,
+   "regs": 773,
    "prize": "₹5,000",
    "closes": "2027-01-08",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2035c918bcb_code-guerra-2026.png"
@@ -1817,7 +1820,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2c0b6a2acf1_organisation_image-JcGNqAEiOK129458445ftoZRgjThz.png",
    "org": "HackWithPune",
-   "regs": 1366,
+   "regs": 1402,
    "closes": "2026-12-27",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795775430.png"
   },
@@ -1840,7 +1843,7 @@
    "source": "Devpost",
    "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
    "org": "Computer Science and AI Circle @ IISH",
-   "regs": 81,
+   "regs": 84,
    "closes": "2027-01-11"
   },
   {
@@ -1861,9 +1864,24 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/123/048/datas/medium_square.png",
    "org": "VIT Chennai",
-   "regs": 52,
+   "regs": 58,
    "prize": "₹ 100,000",
    "closes": "2027-01-10"
+  },
+  {
+   "id": "v91015fbab7",
+   "name": "Dev Carnival 2027",
+   "city": "Chennai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/dev-carnival-2027-317942790",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1856112",
@@ -1903,21 +1921,6 @@
    "source": "dev.events"
   },
   {
-   "id": "v52d174b559",
-   "name": "Friday Morning Code + Commiserate",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-08",
-   "end": "2027-01-08",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/friday-morning-code-commiserate-317920830",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
    "id": "d32347",
    "name": "LyfeHacks 2027",
    "city": "Online",
@@ -1933,7 +1936,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/125/124/datas/medium_square.png",
    "org": "Nerds Room Singapore",
-   "regs": 11,
+   "regs": 12,
    "closes": "2027-01-10"
   },
   {
@@ -1952,7 +1955,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af6316c7c2c7_buildx-logo-concept-1.png",
    "org": "BuildX",
-   "regs": 2551,
+   "regs": 2724,
    "closes": "2026-12-28",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796666145.png"
   },
@@ -1974,7 +1977,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b00085bcb2fc_19003.png",
    "org": "Hindustan Institute of Technology and Science (HITS), Chennai",
-   "regs": 62,
+   "regs": 64,
    "closes": "2027-01-01",
    "fee": true,
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796574429.png"
@@ -1995,10 +1998,25 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b166f8159b15_whatsapp_image_2026-12-07_at_2_03_43_pm.jpeg",
    "org": "Sri Shakthi Institute of Engineeing and Technology",
-   "regs": 136,
+   "regs": 147,
    "closes": "2027-01-06",
    "fee": true,
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1abc8b1c484_swarm-hackathon.jpeg"
+  },
+  {
+   "id": "v2cef10e7cf",
+   "name": "9th January 2027- Online Meetup",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/9th-january-2027-online-meetup-317946735",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1845922",
@@ -2016,9 +2034,9 @@
    "url": "https://unstop.com/hackathons/blockchain-hackathon-elan-nvision-2027-iit-hyderabad-1845922",
    "status": "auto",
    "source": "Unstop",
-   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6924e11f97f65_env_logo2.jpg",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cfd946c93f_elan_logo.jpeg",
    "org": "Indian Institute of Technology (IIT), Hyderabad",
-   "regs": 236,
+   "regs": 249,
    "prize": "₹20,000",
    "closes": "2027-01-03",
    "fee": true,
@@ -2062,9 +2080,30 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ad5f0c217ecf_continuum_logo.jpeg",
    "org": "Madan Mohan Malaviya University of Technology (MMMUT), Gorakhpur",
-   "regs": 603,
+   "regs": 629,
    "closes": "2027-01-01",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6ad5f9fc262d3_redstone-rush-12-hour-open-innovation-hackathon.png"
+  },
+  {
+   "id": "u1883353",
+   "name": "SOZO",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Honda Digital Innovation India Private Ltd. Online. Registration closes 2027-01-03. Teams of 3. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2ce6c95b182_updated_competition_logo_honda_sozo.jpg",
+   "org": "Honda Digital Innovation India Private Ltd",
+   "regs": 58,
+   "prize": "₹3,00,000",
+   "closes": "2027-01-03",
+   "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2cb3a3e276b_sozo.jpg"
   },
   {
    "id": "d32360",
@@ -2085,8 +2124,94 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/148/662/datas/medium_square.png",
    "org": "Students in AI",
-   "regs": 52,
+   "regs": 58,
    "closes": "2027-02-01"
+  },
+  {
+   "id": "u1888850",
+   "name": "CineSynth (🎬 AI Wizarding Film Challenge)",
+   "city": "Navi Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "type": "hackathon",
+   "tags": [
+    "ai"
+   ],
+   "note": "By Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai. Registration closes 2027-01-10. Teams of 1 to 3. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d679a61b33_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg",
+   "org": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+   "regs": 5,
+   "closes": "2027-01-10",
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798139976.png"
+  },
+  {
+   "id": "u1845850",
+   "name": "Code Clash",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Indian Institute of Technology (IIT), Hyderabad. Online. Registration closes 2027-01-03. Teams of 1. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/code-clash-elan-nvision-2027-iit-hyderabad-1845850",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cfd5ab8403_elan_logo.jpeg",
+   "org": "Indian Institute of Technology (IIT), Hyderabad",
+   "regs": 734,
+   "prize": "₹15,000",
+   "closes": "2027-01-03",
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797340266.png"
+  },
+  {
+   "id": "u1882172",
+   "name": "Code Relay",
+   "city": "Navi Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai. Registration closes 2027-01-10. Teams of 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a92833864f_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg",
+   "org": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+   "regs": 38,
+   "closes": "2027-01-10",
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797953177.png"
+  },
+  {
+   "id": "u1888814",
+   "name": "CTF – Capture The Flag",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "type": "hackathon",
+   "tags": [
+    "security"
+   ],
+   "note": "By Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai. Online. Registration closes 2027-01-10. Teams of 1 to 2. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d62d2463b9_whatsapp_image_2026-12-22_at_8_15_19_pm.jpeg",
+   "org": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+   "regs": 7,
+   "prize": "₹3,000",
+   "closes": "2027-01-10",
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798139103.png"
   },
   {
    "id": "u1831784",
@@ -2104,7 +2229,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0a50809d7e5_dsa_war_primary_logo.png",
    "org": "GLA University (GLAU), Uttar Pradesh",
-   "regs": 967,
+   "regs": 987,
    "closes": "2027-01-10",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b0a53fc20337_dsa-war.png"
   },
@@ -2124,9 +2249,9 @@
    "url": "https://unstop.com/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730",
    "status": "auto",
    "source": "Unstop",
-   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-692350fd4b476_env_logo2.jpg",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cf471e9220_elan_logo.jpeg",
    "org": "Indian Institute of Technology (IIT), Hyderabad",
-   "regs": 261,
+   "regs": 285,
    "prize": "₹50,000",
    "closes": "2026-12-25",
    "fee": true,
@@ -2148,7 +2273,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b298d0169415_whatsapp_image_2026-12-02_at_1_53_24_pm.jpeg",
    "org": "Code Crate",
-   "regs": 226,
+   "regs": 269,
    "prize": "₹20,000",
    "closes": "2026-12-31",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797480382.png"
@@ -2171,7 +2296,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1939464bd9d_organisation_image-tovRBYnM4A743835547EVjtlg6Mek.png",
    "org": "Interloop Consulting",
-   "regs": 1147,
+   "regs": 1207,
    "prize": "₹1,80,000",
    "closes": "2027-01-10",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b115ad23626d_interloop-ai-hackathon.png"
@@ -2192,7 +2317,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b239b30a332d_minimalist_three-bar_capsule_icon.png",
    "org": "Chandigarh University (CU), Ajitgarh, Punjab",
-   "regs": 2446,
+   "regs": 2463,
    "prize": "₹5,10,000",
    "closes": "2026-12-31",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b23992e1ffd3_lighthouse-hackathon.png"
@@ -2235,7 +2360,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b148e76a7d30_whatsapp_image_2026-12-06_at_2_43_40_am.jpeg",
    "org": "BuildVerse Community",
-   "regs": 165,
+   "regs": 171,
    "prize": "$594",
    "closes": "2027-01-03",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b243fec40656_versehack-10-open-innovation-hackathon.jpeg"
@@ -2258,7 +2383,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b23f6b600888_folent_logo.jpg",
    "org": "WEFARO",
-   "regs": 31,
+   "regs": 37,
    "closes": "2027-01-04",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797523800.png"
   },
@@ -2281,7 +2406,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2647807cbe0_IIIT_allahabad_logo.png",
    "org": "Indian Institute of Information Technology (IIIT), Allahabad",
-   "regs": 94,
+   "regs": 101,
    "prize": "₹10,000",
    "closes": "2027-01-10",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b20fef3c9470_data-blitz-2026.png"
@@ -2302,7 +2427,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2804c4839f1_doomverse_hackathon_2026_emblem-1mb.jpeg",
    "org": "Invoqe",
-   "regs": 225,
+   "regs": 254,
    "closes": "2027-01-03",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2806ab9dc07_doomverse-hackathon-2026.png"
   },
@@ -2322,7 +2447,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b12e4c65a837_screenshot_2026-12-04_at_9_35_04_pm.png",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
-   "regs": 753,
+   "regs": 772,
    "prize": "₹8,000",
    "closes": "2026-12-25",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b19631de647c_dunesday.jpeg"
@@ -2346,7 +2471,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1eb586dcd82_oscc_announcement_post_5.png",
    "org": "Atal Bihari Vajpayee-Indian Institute of Information Technology and Management",
-   "regs": 153,
+   "regs": 158,
    "closes": "2026-12-25",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1e9f195833b_open-source-code-camp.png"
   },
@@ -2381,41 +2506,6 @@
    "source": "dev.events"
   },
   {
-   "id": "v9a2133f15a",
-   "name": "Game Club: January",
-   "city": "Creve Coeur",
-   "country": "United States",
-   "region": "intl",
-   "start": "2027-01-12",
-   "end": "2027-01-12",
-   "type": "community",
-   "tags": [
-    "gaming"
-   ],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/game-club-january-317917405",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "v84917cd098",
-   "name": "Beyond AI Pilots: Building and Scaling Enterprise AI Agents with AWS",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-13",
-   "end": "2027-01-13",
-   "type": "community",
-   "tags": [
-    "ai",
-    "cloud"
-   ],
-   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/beyond-ai-pilots-building-and-scaling-enterprise-ai-agents-with-aws-317921245",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
    "id": "u1850966",
    "name": "JustCodeIt Hackathon",
    "city": "Online",
@@ -2431,7 +2521,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b187c6d162ab_justcode_unstop_logo_724x724.png",
    "org": "JustCode",
-   "regs": 1044,
+   "regs": 1093,
    "closes": "2027-01-07",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796790489.png"
   },
@@ -2455,24 +2545,9 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/164/517/datas/medium_square.jpeg",
    "org": "Moss",
-   "regs": 92,
+   "regs": 97,
    "prize": "₹ 50,000",
    "closes": "2027-01-19"
-  },
-  {
-   "id": "v2629a254f6",
-   "name": "Save RAM by reworking warmed Rails workers",
-   "city": "Geneve",
-   "country": "Switzerland",
-   "region": "intl",
-   "start": "2027-01-13",
-   "end": "2027-01-13",
-   "type": "community",
-   "tags": [],
-   "note": "Ruby on Rails, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/save-ram-by-reworking-warmed-rails-workers-317922092",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "u1786997",
@@ -2492,27 +2567,9 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aeb599d7c1bd_logo_blitz.jpg",
    "org": "Keshav Mahavidyalaya (KMV), University of Delhi (DU), Delhi",
-   "regs": 97,
+   "regs": 99,
    "closes": "2027-01-09",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6ae8bde003023_singularity.jpeg"
-  },
-  {
-   "id": "v6c8312715a",
-   "name": "Spotkanie #55 – 13.01.2027 – AI a uczenie się. Frameworki frontendowe",
-   "city": "Rzeszow",
-   "country": "Poland",
-   "region": "intl",
-   "start": "2027-01-13",
-   "end": "2027-01-13",
-   "type": "community",
-   "tags": [
-    "ai",
-    "web"
-   ],
-   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/spotkanie-55-13-01-2027-ai-a-uczenie-sie-frameworki-frontendowe-317923104",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "vf9ed4f0bf1",
@@ -2526,23 +2583,6 @@
    "tags": [],
    "note": "UI / UX, meetup. Start date from dev.events; check the event page for the full schedule.",
    "url": "https://dev.events/conferences/ux-life-and-careers-weekly-co-working-birds-of-a-feather-bof-pfsjbvykccbrb",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "v49a76ef14f",
-   "name": "AWS re:Invent 2026 re:Cap – Virtual Event with Darko Mesaros",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-14",
-   "end": "2027-01-14",
-   "type": "community",
-   "tags": [
-    "cloud"
-   ],
-   "note": "AWS, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/aws-re-invent-2026-re-cap-virtual-event-with-darko-mesaros-317923227",
    "status": "auto",
    "source": "dev.events"
   },
@@ -2564,48 +2604,25 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0e10faeebc4_36531.jpg",
    "org": "Gyan Setu",
-   "regs": 3395,
+   "regs": 3481,
    "prize": "₹5,59,800",
    "closes": "2026-12-27",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1ac67a1a537_build-setu-2026-national-prototype-ai-hackathon.png"
   },
   {
-   "id": "v2532d83121",
-   "name": "Coders League Low-Pressure Social Get-Together",
-   "city": "Woodfin",
-   "country": "United States",
+   "id": "v179d7d92d5",
+   "name": "How not to write code with Chris Thompson & Lightning Talks",
+   "city": "Norfolk",
+   "country": "United Kingdom",
    "region": "intl",
    "start": "2027-01-14",
    "end": "2027-01-14",
    "type": "community",
    "tags": [],
    "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/coders-league-low-pressure-social-get-together-lwwqttykccbsb",
+   "url": "https://dev.events/conferences/how-not-to-write-code-with-chris-thompson-and-lightning-talks-316923233",
    "status": "auto",
    "source": "dev.events"
-  },
-  {
-   "id": "u1856976",
-   "name": "HackNITR 8.0",
-   "city": "Rourkela",
-   "country": "India",
-   "region": "in",
-   "start": "2027-01-14",
-   "end": "2027-01-14",
-   "type": "hackathon",
-   "tags": [
-    "health"
-   ],
-   "note": "By National Institute of Technology (NIT), Rourkela. Registration closes 2027-01-14. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
-   "url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976",
-   "status": "auto",
-   "source": "Unstop",
-   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1c08ed7df83_0f725f044d181882232a700e990ad565b6625bf0e5b7318ba42034ca7f4507a4.png",
-   "org": "National Institute of Technology (NIT), Rourkela",
-   "regs": 216,
-   "prize": "₹6,00,000",
-   "closes": "2027-01-14",
-   "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1c15ca18b5c_hacknitr-80.png"
   },
   {
    "id": "v141303df6b",
@@ -2642,11 +2659,33 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a51ab1d9d3_technova_logo.png",
    "org": "Xavier Institute of Engineering",
-   "regs": 78,
+   "regs": 100,
    "prize": "₹1,00,000",
    "closes": "2027-01-14",
    "fee": true,
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2a51416d952_technova-2027.png"
+  },
+  {
+   "id": "u1886554",
+   "name": "Blinkpals AI Hackathon",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "type": "hackathon",
+   "tags": [
+    "ai"
+   ],
+   "note": "By Blinkpals. Online. Registration closes 2027-01-15. Teams of 1 to 6. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/blinkpals-ai-hackathon-blinkpals-1886554",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2d6cc115c8d_organisation_image-ylxOmXYUaI13666939615soE8jmlKb.png",
+   "org": "Blinkpals",
+   "regs": 36,
+   "closes": "2027-01-15",
+   "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2cfda1e594e_blinkpals-ai-hackathon.png"
   },
   {
    "id": "u1847292",
@@ -2666,7 +2705,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b162db2eb50b_cgc_university_logo_1.png",
    "org": "CGC University Mohali",
-   "regs": 180,
+   "regs": 183,
    "closes": "2027-01-15",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796645470.png"
   },
@@ -2686,7 +2725,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2cab24b021c_90ee8caa-0312-49f1-91a8-7674a51cf92b.jpg",
    "org": "Birla Institute of Technology (BIT), Mesra, Patna Campus",
-   "regs": 161,
+   "regs": 185,
    "prize": "₹5,000",
    "closes": "2026-12-31",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797443585.png"
@@ -2703,15 +2742,15 @@
    "tags": [
     "health"
    ],
-   "note": "By Birla Institute of Technology (BIT), Mesra, Patna Campus. Hybrid. Registration closes 2026-12-25. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "note": "By Birla Institute of Technology (BIT), Mesra, Patna Campus. Hybrid. Registration closes 2026-12-26. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793",
    "status": "auto",
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2aacf8a6df8_90ee8caa-0312-49f1-91a8-7674a51cf92b.jpg",
    "org": "Birla Institute of Technology (BIT), Mesra, Patna Campus",
-   "regs": 211,
+   "regs": 229,
    "prize": "₹30,000",
-   "closes": "2026-12-25",
+   "closes": "2026-12-26",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2ab8ef6dcc3_dev-conquest-hackathon-technika27.png"
   },
   {
@@ -2756,25 +2795,8 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/138/063/datas/medium_square.png",
    "org": "Butt Networks",
-   "regs": 47,
+   "regs": 53,
    "closes": "2027-01-22"
-  },
-  {
-   "id": "ve255f877f3",
-   "name": "January GameDev Social + Karaoke!",
-   "city": "St",
-   "country": "",
-   "region": "intl",
-   "start": "2027-01-15",
-   "end": "2027-01-15",
-   "type": "community",
-   "tags": [
-    "gaming"
-   ],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/january-game-dev-social-karaoke-317866285",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "u1747444",
@@ -2792,7 +2814,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a969a2941f65_website-header-2023-2048x222.jpg",
    "org": "Thakur Institute of Management Studies, Career Development and Research (TIMSCDR), Mumbai",
-   "regs": 11,
+   "regs": 13,
    "closes": "2027-01-15",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797859764.png"
   },
@@ -2814,7 +2836,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-69f2a80ba2005_amd_cloud_computind-unstop.jpg",
    "org": "Jawaharlal Nehru Technological University (JNTUH), Hyderabad",
-   "regs": 5109,
+   "regs": 5113,
    "prize": "$100",
    "closes": "2027-01-15",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1787061181.png"
@@ -2835,7 +2857,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1bfbb36b530_117938.jpg",
    "org": "Manipal University (MU), Jaipur",
-   "regs": 144,
+   "regs": 153,
    "prize": "₹25,000",
    "closes": "2027-01-05",
    "fee": true,
@@ -2857,7 +2879,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b210b56c14df_whatsapp_image_2026-12-15_at_12_43_10_pm.jpeg",
    "org": "National Institute of Technology (NIT), Durgapur",
-   "regs": 647,
+   "regs": 1166,
    "prize": "₹20,000",
    "closes": "2027-01-05",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b220158f1f16_showdownn.png"
@@ -2893,6 +2915,21 @@
    "source": "dev.events"
   },
   {
+   "id": "vf91203a2ac",
+   "name": "Build Your Tech Portfolio: Create & Publish Your First Project",
+   "city": "Chicago",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/build-your-tech-portfolio-create-and-publish-your-first-project-317948704",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "u1772164",
    "name": "CodeBuild 2.0",
    "city": "Delhi",
@@ -2908,7 +2945,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ad5c5412632c_1000163060.jpg",
    "org": "Cobuild",
-   "regs": 7445,
+   "regs": 7533,
    "prize": "₹6,00,000",
    "closes": "2027-01-04",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2ab1dd30627_codebuild-20.jpg"
@@ -2932,7 +2969,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/184/266/datas/medium_square.png",
    "org": "CruzHacks",
-   "regs": 9,
+   "regs": 10,
    "prize": "$80,000",
    "closes": "2027-01-17"
   },
@@ -2955,7 +2992,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/060/456/datas/medium_square.png",
    "org": "Drexel IEEE",
-   "regs": 43,
+   "regs": 47,
    "closes": "2027-01-17"
   },
   {
@@ -2972,21 +3009,6 @@
    ],
    "note": "Game dev, meetup. Start date from dev.events; check the event page for the full schedule.",
    "url": "https://dev.events/conferences/hype-o-clock-game-dev-and-tea-time-317841443",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "v476310e0e5",
-   "name": "January Audio Club",
-   "city": "St",
-   "country": "",
-   "region": "intl",
-   "start": "2027-01-16",
-   "end": "2027-01-16",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/january-audio-club-317917542",
    "status": "auto",
    "source": "dev.events"
   },
@@ -3029,33 +3051,27 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6afc8845877ea_opencode_bg_white.jpeg",
    "org": "Indian Institute of Information Technology (IIIT), Allahabad",
-   "regs": 3032,
+   "regs": 3048,
    "prize": "₹80,000",
    "closes": "2027-01-16",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6af933b855b57_opencode-2026.png"
   },
   {
-   "id": "u1794889",
-   "name": "The Code Vibes Hackathon 2.0",
+   "id": "v30e67273a3",
+   "name": "QuillCTF January 2027",
    "city": "Online",
    "country": "Online",
    "region": "online",
    "start": "2027-01-16",
    "end": "2027-01-16",
-   "type": "hackathon",
+   "type": "conference",
    "tags": [
-    "health"
+    "security"
    ],
-   "note": "By THE CODE VIBES. Online. Registration closes 2027-01-10. Teams of 1 to 3. Date shown is the end date listed on Unstop.",
-   "url": "https://unstop.com/hackathons/the-code-vibes-hackathon-20-the-code-vibes-1794889",
+   "note": "Cybersecurity / InfoSec, hackathon. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/quill-ctf-january-2027-wlsi2s-9",
    "status": "auto",
-   "source": "Unstop",
-   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6aef2267ec772_organisation_image-WiPBZNe8XE19077187qBSU91vDAB.png",
-   "org": "THE CODE VIBES",
-   "regs": 327,
-   "prize": "₹16,099",
-   "closes": "2027-01-10",
-   "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6aeb38e56b587_the-code-vibes-hackathon-20.png"
+   "source": "dev.events"
   },
   {
    "id": "u1826867",
@@ -3073,7 +3089,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b06dd2e2ee6c_seeids.png",
    "org": "SIEEDS",
-   "regs": 2572,
+   "regs": 2819,
    "closes": "2026-12-26",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b224f7d6c068_univion-chronos-de-novo.png"
   },
@@ -3093,26 +3109,9 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1d9e34ab641_acm_logo.jpeg",
    "org": "Madhav Institute of Technology and Science (MITS), Gwalior",
-   "regs": 297,
+   "regs": 318,
    "closes": "2027-01-03",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797955474.png"
-  },
-  {
-   "id": "v215ab88235",
-   "name": "Game Creators Meetup (Monthly)",
-   "city": "Anchorage",
-   "country": "United States",
-   "region": "intl",
-   "start": "2027-01-17",
-   "end": "2027-01-17",
-   "type": "community",
-   "tags": [
-    "gaming"
-   ],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/game-creators-meetup-monthly-ptpbcvykccbwb",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "u1817499",
@@ -3130,7 +3129,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b05ae10ab416_not_here_to_make_more_of_the_same_creativity_culture_media_experiences_delhi_ncr_something_s_brewing_1080_x_1080_px_1.png",
    "org": "Riwa Creatives",
-   "regs": 2373,
+   "regs": 2433,
    "prize": "₹10,03,15,000",
    "closes": "2026-12-31",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b05b1080cc89_hack-uttar-pradesh-2026.png"
@@ -3168,11 +3167,28 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2a8f294ec63_images__10_.png",
    "org": "Sri Eshwar College of Engineering (SECE)",
-   "regs": 61,
+   "regs": 69,
    "prize": "₹35,000",
    "closes": "2027-01-18",
    "fee": true,
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2545353492c_ai-agentathon.png"
+  },
+  {
+   "id": "v59370fdacf",
+   "name": "AI-Driven Development LifeCycle",
+   "city": "Pavia",
+   "country": "Italy",
+   "region": "intl",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "type": "community",
+   "tags": [
+    "ai"
+   ],
+   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/ai-driven-development-life-cycle-317930180",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "v1cc7050d59",
@@ -3210,25 +3226,10 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b16e3fb47e65_whatsapp_image_2026-12-07_at_22_20_06.jpeg",
    "org": "KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra",
-   "regs": 424,
+   "regs": 468,
    "prize": "₹1,50,000",
    "closes": "2026-12-25",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b17e2946f453_realms-20-national-xr-hackathon.png"
-  },
-  {
-   "id": "v3707b2aa7b",
-   "name": "We're hosting the Cynefin Hexi Live Lab",
-   "city": "Berlin",
-   "country": "Germany",
-   "region": "intl",
-   "start": "2027-01-18",
-   "end": "2027-01-18",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/we-re-hosting-the-cynefin-hexi-live-lab-317921149",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "ved19c699d1",
@@ -3263,7 +3264,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b20100009695_organisation_image-JcGNqAEiOK129458445ftoZRgjThz.png",
    "org": "HackWithPune",
-   "regs": 1610,
+   "regs": 1661,
    "closes": "2027-01-08",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796734048.png"
   },
@@ -3283,7 +3284,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26b5b5ac68a_codeerr_logo_1.png",
    "org": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
-   "regs": 116,
+   "regs": 124,
    "prize": "₹30,000",
    "closes": "2027-01-06",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797703263.png"
@@ -3306,34 +3307,19 @@
    "source": "dev.events"
   },
   {
-   "id": "v5422457eaf",
-   "name": "Granite State Code Review Nightly",
+   "id": "v3943f0fd15",
+   "name": "Modern Networking in the AI Era: Skills, Certifications & Opportunities",
    "city": "Online",
    "country": "Online",
    "region": "online",
    "start": "2027-01-19",
    "end": "2027-01-19",
    "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/granite-state-code-review-nightly-lbvxxtykccbxb",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "v8b116ffe21",
-   "name": "Jan: Agent Substrate + Talos OS + self-hosted",
-   "city": "Cambridge",
-   "country": "United States",
-   "region": "intl",
-   "start": "2027-01-19",
-   "end": "2027-01-19",
-   "type": "community",
    "tags": [
     "ai"
    ],
-   "note": "Operating Systems / OS, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/jan-agent-substrate-talos-os-self-hosted-316858950",
+   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/modern-networking-in-the-ai-era-skills-certifications-and-opportunities-317948135",
    "status": "auto",
    "source": "dev.events"
   },
@@ -3355,24 +3341,59 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b26363ae3376_organisation_image-ssJawtQqda1460709846wCxzLxGBOV.png",
    "org": "HiDevs",
-   "regs": 245,
+   "regs": 254,
    "closes": "2027-01-19",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1bf748c88e2_moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents.jpeg"
   },
   {
-   "id": "v0d8a92404e",
-   "name": "Cloud Native Vienna: January 2027 MeetUp",
-   "city": "Wien",
-   "country": "Austria",
+   "id": "vc9c43746b0",
+   "name": "The Future of Networking: AI, Automation & Cisco CCNA v2.0",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "type": "community",
+   "tags": [
+    "ai"
+   ],
+   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/the-future-of-networking-ai-automation-and-cisco-ccna-v2-0-317948107",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "u1872189",
+   "name": "CodeDreamer Hackathon",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By JustCode. Online. Registration closes 2027-01-14. Teams of 1 to 6. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b187c6d162ab_justcode_unstop_logo_724x724.png",
+   "org": "JustCode",
+   "regs": 350,
+   "closes": "2027-01-14",
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798118708.png"
+  },
+  {
+   "id": "vadb8c28bf8",
+   "name": "Coders League Low-Pressure Social Get-Together",
+   "city": "Asheville",
+   "country": "United States",
    "region": "intl",
    "start": "2027-01-20",
    "end": "2027-01-20",
    "type": "community",
-   "tags": [
-    "cloud"
-   ],
-   "note": "Cloud, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/cloud-native-vienna-january-2027-meet-up-317918642",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/coders-league-low-pressure-social-get-together-zwwqttykccbbc",
    "status": "auto",
    "source": "dev.events"
   },
@@ -3392,10 +3413,27 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b27dcbbc7d28_Indira_Gandhi_Delhi_Technical_University_for_Women_logo.png",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
-   "regs": 1009,
+   "regs": 1066,
    "prize": "₹3,00,000",
    "closes": "2027-01-20",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797349781.png"
+  },
+  {
+   "id": "v49ca1e4462",
+   "name": "GitHub 101: Create Your First Repository | Online",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "community",
+   "tags": [
+    "opensource"
+   ],
+   "note": "Open Source, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/git-hub-101-create-your-first-repository-online-317948542",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1823379",
@@ -3413,9 +3451,55 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0281dcc23a6_hack2027_logo.jpg",
    "org": "Saveetha University",
-   "regs": 1302,
+   "regs": 1319,
    "closes": "2027-01-20",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795960742.png"
+  },
+  {
+   "id": "u1888216",
+   "name": "HACK-A-THON 7.0",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Indian Institute of Management (IIM), Sambalpur. Online. Registration closes 2027-01-07. Teams of 1 to 3. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/hack-a-thon-70-iim-sambalpur-1888216",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d2e86b4ae1_iec_logo.jpeg",
+   "org": "Indian Institute of Management (IIM), Sambalpur",
+   "regs": 28,
+   "prize": "₹10,000",
+   "closes": "2027-01-07",
+   "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2d44e61b3b2_hack-a-thon-70.png"
+  },
+  {
+   "id": "u1879955",
+   "name": "Hack4Insights 2026–27: 24-Hour Data Analytics Hackathon | ITM DataMinds Club",
+   "city": "Navi Mumbai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "type": "hackathon",
+   "tags": [
+    "data",
+    "health"
+   ],
+   "note": "By ITM Skills University. Hybrid. Registration closes 2027-01-20. Teams of 2 to 6. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/hack4insights-2026-27-24-hour-data-analytics-hackathon-itm-dataminds-club-itm-skills-university-1879955",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b296bdec85d6_organisation_image-Yk8rBMNMwm255611278eO60erDrv7.png",
+   "org": "ITM Skills University",
+   "regs": 2,
+   "prize": "₹30,000",
+   "closes": "2027-01-20",
+   "fee": true,
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798118256.png"
   },
   {
    "id": "u1871933",
@@ -3433,7 +3517,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b24e5d47b27a_download.png",
    "org": "Tech Fusion Club",
-   "regs": 115,
+   "regs": 160,
    "prize": "₹35,000",
    "closes": "2027-01-11",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b24f2d109386_hackwarts-the-wizarding-hackathon.jpeg"
@@ -3496,24 +3580,9 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/019/765/datas/medium_square.jpg",
    "org": "women in data",
-   "regs": 192,
+   "regs": 193,
    "prize": "€500",
    "closes": "2027-01-23"
-  },
-  {
-   "id": "v89be0cea16",
-   "name": "Agenten in der Software, Software für Agenten",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-21",
-   "end": "2027-01-21",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/agenten-in-der-software-software-fuer-agenten-317918386",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "u1883946",
@@ -3533,9 +3602,24 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be5c3f3658_unnamed.png",
    "org": "LNM Institute of Information Technology (LNMIIT), Jaipur",
-   "regs": 8,
+   "regs": 13,
    "closes": "2027-01-21",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798027162.png"
+  },
+  {
+   "id": "v541214a279",
+   "name": "Chat about Dev+Ops over Morning (Coffee|Tea)",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/chat-about-dev-ops-over-morning-coffee-tea-316562017",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1883942",
@@ -3553,7 +3637,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be5dfbf6fd_unnamed.png",
    "org": "LNM Institute of Information Technology (LNMIIT), Jaipur",
-   "regs": 16,
+   "regs": 35,
    "prize": "₹5,000",
    "closes": "2027-01-21",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798024783.png"
@@ -3615,7 +3699,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b28f20cd19ab_logo_1_jpg.jpeg",
    "org": "Kalinga University, Raipur",
-   "regs": 8,
+   "regs": 14,
    "closes": "2027-01-21",
    "fee": true,
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797921353.png"
@@ -3638,7 +3722,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be57e3addc_unnamed.png",
    "org": "LNM Institute of Information Technology (LNMIIT), Jaipur",
-   "regs": 30,
+   "regs": 67,
    "closes": "2027-01-21",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798027042.png"
   },
@@ -3660,7 +3744,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be5aa5ba13_unnamed.png",
    "org": "LNM Institute of Information Technology (LNMIIT), Jaipur",
-   "regs": 9,
+   "regs": 17,
    "closes": "2027-01-21",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798024622.png"
   },
@@ -3674,13 +3758,13 @@
    "end": "2027-01-21",
    "type": "hackathon",
    "tags": [],
-   "note": "By HackHire. Online. Registration closes 2027-01-06. Teams of 2 to 6. Date shown is the end date listed on Unstop.",
+   "note": "By HackHire. Online. Registration closes 2027-01-06. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273",
    "status": "auto",
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2931b86dda8_4abd6799-97da-4089-a21c-9081907c5869.webp",
    "org": "HackHire",
-   "regs": 8,
+   "regs": 28,
    "closes": "2027-01-06",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b293edb2f864_opengrid-10.png"
   },
@@ -3702,7 +3786,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be48dde7fa_unnamed.png",
    "org": "LNM Institute of Information Technology (LNMIIT), Jaipur",
-   "regs": 11,
+   "regs": 22,
    "prize": "₹15,000",
    "closes": "2027-01-21",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798036938.png"
@@ -3723,10 +3807,42 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2be4305636c_unnamed.png",
    "org": "LNM Institute of Information Technology (LNMIIT), Jaipur",
-   "regs": 17,
+   "regs": 25,
    "prize": "₹15,000",
    "closes": "2027-01-21",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798038499.png"
+  },
+  {
+   "id": "vae8ff29e24",
+   "name": "Virtual Fishers Code and Coffee",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/virtual-fishers-code-and-coffee-vkwkvrykccbcc",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "v85da6fd17f",
+   "name": "Where Did the Bad Row Go?",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "type": "community",
+   "tags": [
+    "opensource"
+   ],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/where-did-the-bad-row-go-316292872",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1874819",
@@ -3744,9 +3860,26 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2ab3516b3e8_organisation_image-JcGNqAEiOK129458445ftoZRgjThz.png",
    "org": "HackWithPune",
-   "regs": 322,
+   "regs": 369,
    "closes": "2027-01-20",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797708273.png"
+  },
+  {
+   "id": "v14a219bb8c",
+   "name": "How AI is Reshaping Agile Methodologies | Emerging Agility",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "type": "community",
+   "tags": [
+    "ai"
+   ],
+   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/how-ai-is-reshaping-agile-methodologies-emerging-agility-317943041",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "d28304",
@@ -3843,7 +3976,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b27a05677dca_bb-logo-big-blue.png",
    "org": "K. J. Somaiya College of Engineering (KJSCE), Vidyavihar",
-   "regs": 608,
+   "regs": 698,
    "prize": "₹3,50,000",
    "closes": "2026-12-25",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b27d27d6ee56_bharat-ai-launchpad-2027-national-level-ai-hackathon.png"
@@ -3866,7 +3999,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af8a3fa38707_forge_ship_neon_tech_emblem.webp",
    "org": "Indian Institute of Technology (IIT), Bombay",
-   "regs": 250,
+   "regs": 253,
    "prize": "₹30,000",
    "closes": "2027-01-03",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6afaddad2d24e_codathon-1-global-coding-contest.webp"
@@ -3887,7 +4020,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1d1dd2992cf_logo.png",
    "org": "Indian Institute of Technology (IIT), Guwahati",
-   "regs": 2451,
+   "regs": 2611,
    "prize": "₹1,00,000",
    "closes": "2026-12-31",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b23ad0ada871_encode-2027-code-to-innovate.png"
@@ -3911,9 +4044,29 @@
    "source": "Devpost",
    "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
    "org": "HKN (Eta Kappa Nu)",
-   "regs": 51,
+   "regs": 52,
    "prize": "$300",
    "closes": "2027-01-24"
+  },
+  {
+   "id": "u1869009",
+   "name": "HackForTomorrow Hackathon",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By JustCode. Online. Registration closes 2027-01-17. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b187c6d162ab_justcode_unstop_logo_724x724.png",
+   "org": "JustCode",
+   "regs": 380,
+   "closes": "2027-01-17",
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798118680.png"
   },
   {
    "id": "u1863289",
@@ -3931,27 +4084,10 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b20f3ffda53a_rs50_000_prize_pool.jpg",
    "org": "Christ College of Engineering, Irinjalakuda",
-   "regs": 869,
+   "regs": 1101,
    "prize": "₹50,000",
    "closes": "2027-01-06",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b22c6b318cae_hacknsky-2027.png"
-  },
-  {
-   "id": "v7a9d2ccb8e",
-   "name": "January Mini Game Jam 2027 (starting 11:45 at UE)",
-   "city": "Berlin",
-   "country": "Germany",
-   "region": "intl",
-   "start": "2027-01-23",
-   "end": "2027-01-23",
-   "type": "community",
-   "tags": [
-    "gaming"
-   ],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/january-mini-game-jam-2027-starting-11-45-at-ue-317922388",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "d32431",
@@ -3969,7 +4105,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/234/927/datas/medium_square.png",
    "org": "NJhackers",
-   "regs": 11,
+   "regs": 16,
    "prize": "$1,000",
    "closes": "2027-01-30"
   },
@@ -3989,7 +4125,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1c38027bd4f_capture.png",
    "org": "G.H. Raisoni College of Engineering and Management, Pune",
-   "regs": 372,
+   "regs": 458,
    "prize": "₹20,000",
    "closes": "2027-01-10",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797850280.png"
@@ -4012,7 +4148,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0ee690e1b57_download.png",
    "org": "Impulse",
-   "regs": 348,
+   "regs": 371,
    "closes": "2027-01-10",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b0fe39d3738c_sharkhack-2027.png"
   },
@@ -4034,9 +4170,27 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6abcb2c47f9cb_tcu_square_under_1mb.jpg",
    "org": "Technical Community Universe",
-   "regs": 895,
+   "regs": 901,
    "closes": "2026-12-31",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6abd399909466_tcu-hack-day.png"
+  },
+  {
+   "id": "v6fb870eeec",
+   "name": "Using Secure AI Agents: Security & Privacy in the AI Age (Paid Class)",
+   "city": "Chicago",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "type": "community",
+   "tags": [
+    "ai",
+    "security"
+   ],
+   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/using-secure-ai-agents-security-and-privacy-in-the-ai-age-paid-class-317948531",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1858769",
@@ -4054,7 +4208,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b12bd11a4ede_logo.png",
    "org": "MIT World Peace University, Pune, Maharashtra",
-   "regs": 23,
+   "regs": 33,
    "prize": "₹3,00,000",
    "closes": "2026-12-25",
    "fee": true,
@@ -4078,7 +4232,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2b8be4e1ec3_megalith_logo.png",
    "org": "Indian Institute of Technology (IIT), Kharagpur",
-   "regs": 236,
+   "regs": 405,
    "closes": "2027-01-02",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2b7cd1c5a7c_dataquest-2027.png"
   },
@@ -4098,10 +4252,33 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b202900a76e9_organisation_image-yppaWKWIic47592869J577F1Hk08.png",
    "org": "Devengers",
-   "regs": 34635,
+   "regs": 34765,
    "prize": "₹70,000",
    "closes": "2027-01-23",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b20103634786_hack-devengers-30.png"
+  },
+  {
+   "id": "u1844967",
+   "name": "Hackwise: The Hackathon Event | IRIS'27",
+   "city": "Indore",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "type": "hackathon",
+   "tags": [
+    "health"
+   ],
+   "note": "By Indian Institute of Management (IIM), Indore. Hybrid. Registration closes 2026-12-27. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b140cfb48624_whatsapp_image_2026-11-24_at_06_04_20.jpeg",
+   "org": "Indian Institute of Management (IIM), Indore",
+   "regs": 507,
+   "prize": "₹60,000",
+   "closes": "2026-12-27",
+   "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b14180f2bf6e_hackwise-the-hackathon-event-iris27.png"
   },
   {
    "id": "u1829531",
@@ -4119,7 +4296,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b13c254701a3_1-kalpa-logo-rounded-99221274.png",
    "org": "Kairos Creative",
-   "regs": 1891,
+   "regs": 1947,
    "prize": "₹4,50,000",
    "closes": "2027-01-07",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796485317.png"
@@ -4140,7 +4317,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0ef4f15c173_council.png",
    "org": "Technocrats Institute of Technology",
-   "regs": 1329,
+   "regs": 1374,
    "prize": "₹1,00,000",
    "closes": "2027-01-10",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b0fa8223f7a8_skyvex26.jpeg"
@@ -4161,7 +4338,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cab6a5786a_screenshot_2026-12-22_at_9_51_19_am.png",
    "org": "DataNovathon",
-   "regs": 5,
+   "regs": 62,
    "prize": "$1,750",
    "closes": "2027-01-02",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798105450.png"
@@ -4185,7 +4362,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/828/557/datas/medium_square.jpg",
    "org": "DevNetwork",
-   "regs": 998,
+   "regs": 1032,
    "prize": "$13,000",
    "closes": "2027-02-11"
   },
@@ -4205,7 +4382,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26d8e8bf429_golden_pixel_monitor_hack_chill_4_0.png",
    "org": "GDGC ADGIPS",
-   "regs": 166,
+   "regs": 179,
    "closes": "2027-01-25",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b26d6dc7600d_hackchill-40.jpg"
   },
@@ -4228,7 +4405,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/997/404/datas/medium_square.png",
    "org": "SunnyHacks",
-   "regs": 359,
+   "regs": 385,
    "closes": "2027-02-01"
   },
   {
@@ -4266,7 +4443,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b28a2de8bec3_organisation_image-ZpEaWVU8QR272547099t3uLQJHPYz.png",
    "org": "Evolvers Hyderabad",
-   "regs": 33,
+   "regs": 35,
    "closes": "2027-01-26",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1d6620332b0_evolvers-hyderabad-season-2.png"
   },
@@ -4288,26 +4465,9 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/700/868/datas/medium_square.png",
    "org": "Global NGO Executive Committee",
-   "regs": 183,
+   "regs": 192,
    "prize": "$700",
    "closes": "2027-03-26"
-  },
-  {
-   "id": "v2106305472",
-   "name": "AI-Powered Development with GitHub Copilot, CLI & GitHub Copilot Fusion",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-01-27",
-   "end": "2027-01-27",
-   "type": "community",
-   "tags": [
-    "ai"
-   ],
-   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/ai-powered-development-with-git-hub-copilot-cli-and-git-hub-copilot-fusion-317438811",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "u1870113",
@@ -4325,7 +4485,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af6316c7c2c7_buildx-logo-concept-1.png",
    "org": "BuildX",
-   "regs": 998,
+   "regs": 1059,
    "closes": "2027-01-17",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797503585.png"
   },
@@ -4345,7 +4505,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b10690aa215b_organisation_image-v5fSrkVjjg47349830WblMiSpdw8.png",
    "org": "KPR Institution of Engineering and Technology",
-   "regs": 259,
+   "regs": 269,
    "prize": "₹22,500",
    "closes": "2027-01-27",
    "fee": true,
@@ -4369,7 +4529,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/945/667/datas/medium_square.png",
    "org": "Launchly",
-   "regs": 67,
+   "regs": 72,
    "prize": "$1,500",
    "closes": "2027-02-24"
   },
@@ -4410,7 +4570,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1ea41ae1e80_organisation_image-jAYD8NfLdU1436358579jnb2YZNStd.png",
    "org": "Ofpeople Foundation",
-   "regs": 272,
+   "regs": 276,
    "prize": "₹25,000",
    "closes": "2027-01-18",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796221346.png"
@@ -4431,23 +4591,6 @@
    "source": "dev.events"
   },
   {
-   "id": "v683ddffb5f",
-   "name": "Product Build Day // Madrid",
-   "city": "Madrid",
-   "country": "Spain",
-   "region": "intl",
-   "start": "2027-01-27",
-   "end": "2027-01-27",
-   "type": "conference",
-   "tags": [
-    "startup"
-   ],
-   "note": "Product management, conference. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/product-build-day-madrid-ivh-fwbg",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
    "id": "u1787722",
    "name": "The Forge",
    "city": "Delhi",
@@ -4463,7 +4606,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ae60c81edaaa_untitled_design_2.png",
    "org": "Hoollow",
-   "regs": 1020,
+   "regs": 1021,
    "prize": "₹5,000",
    "closes": "2027-01-12",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6ae639a76731b_the-forge.png"
@@ -4484,7 +4627,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2a76c83ae9b_organisation_image-IogErB8pyL706512010bkendnXjlX.png",
    "org": "Xyron.one",
-   "regs": 166,
+   "regs": 206,
    "prize": "₹2,30,000",
    "closes": "2027-01-25",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2a4976cf785_xyron-flagfall-2027.png"
@@ -4507,7 +4650,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2287bd16381_images__10_.png",
    "org": "Sri Eshwar College of Engineering (SECE)",
-   "regs": 46,
+   "regs": 58,
    "prize": "₹35,000",
    "closes": "2027-01-08",
    "fee": true,
@@ -4529,7 +4672,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1963b84a78a_whatsapp_image_2026-12-07_at_12_17_15_pm.jpeg",
    "org": "Sri Eshwar College of Engineering (SECE)",
-   "regs": 971,
+   "regs": 997,
    "prize": "₹35,000",
    "closes": "2027-01-03",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1966aeca00c_codeathon-27-innovate-build-transform.jpeg"
@@ -4550,7 +4693,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2c0129e6504_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
    "org": "WeCodeCoders",
-   "regs": 639,
+   "regs": 688,
    "closes": "2027-01-17",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797512756.png"
   },
@@ -4570,10 +4713,40 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2666a5c691e_hirext-logo-unstop.png",
    "org": "Hirext Intelligence Private Limited",
-   "regs": 191,
+   "regs": 227,
    "prize": "₹10,000",
    "closes": "2027-01-28",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797688420.png"
+  },
+  {
+   "id": "v89d25f3c4a",
+   "name": "PNSQC Quality Jam 2027",
+   "city": "Portland",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "type": "conference",
+   "tags": [],
+   "note": "Testing / QA, conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/pnsqc-quality-jam-2027-clgohwim",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "v97c3457bfa",
+   "name": "SoCraTes Conference Switzerland 2027",
+   "city": "Ilanz",
+   "country": "Switzerland",
+   "region": "intl",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "type": "conference",
+   "tags": [],
+   "note": "Testing / QA, conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/so-cra-tes-conference-switzerland-2027-dbubjogz",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1792152",
@@ -4593,7 +4766,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ae8ee93e4b4f_ecesa_logo.png",
    "org": "K. J. Somaiya College of Engineering (KJSCE), Vidyavihar",
-   "regs": 1238,
+   "regs": 1279,
    "prize": "₹3,50,000",
    "closes": "2026-12-27",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b008e2c2e77c_agri-tech-hackathon-2027-24-hours-to-hack-the-harvest.png"
@@ -4614,7 +4787,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/192/130/datas/medium_square.png",
    "org": "School of Information Sciences",
-   "regs": 6,
+   "regs": 9,
    "prize": "$2,500",
    "closes": "2027-01-31"
   },
@@ -4636,25 +4809,28 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/062/345/datas/medium_square.png",
    "org": "hack55",
-   "regs": 5,
+   "regs": 6,
    "closes": "2027-02-01"
   },
   {
-   "id": "v5b2acdc289",
-   "name": "AI Marketing Hackathon Doha",
-   "city": "Doha",
-   "country": "Qatar",
-   "region": "intl",
-   "start": "2027-01-30",
-   "end": "2027-01-30",
-   "type": "conference",
-   "tags": [
-    "ai"
-   ],
-   "note": "Artificial Intelligence (AI), hackathon. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/ai-marketing-hackathon-doha-n2ayqhbc",
+   "id": "u1887398",
+   "name": "VibeX 2.0 – Vibe Coding Hackathon| Google Developers Group On Campus",
+   "city": "Namakkal",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Paavai Engineering College (PEC), Namakkal. Registration closes 2027-01-10. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/vibex-20-gdg-on-campus-paavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398",
    "status": "auto",
-   "source": "dev.events"
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cf1b5b4631_whatsapp_image_2026-12-18_at_10_38_46_pm.jpeg",
+   "org": "Paavai Engineering College (PEC), Namakkal",
+   "regs": 3,
+   "closes": "2027-01-10",
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798137285.png"
   },
   {
    "id": "u1881636",
@@ -4672,9 +4848,44 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af6316c7c2c7_buildx-logo-concept-1.png",
    "org": "BuildX",
-   "regs": 157,
+   "regs": 233,
    "closes": "2027-01-19",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797940504.png"
+  },
+  {
+   "id": "u1887116",
+   "name": "CodeOrCope Hackathon",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By JustCode. Online. Registration closes 2027-01-24. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b187c6d162ab_justcode_unstop_logo_724x724.png",
+   "org": "JustCode",
+   "regs": 29,
+   "closes": "2027-01-24",
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798137363.png"
+  },
+  {
+   "id": "v5293048f1c",
+   "name": "Crack the Coding Interview: Prep & Mock Interviews (Paid Class)",
+   "city": "Chicago",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/crack-the-coding-interview-prep-and-mock-interviews-paid-class-317948671",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1827472",
@@ -4692,7 +4903,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0a7ad7af0b1_minimalist_atom_technology_logo_1.png",
    "org": "Proton Solutions",
-   "regs": 576,
+   "regs": 610,
    "prize": "₹24,000",
    "closes": "2026-12-31",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795846395.png"
@@ -4731,7 +4942,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b282affd6f40_hackcelerate_1.png",
    "org": "SRM University, Ramapuram, Chennai",
-   "regs": 60,
+   "regs": 85,
    "prize": "₹1,00,000",
    "closes": "2027-01-20",
    "fee": true,
@@ -4753,7 +4964,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b29312845811_innerve11_142_142.png",
    "org": "Army Institute of Technology (AIT), Pune",
-   "regs": 95,
+   "regs": 108,
    "prize": "₹2,90,000",
    "closes": "2026-12-31",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2c167789cf3_innerve-11.png"
@@ -4776,7 +4987,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2bf0dfa3e90_logo.png",
    "org": "Mukesh Patel School of Technology Management and Engineering (NMIMS), Mumbai",
-   "regs": 78,
+   "regs": 84,
    "prize": "₹20,000",
    "closes": "2027-01-20",
    "fee": true,
@@ -4823,7 +5034,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ae2f58152553_logo.jpeg",
    "org": "St. Peter's Engineering College (SPEC), Hyderabad, Telangana",
-   "regs": 760,
+   "regs": 770,
    "closes": "2027-01-25",
    "fee": true,
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6ac21bf220422_promptwars-2026-ai-prompt-engineering-competition.png"
@@ -4851,6 +5062,27 @@
    "closes": "2027-01-30"
   },
   {
+   "id": "u1888373",
+   "name": "0xTi 2.0",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Rajalakshmi Engineering College (REC), Chennai. Online. Registration closes 2027-01-01. Teams of 3 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d3c6602a11_0xti_mobile_banner_700_x_400_px.png",
+   "org": "Rajalakshmi Engineering College (REC), Chennai",
+   "regs": 16,
+   "prize": "₹3,00,000",
+   "closes": "2027-01-01",
+   "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2d3e31c45a4_0xti-20.png"
+  },
+  {
    "id": "u1853268",
    "name": "AARAMBH -The HR Hackathon",
    "city": "Online",
@@ -4866,7 +5098,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1a267988dfa_organisation_image-Rfn56xLyeo3955371505JWj0DPYiJ.png",
    "org": "Mishuk Labs",
-   "regs": 133,
+   "regs": 136,
    "closes": "2027-01-31",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796875987.png"
   },
@@ -4889,7 +5121,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/250/744/datas/medium_square.png",
    "org": "Carnegie Mellon University Africa",
-   "regs": 16,
+   "regs": 18,
    "closes": "2027-02-01"
   },
   {
@@ -4910,7 +5142,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0a7ab109d83_minimalist_atom_technology_logo_1.png",
    "org": "Proton Solutions",
-   "regs": 1568,
+   "regs": 1615,
    "prize": "₹24,000",
    "closes": "2026-12-31",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b0a72c05d85d_ai-codestorm-2026.png"
@@ -4933,10 +5165,53 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b28c6de6f7be_logo.jpeg",
    "org": "Koneru Lakshmaiah Education Foundation (K.L. University), Guntur",
-   "regs": 255,
+   "regs": 280,
    "prize": "₹1,00,000",
    "closes": "2027-01-15",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2ca8ce903ba_dead-noctis-ctf.jpeg"
+  },
+  {
+   "id": "u1856976",
+   "name": "HackNITR 8.0",
+   "city": "Rourkela",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "type": "hackathon",
+   "tags": [
+    "health"
+   ],
+   "note": "By National Institute of Technology (NIT), Rourkela. Registration closes 2027-01-31. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1c08ed7df83_0f725f044d181882232a700e990ad565b6625bf0e5b7318ba42034ca7f4507a4.png",
+   "org": "National Institute of Technology (NIT), Rourkela",
+   "regs": 221,
+   "prize": "₹6,00,000",
+   "closes": "2027-01-31",
+   "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1c15ca18b5c_hacknitr-80.png"
+  },
+  {
+   "id": "u1866332",
+   "name": "HackOverflow 5.0",
+   "city": "Panvel",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Pillai HOC College Of Engineering & Technology (PHCET), Maharashtra. Registration closes 2027-01-31. Teams of 3 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/hackoverflow-50-pillai-hoc-college-of-engineering-technology-phcet-maharashtra-1866332",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cb54b0301f_ho_5_0_main_logo-100kb.jpeg",
+   "org": "Pillai HOC College Of Engineering & Technology (PHCET), Maharashtra",
+   "regs": 14,
+   "closes": "2027-01-31",
+   "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2d6aeab5cc0_hackoverflow-50.png"
   },
   {
    "id": "u1817240",
@@ -4954,7 +5229,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6afd243789c20_refract_small_logo_with_bg_black.png",
    "org": "University Of Engineering And Management, Kolkata",
-   "regs": 1188,
+   "regs": 1204,
    "prize": "₹45,000",
    "closes": "2027-01-09",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6afe70804e895_refract-10-hackathon.png"
@@ -4981,6 +5256,42 @@
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1791093078.png"
   },
   {
+   "id": "u1885153",
+   "name": "Ti Forge 2.0",
+   "city": "Chennai",
+   "country": "India",
+   "region": "in",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Rajalakshmi Engineering College (REC), Chennai. Registration closes 2027-01-01. Teams of 3 to 5. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/ti-forge-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1885153",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d2c00d3c9d_hactivate_above_earth_s_blue_horizon_1.png",
+   "org": "Rajalakshmi Engineering College (REC), Chennai",
+   "regs": 104,
+   "prize": "₹3,00,000",
+   "closes": "2027-01-01",
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798156083.png"
+  },
+  {
+   "id": "vb232bde8c3",
+   "name": "Amsterdam JUG Meetup at Oracle",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "region": "intl",
+   "start": "2027-02-01",
+   "end": "2027-02-01",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/amsterdam-jug-meetup-at-oracle-317944578",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "u1874736",
    "name": "HackWithUs India 2026 – National Hackathon",
    "city": "Online",
@@ -4996,7 +5307,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2c018c758c8_organisation_image-rdEtvQYYD71680906289sZyR2sXLs8.png",
    "org": "WeCodeCoders",
-   "regs": 288,
+   "regs": 343,
    "closes": "2027-01-21",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797748896.png"
   },
@@ -5016,27 +5327,9 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b10e2e85419e_cs-logo.png",
    "org": "Code Social",
-   "regs": 465,
+   "regs": 472,
    "closes": "2027-02-01",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796498350.png"
-  },
-  {
-   "id": "vcc7c9724a7",
-   "name": "From Prototype to Production: Real-World Agentic AI",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-02-02",
-   "end": "2027-02-02",
-   "type": "community",
-   "tags": [
-    "ai",
-    "startup"
-   ],
-   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/from-prototype-to-production-real-world-agentic-ai-317923285",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "d30340",
@@ -5057,7 +5350,7 @@
    "source": "Devpost",
    "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
    "org": "IWU",
-   "regs": 350,
+   "regs": 351,
    "prize": "$10,000",
    "closes": "2027-02-04"
   },
@@ -5094,15 +5387,15 @@
    "end": "2027-02-03",
    "type": "hackathon",
    "tags": [],
-   "note": "By GRAB THE TECH. Registration closes 2026-12-25. Teams of 2 to 6. Date shown is the end date listed on Unstop.",
+   "note": "By GRAB THE TECH. Registration closes 2026-12-26. Teams of 2 to 6. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/grab-the-tech-hackathon-2026-27-grab-the-tech-1842145",
    "status": "auto",
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bd3a705663_organisation_image-ZK6rzAeHZh723339984p5XugzlMPW.png",
    "org": "GRAB THE TECH",
-   "regs": 1417,
+   "regs": 1475,
    "prize": "₹1,00,000",
-   "closes": "2026-12-25",
+   "closes": "2026-12-26",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b11713364574_grab-the-tech-hackathon-2026-27-build-innovate-win-rs100000.png"
   },
   {
@@ -5143,7 +5436,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a71df93028d0_whatsapp_image_2026-07-22_at_10.14.16_pm.jpeg",
    "org": "Together We Solve",
-   "regs": 2349,
+   "regs": 2367,
    "closes": "2027-01-08",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6a972190393c5_aethos-day-zero.png"
   },
@@ -5182,24 +5475,9 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/015/070/datas/medium_square.png",
    "org": "BurHacks",
-   "regs": 107,
+   "regs": 116,
    "prize": "$4,590",
    "closes": "2027-02-12"
-  },
-  {
-   "id": "vbeffff9268",
-   "name": "Bytes & Brews with the Bluegrass Developers Guild",
-   "city": "Lexington",
-   "country": "United States",
-   "region": "intl",
-   "start": "2027-02-05",
-   "end": "2027-02-05",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/bytes-and-brews-with-the-bluegrass-developers-guild-mhwzztykcdbgb",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "vfcffe27d02",
@@ -5255,7 +5533,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
    "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "regs": 7,
+   "regs": 8,
    "prize": "₹15,000",
    "closes": "2027-01-11",
    "fee": true,
@@ -5280,7 +5558,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/631/248/datas/medium_square.png",
    "org": "AI for Human Impact",
-   "regs": 169,
+   "regs": 173,
    "prize": "$10,200",
    "closes": "2027-02-13"
   },
@@ -5303,7 +5581,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/058/694/datas/medium_square.png",
    "org": "Application Development Initiative (ADI)",
-   "regs": 19,
+   "regs": 21,
    "closes": "2027-02-07"
   },
   {
@@ -5366,15 +5644,15 @@
    "tags": [
     "health"
    ],
-   "note": "By International Institute of Information Technology (IIIT), Bhubaneswar. Online. Registration closes 2026-12-31. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "note": "By International Institute of Information Technology (IIIT), Bhubaneswar. Online. Registration closes 2027-01-10. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/craft-n-code-chattisgarh-international-institute-of-information-technology-iiit-bhubaneswar-1735451",
    "status": "auto",
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
    "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "regs": 81,
+   "regs": 84,
    "prize": "₹50,000",
-   "closes": "2026-12-31",
+   "closes": "2027-01-10",
    "fee": true,
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2c1ac289d80_craft-n-code-chattisgarh.png"
   },
@@ -5491,7 +5769,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
    "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "regs": 72,
+   "regs": 77,
    "prize": "₹50,000",
    "closes": "2027-01-08",
    "fee": true,
@@ -5515,7 +5793,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
    "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "regs": 60,
+   "regs": 77,
    "prize": "₹50,000",
    "closes": "2027-01-08",
    "fee": true,
@@ -5539,7 +5817,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
    "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "regs": 6,
+   "regs": 7,
    "prize": "₹50,000",
    "closes": "2026-12-27",
    "fee": true,
@@ -5657,7 +5935,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
    "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "regs": 107,
+   "regs": 108,
    "prize": "₹50,000",
    "closes": "2026-12-31",
    "fee": true,
@@ -5682,7 +5960,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/286/451/datas/medium_square.jpg",
    "org": "Pennovation Works",
-   "regs": 44,
+   "regs": 46,
    "prize": "$2,500",
    "closes": "2027-02-06"
   },
@@ -5709,6 +5987,27 @@
    "closes": "2027-02-07"
   },
   {
+   "id": "d31323",
+   "name": "Stevens QuackHacks 2027",
+   "city": "SIT - Babbio Building",
+   "country": "",
+   "region": "intl",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "type": "hackathon",
+   "tags": [
+    "social"
+   ],
+   "note": "SIT - Babbio Building. Dates are the submission period. Themes: Beginner Friendly, Social Good, Open Ended.",
+   "url": "https://stevens-quackhacks-27.devpost.com/",
+   "status": "auto",
+   "source": "Devpost",
+   "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/098/929/datas/medium_square.png",
+   "org": "Stevens Women in Computer Science",
+   "regs": 4,
+   "closes": "2027-02-07"
+  },
+  {
    "id": "u1817243",
    "name": "The Algo of Delhi 2026 – National Hackathon by AlGloryThm",
    "city": "New Delhi",
@@ -5724,7 +6023,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b16ae915c160_organisation_image-KOQP2tkLmG1300947582H6f8igWz7n.png",
    "org": "AlGloryThm",
-   "regs": 1093,
+   "regs": 1142,
    "prize": "₹35,000",
    "closes": "2027-01-20",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2514a83c3bc_the-algo-of-delhi-2026-national-hackathon-by-alglorythm.png"
@@ -5745,7 +6044,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b06dba045f20_gemini_generated_image_s4hoihs4hoihs4ho_1.png",
    "org": "404 Afterhours",
-   "regs": 1107,
+   "regs": 1140,
    "prize": "₹35,50,000",
    "closes": "2027-01-30",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2403fd3c021_404-not-foundhackathon-edition.png"
@@ -5766,7 +6065,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0bb251560c8_logo_unsto.png",
    "org": "Christ College of Engineering, Irinjalakuda",
-   "regs": 1820,
+   "regs": 2026,
    "prize": "₹15,00,000",
    "closes": "2027-01-08",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b28de4580620_beachhack-season-8.png"
@@ -5813,7 +6112,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b23b8dea4e95_whatsapp_image_2026-12-16_at_17_44_49.jpeg",
    "org": "ELLUSION THE TECHNICAL SOCIETY",
-   "regs": 325,
+   "regs": 333,
    "prize": "₹92,10,000",
    "closes": "2027-02-06",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797512080.png"
@@ -5834,7 +6133,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a91c04589d6e_register_be_a_part_of_the_innovation_1.jpg",
    "org": "TECHhelp4U",
-   "regs": 2092,
+   "regs": 2105,
    "prize": "₹2,00,000",
    "closes": "2027-01-15",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1795134075.png"
@@ -5855,7 +6154,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
    "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "regs": 16,
+   "regs": 22,
    "prize": "₹15,000",
    "closes": "2027-02-06",
    "fee": true,
@@ -5877,7 +6176,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b292358c7d6a_1000224066.jpg",
    "org": "Catalyst Crew Dev Community",
-   "regs": 76,
+   "regs": 86,
    "closes": "2027-01-29",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797923255.png"
   },
@@ -5921,7 +6220,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0ee76967d17_whatsapp_image_2026-11-30_at_21_53_34.jpeg",
    "org": "Karunya Institute of Technology and Sciences (KITS), Coimbatore",
-   "regs": 300,
+   "regs": 306,
    "closes": "2027-02-10",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1682919e781_aurelion-20-international-ai-innovation-camp-and-hackathon.jpeg"
   },
@@ -5941,9 +6240,32 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6afef4a17e184_1000219213.jpg",
    "org": "Pranveer Singh Institute of Technology (PSIT), Kanpur",
-   "regs": 822,
+   "regs": 832,
    "closes": "2027-01-31",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6afd7ded0b8fd_nurn-2026-national-innovation-technology-challenge.jpg"
+  },
+  {
+   "id": "u1794889",
+   "name": "The Code Vibes Hackathon 2.0",
+   "city": "New Delhi",
+   "country": "India",
+   "region": "in",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "type": "hackathon",
+   "tags": [
+    "health"
+   ],
+   "note": "By THE CODE VIBES. Registration closes 2027-01-10. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/the-code-vibes-hackathon-20-the-code-vibes-1794889",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2dfe85b3a7d_organisation_image-WiPBZNe8XE19077187qBSU91vDAB.png",
+   "org": "THE CODE VIBES",
+   "regs": 330,
+   "prize": "₹16,099",
+   "closes": "2027-01-10",
+   "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6aeb38e56b587_the-code-vibes-hackathon-20.png"
   },
   {
    "id": "u1849632",
@@ -5963,25 +6285,10 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a682d0a2b8_copy_of_logos_20261208_110812_0000.png",
    "org": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool)",
-   "regs": 268,
+   "regs": 281,
    "prize": "₹1,60,000",
    "closes": "2027-01-10",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1cfe49063cc_we4tech-65.png"
-  },
-  {
-   "id": "vfe1b303fdf",
-   "name": "Friday Morning Code + Commiserate",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-02-12",
-   "end": "2027-02-12",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/friday-morning-code-commiserate-gbtlcvykcdbqb",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "u1761846",
@@ -6007,6 +6314,21 @@
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b0198750ff68_rabinjathon-prime-1.jpeg"
   },
   {
+   "id": "v4411c9121d",
+   "name": "13th Feb. 2027- Online Meetup",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/13th-feb-2027-online-meetup-317946764",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "u1842626",
    "name": "Bitathon 2027",
    "city": "Sanquelim",
@@ -6022,7 +6344,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b16db19dff27_GIM_Goa.jpeg",
    "org": "Goa Institute of Management (GIM), Goa",
-   "regs": 844,
+   "regs": 892,
    "closes": "2027-01-22",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b12d55a65744_bitathon-2027.png"
   },
@@ -6042,7 +6364,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b13d5880a7a8_organisation_image-EGKvtOGgdt1772723842QCLIeH985m.png",
    "org": "TechHybr",
-   "regs": 979,
+   "regs": 1012,
    "prize": "₹50,000",
    "closes": "2027-01-15",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b0ff6a31a130_hackground-india-20.png"
@@ -6065,7 +6387,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/619/670/datas/medium_square.png",
    "org": "MegaHackathonLeague",
-   "regs": 43,
+   "regs": 45,
    "closes": "2027-02-21"
   },
   {
@@ -6086,7 +6408,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b229656f3d03_neuramorphix.png",
    "org": "SRM Institute of Science and Technology (SRMIST), Kattankulathur, Chennai",
-   "regs": 24,
+   "regs": 25,
    "closes": "2027-02-09",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b23a1d26ca85_neuramorphix-hackforge-20.webp"
   },
@@ -6106,7 +6428,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b237bd8eda10_IIMK.png",
    "org": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
-   "regs": 403,
+   "regs": 408,
    "prize": "₹50,000",
    "closes": "2026-12-28",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796128250.png"
@@ -6127,7 +6449,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b23f4c6ee9e3_general_corporate_department.png",
    "org": "Code-A-Nova",
-   "regs": 375,
+   "regs": 397,
    "closes": "2027-01-10",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797520076.png"
   },
@@ -6150,41 +6472,9 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b157cddeb599_general_corporate_department.png",
    "org": "Code-A-Nova",
-   "regs": 170,
+   "regs": 171,
    "closes": "2027-01-10",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1580018ffaa_project-zero-2027-international-36-hour-online-hackathon-from-zero-to-startup.png"
-  },
-  {
-   "id": "v86fc53bc74",
-   "name": "Cloud Native Vienna: February 2027 MeetUp",
-   "city": "Wien",
-   "country": "Austria",
-   "region": "intl",
-   "start": "2027-02-16",
-   "end": "2027-02-16",
-   "type": "community",
-   "tags": [
-    "cloud"
-   ],
-   "note": "Cloud, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/cloud-native-vienna-february-2027-meet-up-317918652",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
-   "id": "v9560279575",
-   "name": "Hang out and talk code [Alfred's]",
-   "city": "St",
-   "country": "",
-   "region": "intl",
-   "start": "2027-02-17",
-   "end": "2027-02-17",
-   "type": "community",
-   "tags": [],
-   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/hang-out-and-talk-code-alfred-s-lllzbvykcdbvb",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "u1877958",
@@ -6202,7 +6492,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b28d70bc4036_company_logo.jpeg",
    "org": "Zetheta Algorithms Pvt. Ltd",
-   "regs": 34,
+   "regs": 92,
    "prize": "₹5,00,000",
    "closes": "2027-02-14",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b28eed06e8fe_zeckathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends.png"
@@ -6227,6 +6517,27 @@
    "closes": "2027-02-21"
   },
   {
+   "id": "u1884563",
+   "name": "Bit By Bit | Enyugma '27-IIIT Bhagalpur",
+   "city": "Bhagalpur",
+   "country": "India",
+   "region": "in",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By Indian Institute of Information Technology (IIIT), Bhagalpur. Registration closes 2027-02-10. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/bit-by-bit-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1884563",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2d5286d67b2_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png",
+   "org": "Indian Institute of Information Technology (IIIT), Bhagalpur",
+   "regs": 12,
+   "prize": "₹55,000",
+   "closes": "2027-02-10",
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798132437.png"
+  },
+  {
    "id": "u1874967",
    "name": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
    "city": "Bhagalpur",
@@ -6242,7 +6553,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b27990e70c82_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png",
    "org": "Indian Institute of Information Technology (IIIT), Bhagalpur",
-   "regs": 198,
+   "regs": 228,
    "prize": "₹35,000",
    "closes": "2027-01-19",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797778503.png"
@@ -6307,7 +6618,7 @@
    "source": "Devpost",
    "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
    "org": "BU Spark!",
-   "regs": 19,
+   "regs": 20,
    "prize": "$300",
    "closes": "2027-02-21"
   },
@@ -6327,7 +6638,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1aa4e673c60_logo.png",
    "org": "Indian Institute of Technology (IIT), Jodhpur",
-   "regs": 236,
+   "regs": 241,
    "closes": "2027-02-20",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1e8325ba4f1_cryptic-hunt.png"
   },
@@ -6343,15 +6654,15 @@
    "tags": [
     "health"
    ],
-   "note": "By Faculty of Engineering and Technology, Jain Deemed to be University. Hybrid. Registration closes 2026-12-24. Teams of 4 to 5. Date shown is the end date listed on Unstop.",
+   "note": "By Faculty of Engineering and Technology, Jain Deemed to be University. Hybrid. Registration closes 2026-12-31. Teams of 4 to 5. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/inceptrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479",
    "status": "auto",
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af2edb262e0d_inceptrix_3_0_posters_4.png",
    "org": "Faculty of Engineering and Technology, Jain Deemed to be University",
-   "regs": 838,
+   "regs": 913,
    "prize": "₹2,50,000",
-   "closes": "2026-12-24",
+   "closes": "2026-12-31",
    "fee": true,
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6af2eb46e8874_inceptrix-30.png"
   },
@@ -6371,7 +6682,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af3497375707_swastik_1_optimized_50.png",
    "org": "Swastik Community",
-   "regs": 1794,
+   "regs": 1821,
    "prize": "₹10,62,400",
    "closes": "2027-02-10",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6ad6131f94829_india-got-spot-10.jpg"
@@ -6394,7 +6705,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b27ec6b2b928_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png",
    "org": "Indian Institute of Information Technology (IIIT), Bhagalpur",
-   "regs": 178,
+   "regs": 212,
    "prize": "₹55,000",
    "closes": "2027-02-02",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797779336.png"
@@ -6417,7 +6728,7 @@
    "source": "Devpost",
    "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
    "org": "Software Engineering Club",
-   "regs": 18,
+   "regs": 19,
    "prize": "$2,500",
    "closes": "2027-02-21"
   },
@@ -6462,7 +6773,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/066/716/datas/medium_square.png",
    "org": "Caitlin Carter",
-   "regs": 20,
+   "regs": 21,
    "prize": "$CAD 2,223",
    "closes": "2027-02-28"
   },
@@ -6482,7 +6793,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b29674e40210_Indian_Institute_of_Information_Technology,_Bhagalpur_logo.png",
    "org": "Indian Institute of Information Technology (IIIT), Bhagalpur",
-   "regs": 194,
+   "regs": 217,
    "prize": "₹57,000",
    "closes": "2027-02-05",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1797778296.png"
@@ -6503,7 +6814,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2bf3c82c755_organisation_image-QS8fZx1Udg1862173165Hf6HbX1thg.png",
    "org": "ACM NIT Surat",
-   "regs": 221,
+   "regs": 269,
    "prize": "₹1,25,000",
    "closes": "2027-01-31",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b277467330e3_dotslash-100-beyond-the-binary.png"
@@ -6524,7 +6835,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aee4841388f2_hacksmart-2-logo-1000x1000.png",
    "org": "Geek Room",
-   "regs": 5193,
+   "regs": 5212,
    "prize": "₹3,70,000",
    "closes": "2027-01-15",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6afcad8c906a1_hacksmart-20-hackathon.png"
@@ -6547,27 +6858,10 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b1aab2347c19_nit_trichy.jpg",
    "org": "National Institute of Technology (NIT), Tiruchirappalli",
-   "regs": 1589,
+   "regs": 1660,
    "prize": "₹1,50,000",
    "closes": "2026-12-31",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1694b95e7c7_ingenium-pragyan27-hardware-hackathon.jpg"
-  },
-  {
-   "id": "v1424f263f0",
-   "name": "Schneller lieferen, sicher bleiben: agentische Entwicklung mit GitHub",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-02-23",
-   "end": "2027-02-23",
-   "type": "community",
-   "tags": [
-    "opensource"
-   ],
-   "note": "Open Source, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/schneller-lieferen-sicher-bleiben-agentische-entwicklung-mit-git-hub-317918420",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "u1770707",
@@ -6585,7 +6879,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ad096e33aea8_logo.jpg",
    "org": "Symbiosis University of Applied Sciences (SUAS), Indore, Madhya Pradesh",
-   "regs": 1215,
+   "regs": 1238,
    "prize": "₹3,00,000",
    "closes": "2027-01-15",
    "fee": true,
@@ -6607,10 +6901,31 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1abaf32d73f_logo.png",
    "org": "Indian Institute of Technology (IIT), Jodhpur",
-   "regs": 133,
+   "regs": 137,
    "prize": "₹5,000",
    "closes": "2027-02-25",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1abf49e185f_bigobattle.png"
+  },
+  {
+   "id": "u1886805",
+   "name": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "type": "hackathon",
+   "tags": [],
+   "note": "By MatruCare AI. Online. Registration closes 2027-02-25. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2d03e92da48_logo_1.png",
+   "org": "MatruCare AI",
+   "regs": 44,
+   "prize": "₹5,000",
+   "closes": "2027-02-25",
+   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798093822.png"
   },
   {
    "id": "u1855031",
@@ -6628,7 +6943,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1adb4c958df_logo.png",
    "org": "Indian Institute of Technology (IIT), Jodhpur",
-   "regs": 601,
+   "regs": 606,
    "prize": "₹10,000",
    "closes": "2027-02-25",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1b010a6887d_hackaday.png"
@@ -6649,32 +6964,9 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b26dbe0192a5_hoollow_brand_mark_black.png",
    "org": "Hoollow",
-   "regs": 35,
+   "regs": 42,
    "closes": "2027-02-19",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2923d971d1b_hackrift.png"
-  },
-  {
-   "id": "u1886805",
-   "name": "MatruCare AI: 36-Hour National-Level Online Hackathon 2027",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-02-25",
-   "end": "2027-02-25",
-   "type": "hackathon",
-   "tags": [
-    "ai"
-   ],
-   "note": "By MatruCare AI. Online. Registration closes 2027-02-25. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
-   "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
-   "status": "auto",
-   "source": "Unstop",
-   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b2cba8f2c6cb_organisation_image-Xe7qAqaArn242505016a6genjU90v.png",
-   "org": "MatruCare AI",
-   "regs": 12,
-   "prize": "₹5,000",
-   "closes": "2027-02-25",
-   "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1798093822.png"
   },
   {
    "id": "u1882198",
@@ -6716,7 +7008,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a126d920f3_logo.png",
    "org": "Indian Institute of Technology (IIT), Jodhpur",
-   "regs": 1259,
+   "regs": 1361,
    "prize": "₹15,000",
    "closes": "2027-01-31",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1796876358.png"
@@ -6733,15 +7025,33 @@
    "tags": [
     "ai"
    ],
-   "note": "By MIT World Peace University, Pune, Maharashtra. Hybrid. Registration closes 2027-01-05. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
+   "note": "By MIT World Peace University, Pune, Maharashtra. Hybrid. Registration closes 2027-01-04. Teams of 1 to 4. Date shown is the end date listed on Unstop.",
    "url": "https://unstop.com/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169",
    "status": "auto",
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2cc7e3c8fcf_glossy_mint_molecular_network_logo.png",
    "org": "MIT World Peace University, Pune, Maharashtra",
-   "regs": 13,
-   "closes": "2027-01-05",
+   "regs": 52,
+   "closes": "2027-01-04",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2ce5a0bc174_agentic-ai-hackathon-ignisia-27-mit-wpu-international-tech-fest.png"
+  },
+  {
+   "id": "v0d3f44af58",
+   "name": "AI DevOps fwdays'27 conference",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "cloud"
+   ],
+   "note": "Artificial Intelligence (AI), conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/ai-dev-ops-fwdays-27-conference-w5wjblua",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1852167",
@@ -6761,7 +7071,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b195b814daf9_logo.png",
    "org": "Indian Institute of Technology (IIT), Jodhpur",
-   "regs": 367,
+   "regs": 381,
    "closes": "2027-01-16",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1ef3924a5b9_code-wars.png"
   },
@@ -6805,7 +7115,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b223f6631a65_screenshot_2026-12-16_at_1_05_49_pm.png",
    "org": "K.R. Mangalam University",
-   "regs": 67,
+   "regs": 70,
    "prize": "₹2,50,000",
    "closes": "2027-01-05",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b22475579cbd_hack-krmu-60.png"
@@ -6869,7 +7179,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a5d8aa06ef_logo.png",
    "org": "Indian Institute of Technology (IIT), Jodhpur",
-   "regs": 52,
+   "regs": 58,
    "closes": "2027-02-20",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1a739541eff_ideathon.jpeg"
   },
@@ -6891,7 +7201,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b17544e349f1_screenshot_from_2026-12-08_06-19-25.png",
    "org": "Cyber HX",
-   "regs": 898,
+   "regs": 916,
    "prize": "$1,800",
    "closes": "2027-01-31",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b175cb4a3977_nullorigin-24-hour-international-ctf-2027.png"
@@ -6914,7 +7224,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2278c182986_cyber_cypher_logo.png",
    "org": "Mukesh Patel School of Technology Management & Engineering",
-   "regs": 100,
+   "regs": 105,
    "prize": "₹2,00,000",
    "closes": "2027-01-29",
    "fee": true,
@@ -6938,7 +7248,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1db54febe4a_whatsapp_image_2026-12-06_at_2_47_31_am.jpeg",
    "org": "Hack On-Line",
-   "regs": 163,
+   "regs": 177,
    "closes": "2027-01-30",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b1dba883abbe_hack-on-line.png"
   },
@@ -6960,7 +7270,7 @@
    "source": "Devpost",
    "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
    "org": "MLH",
-   "regs": 31,
+   "regs": 32,
    "closes": "2027-03-02"
   },
   {
@@ -6981,7 +7291,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/500/480/datas/medium_square.png",
    "org": "OSC",
-   "regs": 211,
+   "regs": 218,
    "prize": "$5,000",
    "closes": "2027-03-15"
   },
@@ -7001,10 +7311,25 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af1f78086ba9_solution_2k26.webp",
    "org": "Army Institute of Technology (AIT), Pune",
-   "regs": 1789,
+   "regs": 1810,
    "prize": "₹15,000",
    "closes": "2027-03-01",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1794228208.png"
+  },
+  {
+   "id": "vf430e555c5",
+   "name": "QA Financial Agentic Risk Forum Singapore 2027",
+   "city": "Singapore",
+   "country": "Singapore",
+   "region": "intl",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "type": "conference",
+   "tags": [],
+   "note": "Testing / QA, conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/qa-financial-agentic-risk-forum-singapore-2027-mjzj0lum",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "d28629",
@@ -7044,7 +7369,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af1a5096a8f7_solution_2k26.webp",
    "org": "Army Institute of technology, Pune",
-   "regs": 307,
+   "regs": 310,
    "closes": "2027-03-01",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1794033627.png"
   },
@@ -7064,7 +7389,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af1a7c6532e8_solution_2k26.webp",
    "org": "Army Institute of technology, Pune",
-   "regs": 852,
+   "regs": 862,
    "prize": "₹10,000",
    "closes": "2027-03-01",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1794030243.png"
@@ -7085,7 +7410,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af1a7b020b9b_solution_2k26.webp",
    "org": "Army Institute of technology, Pune",
-   "regs": 561,
+   "regs": 573,
    "prize": "₹6,000",
    "closes": "2027-03-01",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1794038216.png"
@@ -7125,10 +7450,48 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af1a7b7848cb_solution_2k26.webp",
    "org": "Army Institute of technology, Pune",
-   "regs": 533,
+   "regs": 563,
    "prize": "₹12,000",
    "closes": "2027-03-01",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1794028976.png"
+  },
+  {
+   "id": "u1851454",
+   "name": "Technocrats Innovation Challenge 2k27",
+   "city": "Bhopal",
+   "country": "India",
+   "region": "in",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "type": "hackathon",
+   "tags": [
+    "health"
+   ],
+   "note": "By Technocrats Institute Of Technology & Science. Registration closes 2027-02-21. Teams of 2 to 4. Date shown is the end date listed on Unstop.",
+   "url": "https://unstop.com/hackathons/technocrats-innovation-challenge-2k27-technocrats-institute-of-technology-science-1851454",
+   "status": "auto",
+   "source": "Unstop",
+   "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2a27ba38b43_tic_logo.jpg",
+   "org": "Technocrats Institute Of Technology & Science",
+   "regs": 2,
+   "closes": "2027-02-21",
+   "fee": true,
+   "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2aa27588e59_technocrats-innovation-challenge-2k27.png"
+  },
+  {
+   "id": "v4ee18094cb",
+   "name": "6th March: In-Person Meetup",
+   "city": "Pune",
+   "country": "India",
+   "region": "in",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/6th-march-in-person-meetup-317947071",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1801200",
@@ -7146,7 +7509,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af1a4e14c17f_solution_2k26.webp",
    "org": "Army Institute of Technology (AIT), Pune",
-   "regs": 1293,
+   "regs": 1324,
    "prize": "₹12,000",
    "closes": "2027-03-01",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1794119026.png"
@@ -7169,7 +7532,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0d8bd6742c8_genesis_6_golden_skull_emblem_1.png",
    "org": "Army institute of technology,Pune",
-   "regs": 151,
+   "regs": 158,
    "prize": "₹60,000",
    "closes": "2027-02-01",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b192d694c04e_genesis-6.png"
@@ -7233,7 +7596,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/719/992/datas/medium_square.png",
    "org": "HacKSU",
-   "regs": 9,
+   "regs": 10,
    "closes": "2027-03-07"
   },
   {
@@ -7252,27 +7615,10 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af1a4cc43578_solution_2k26.webp",
    "org": "Army Institute of technology, Pune",
-   "regs": 745,
+   "regs": 1132,
    "prize": "₹15,000",
    "closes": "2027-03-01",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1794197912.png"
-  },
-  {
-   "id": "vec2d8afdd4",
-   "name": "Cloud Native Vienna: March 2027 MeetUp",
-   "city": "Wien",
-   "country": "Austria",
-   "region": "intl",
-   "start": "2027-03-10",
-   "end": "2027-03-10",
-   "type": "community",
-   "tags": [
-    "cloud"
-   ],
-   "note": "Cloud, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/cloud-native-vienna-march-2027-meet-up-317918657",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "d32000",
@@ -7313,10 +7659,27 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1f5ada0eea0_looplogof.png",
    "org": "Bharati Vidyapeeth College of Engineering (BVCOE), Navi Mumbai",
-   "regs": 309,
+   "regs": 328,
    "prize": "₹1,00,000",
    "closes": "2027-01-15",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b28d3006c864_loop-20-national-level-hackathon.png"
+  },
+  {
+   "id": "vafeec58b49",
+   "name": "Day of Data Atlanta 2027",
+   "city": "Atlanta",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "type": "conference",
+   "tags": [
+    "data"
+   ],
+   "note": "Data / Database, conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/day-of-data-atlanta-2027-md95b0uf",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "u1799762",
@@ -7334,27 +7697,10 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af1a7bf78a1c_solution_2k26.webp",
    "org": "Army Institute of technology, Pune",
-   "regs": 2838,
+   "regs": 2859,
    "prize": "₹30,000",
    "closes": "2027-03-01",
    "art": "https://d8it4huxumps7.cloudfront.net/lambda-pdfs/opportunity-bannerImages/1794029791.png"
-  },
-  {
-   "id": "vd96376d904",
-   "name": "Manufacturing IT Summit Thailand 2027",
-   "city": "Bangkok",
-   "country": "Thailand",
-   "region": "intl",
-   "start": "2027-03-17",
-   "end": "2027-03-17",
-   "type": "conference",
-   "tags": [
-    "ai"
-   ],
-   "note": "Artificial Intelligence (AI), conference. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/manufacturing-it-summit-thailand-2027-p2ihsa2e",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "v53013784e5",
@@ -7408,7 +7754,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/833/597/datas/medium_square.png",
    "org": "Checkpoint",
-   "regs": 8,
+   "regs": 9,
    "prize": "$9,934",
    "closes": "2027-03-20"
   },
@@ -7433,23 +7779,6 @@
    "org": "Women In Computer Science @ LSU",
    "regs": 4,
    "closes": "2027-03-21"
-  },
-  {
-   "id": "v46543ee06b",
-   "name": "Global Digital Summit 2027",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-03-23",
-   "end": "2027-03-23",
-   "type": "conference",
-   "tags": [
-    "ai"
-   ],
-   "note": "Artificial Intelligence (AI), conference. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/global-digital-summit-2027-pbah7hhn",
-   "status": "auto",
-   "source": "dev.events"
   },
   {
    "id": "u1853486",
@@ -7491,25 +7820,28 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/969/465/datas/medium_square.png",
    "org": "WPI ACM",
-   "regs": 21,
+   "regs": 22,
    "closes": "2027-03-28"
   },
   {
-   "id": "v3343f85cc2",
-   "name": "Agentic AI Conference 2027",
-   "city": "Online",
-   "country": "Online",
-   "region": "online",
-   "start": "2027-03-30",
-   "end": "2027-03-30",
-   "type": "conference",
-   "tags": [
-    "ai"
-   ],
-   "note": "Artificial Intelligence (AI), conference. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/agentic-ai-conference-2027-kk-0duyk",
+   "id": "d31799",
+   "name": "BISV Hacks 2027",
+   "city": "BASIS Independent Silicon Valley",
+   "country": "",
+   "region": "intl",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "type": "hackathon",
+   "tags": [],
+   "note": "BASIS Independent Silicon Valley. Dates are the submission period. Prizes $250. Themes: Beginner Friendly, Open Ended.",
+   "url": "https://bisv-hacks-2027.devpost.com/",
    "status": "auto",
-   "source": "dev.events"
+   "source": "Devpost",
+   "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+   "org": "BASIS Independent Silicon Valley",
+   "regs": 4,
+   "prize": "$250",
+   "closes": "2027-03-27"
   },
   {
    "id": "u1814354",
@@ -7529,7 +7861,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1a3cd1380ce_iaf-hackathon-unstop-150x150.jpg",
    "org": "Internet and Mobile Association of India",
-   "regs": 766,
+   "regs": 2758,
    "closes": "2027-01-02",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b2bc00877427_india-ai-fest-2027-ai-hackathon.jpg"
   },
@@ -7549,7 +7881,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b22b8a5d4f1f_organisation_image-GVt2qh5DCs6456828833ZVKXkYjLQ.png",
    "org": "eleccio",
-   "regs": 1014,
+   "regs": 1080,
    "prize": "₹1,00,000",
    "closes": "2027-02-01",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b24aa9465d30_open-terminal-season-1.jpg"
@@ -7572,21 +7904,26 @@
    "source": "dev.events"
   },
   {
-   "id": "vfe989598f1",
-   "name": "World Summit AI Americas",
-   "city": "Montreal",
-   "country": "Canada",
-   "region": "intl",
-   "start": "2027-04-07",
-   "end": "2027-04-07",
-   "type": "conference",
+   "id": "d31148",
+   "name": "KeanUHackThis 2027",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-04-02",
+   "end": "2027-04-03",
+   "type": "hackathon",
    "tags": [
-    "ai"
+    "ai",
+    "web"
    ],
-   "note": "Artificial Intelligence (AI), conference. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/world-summit-ai-americas-g0sblv-n",
+   "note": "Online. Dates are the submission period. Themes: Machine Learning/AI, Web.",
+   "url": "https://keauhackthis-2027.devpost.com/",
    "status": "auto",
-   "source": "dev.events"
+   "source": "Devpost",
+   "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/796/892/datas/medium_square.png",
+   "org": "Kean University",
+   "regs": 4,
+   "closes": "2027-04-03"
   },
   {
    "id": "d32149",
@@ -7607,7 +7944,7 @@
    "source": "Devpost",
    "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
    "org": "UCF",
-   "regs": 36,
+   "regs": 38,
    "prize": "$100",
    "closes": "2027-04-11"
   },
@@ -7629,9 +7966,26 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/257/795/datas/medium_square.png",
    "org": "SourceHacks",
-   "regs": 6,
+   "regs": 11,
    "prize": "$100",
    "closes": "2027-04-10"
+  },
+  {
+   "id": "vff8b8bcdcd",
+   "name": "AI Coding Summit 2027 (Singapore)",
+   "city": "Singapore",
+   "country": "Singapore",
+   "region": "intl",
+   "start": "2027-04-16",
+   "end": "2027-04-16",
+   "type": "community",
+   "tags": [
+    "ai"
+   ],
+   "note": "Artificial Intelligence (AI), meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/ai-coding-summit-2027-singapore-317946073",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "v6600f13050",
@@ -7666,6 +8020,21 @@
    "source": "dev.events"
   },
   {
+   "id": "v63942f9da9",
+   "name": "Stammtisch (gemeinsam mit der Functional Programmers UG KA)",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-04-22",
+   "end": "2027-04-22",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/stammtisch-gemeinsam-mit-der-functional-programmers-ug-ka-zfhdjtykcgbdc",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "d30689",
    "name": "BearHacks 2027",
    "city": "Sheridan College Hazel McCallion Campus",
@@ -7689,6 +8058,24 @@
    "closes": "2027-04-25"
   },
   {
+   "id": "v052ba103c4",
+   "name": "Atlanta Cloud + AI Conference 2027",
+   "city": "Kennesaw",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "type": "conference",
+   "tags": [
+    "ai",
+    "cloud"
+   ],
+   "note": "Cloud, conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/atlanta-cloud-ai-conference-2027-wpzspyy7",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
    "id": "u1844080",
    "name": "Beyond Limits 2027",
    "city": "Online",
@@ -7704,10 +8091,27 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b17d2892aa7e_organisation_image-eAdMsqkHu71513233157XEJLEYFxnC.png",
    "org": "Beunwrapd",
-   "regs": 2124,
+   "regs": 2221,
    "prize": "₹4,50,000",
    "closes": "2027-02-01",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b261eb40c40d_beyond-limits-2027.png"
+  },
+  {
+   "id": "v7bef4e34a8",
+   "name": "Southeast Asia Blockchain Week 2027",
+   "city": "Bangkok",
+   "country": "Thailand",
+   "region": "intl",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "type": "conference",
+   "tags": [
+    "fintech"
+   ],
+   "note": "Crypto / Blockchain, conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/southeast-asia-blockchain-week-2027-uq87xmmf",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "d32189",
@@ -7744,6 +8148,21 @@
    "tags": [],
    "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
    "url": "https://dev.events/conferences/online-unity-project-work-and-meet-sgzdgtykcgbkc",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "vb07be501d8",
+   "name": "Think Functionally",
+   "city": "Online",
+   "country": "Online",
+   "region": "online",
+   "start": "2027-04-29",
+   "end": "2027-04-29",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/think-functionally-swnnfsykcgblc",
    "status": "auto",
    "source": "dev.events"
   },
@@ -7785,23 +8204,6 @@
    "source": "dev.events"
   },
   {
-   "id": "va192cad9fc",
-   "name": "OpenChain x PLUG Poznan 2027",
-   "city": "Poznan",
-   "country": "Poland",
-   "region": "intl",
-   "start": "2027-05-14",
-   "end": "2027-05-14",
-   "type": "conference",
-   "tags": [
-    "opensource"
-   ],
-   "note": "Open Source, conference. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/open-chain-x-plug-poznan-2027-huill8bh",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
    "id": "u1863433",
    "name": "𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃𝐄𝐀𝐓𝐇𝐎𝐍 [𝐃𝐄𝐋𝐇𝐈 𝐄𝐃𝐈𝐓𝐈𝐎𝐍]",
    "city": "New Delhi",
@@ -7817,25 +8219,23 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b2018c2972c4_swastik_1_optimized_50.png",
    "org": "Swastik Community",
-   "regs": 269,
+   "regs": 314,
    "prize": "₹2,00,000",
    "closes": "2027-04-25",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b203b3c5e6e1_.png"
   },
   {
-   "id": "ve86db9fb5c",
-   "name": "Cloud Native Vienna: May 2027 MeetUp",
-   "city": "Wien",
-   "country": "Austria",
+   "id": "vdceda6f918",
+   "name": "ICST 2027",
+   "city": "San Sebastian",
+   "country": "Spain",
    "region": "intl",
-   "start": "2027-05-19",
-   "end": "2027-05-19",
-   "type": "community",
-   "tags": [
-    "cloud"
-   ],
-   "note": "Cloud, meetup. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/cloud-native-vienna-may-2027-meet-up-317919501",
+   "start": "2027-05-17",
+   "end": "2027-05-17",
+   "type": "conference",
+   "tags": [],
+   "note": "Testing / QA, conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/icst-2027-p-ayc-zp",
    "status": "auto",
    "source": "dev.events"
   },
@@ -7851,6 +8251,21 @@
    "tags": [],
    "note": "SRE, conference. Start date from dev.events; check the event page for the full schedule.",
    "url": "https://dev.events/conferences/observability-summit-north-america-eyxv1uuv",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "vf4ed922e0a",
+   "name": "Istanbul Software Testing Conference 2027",
+   "city": "Istanbul",
+   "country": "Türkiye",
+   "region": "intl",
+   "start": "2027-05-27",
+   "end": "2027-05-27",
+   "type": "conference",
+   "tags": [],
+   "note": "Testing / QA, conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/istanbul-software-testing-conference-2027-yek9ttav",
    "status": "auto",
    "source": "dev.events"
   },
@@ -7873,7 +8288,7 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/959/088/datas/medium_square.jpg",
    "org": "DevNetwork",
-   "regs": 89,
+   "regs": 92,
    "prize": "$12,500",
    "closes": "2027-06-17"
   },
@@ -7904,6 +8319,70 @@
    "tags": [],
    "note": "Flutter, conference. Start date from dev.events; check the event page for the full schedule.",
    "url": "https://dev.events/conferences/flutter-con-jicnx0aj",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "v5b829de3df",
+   "name": "Journée Française des Tests Logiciels (JFTL) 2027",
+   "city": "Montrouge",
+   "country": "France",
+   "region": "intl",
+   "start": "2027-06-15",
+   "end": "2027-06-15",
+   "type": "conference",
+   "tags": [],
+   "note": "Testing / QA, conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/journee-francaise-des-tests-logiciels-jftl-2027-ldrnznl4",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "v25d46251c7",
+   "name": "QA Financial Agentic Risk Forum London 2027",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "intl",
+   "start": "2027-06-16",
+   "end": "2027-06-16",
+   "type": "conference",
+   "tags": [],
+   "note": "Testing / QA, conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/qa-financial-agentic-risk-forum-london-2027-cbvggbf2",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "v569a0d909c",
+   "name": "AI Engineer World's Fair 2027",
+   "city": "San Francisco",
+   "country": "United States",
+   "region": "intl",
+   "start": "2027-06-29",
+   "end": "2027-06-29",
+   "type": "conference",
+   "tags": [
+    "ai"
+   ],
+   "note": "Artificial Intelligence (AI), conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/ai-engineer-world-s-fair-2027-06d-r4yv",
+   "status": "auto",
+   "source": "dev.events"
+  },
+  {
+   "id": "v9e106db7eb",
+   "name": "GISEC GLOBAL 2027",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "region": "intl",
+   "start": "2027-06-29",
+   "end": "2027-06-29",
+   "type": "conference",
+   "tags": [
+    "security"
+   ],
+   "note": "Cybersecurity / InfoSec, conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/gisec-global-2027-y0begnau",
    "status": "auto",
    "source": "dev.events"
   },
@@ -7940,7 +8419,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aef2fb21258a_galuxium-logo.jpg",
    "org": "Galuxium",
-   "regs": 1526,
+   "regs": 1547,
    "prize": "₹15,00,000",
    "closes": "2027-07-31",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6aef3494c218a_galuxium-nexus-v3-the-global-ai-autonomous-systems-venture-saas-championship.jpg"
@@ -7998,9 +8477,24 @@
    "source": "Devpost",
    "img": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/045/891/datas/medium_square.jpg",
    "org": "DevNetwork",
-   "regs": 48,
+   "regs": 50,
    "prize": "$12,500",
    "closes": "2027-09-10"
+  },
+  {
+   "id": "v07fa84c040",
+   "name": "QS Barcamp 2027",
+   "city": "Hamburg",
+   "country": "Germany",
+   "region": "intl",
+   "start": "2027-09-03",
+   "end": "2027-09-03",
+   "type": "conference",
+   "tags": [],
+   "note": "Testing / QA, conference. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/qs-barcamp-2027-g1cqjy-y",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "d30885",
@@ -8023,6 +8517,21 @@
    "regs": 16,
    "prize": "$1",
    "closes": "2027-12-10"
+  },
+  {
+   "id": "vcf1e0f65fa",
+   "name": "Meetup in Breda - Building your apps in offline-first mode - Wim Godden",
+   "city": "Breda",
+   "country": "Netherlands",
+   "region": "intl",
+   "start": "2027-09-23",
+   "end": "2027-09-23",
+   "type": "community",
+   "tags": [],
+   "note": "Tech, meetup. Start date from dev.events; check the event page for the full schedule.",
+   "url": "https://dev.events/conferences/meetup-in-breda-building-your-apps-in-offline-first-mode-wim-godden-317267824",
+   "status": "auto",
+   "source": "dev.events"
   },
   {
    "id": "v5ff2d4f96e",
@@ -8062,21 +8571,6 @@
    "closes": "2027-10-24"
   },
   {
-   "id": "v3394228cf7",
-   "name": "ASUG Tech Connect",
-   "city": "Phoenix",
-   "country": "United States",
-   "region": "intl",
-   "start": "2027-11-08",
-   "end": "2027-11-08",
-   "type": "conference",
-   "tags": [],
-   "note": "SAP, conference. Start date from dev.events; check the event page for the full schedule.",
-   "url": "https://dev.events/conferences/asug-tech-connect-xwof2vqk",
-   "status": "auto",
-   "source": "dev.events"
-  },
-  {
    "id": "vcd1823c437",
    "name": "AI Summit Europe 2027",
    "city": "Antwerpen",
@@ -8109,7 +8603,7 @@
    "source": "Unstop",
    "img": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b1440c4434a4_1000225605.jpg",
    "org": "XEROX",
-   "regs": 622,
+   "regs": 639,
    "prize": "₹5,000",
    "closes": "2027-12-01",
    "art": "https://d8it4huxumps7.cloudfront.net/uploads/images/opportunity/mobile_banner/6b10082e0237c_codex-buildathon-2026.jpg"
