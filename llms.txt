@@ -1,0 +1,15 @@
+# Tech Calendar 2027
+
+> 2027 hackathons, conferences, expos and community meetups in India and around the world, with deadlines, prizes and sign-up links.
+
+- [Calendar](https://techcalendar.vercel.app/): browse, month, agenda and year views, with filters
+
+## Data
+
+- [Hand-checked events (JSON)](https://techcalendar.vercel.app/data/events.json)
+- [Events synced daily (JSON)](https://techcalendar.vercel.app/data/auto-events.json)
+
+## Notes
+
+- Dates and prizes change. Confirm on the organiser's own page.
+- [Source code](https://github.com/Saurabh1616/Tech_Calendar)
